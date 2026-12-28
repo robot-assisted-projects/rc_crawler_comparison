@@ -58,7 +58,7 @@ test('search covers the HB series, brand names, bodies and scales', () => {
       .filter((c) => matches(c, 'Axial scx-24'))
       .map((c) => c.id)
       .sort(),
-    ['scx24-base-camp', 'scx24-gladiator'],
+    ['scx24-base-camp', 'scx24-c10', 'scx24-gladiator', 'scx24-wrangler-jlu'],
   )
   assert.deepEqual(
     crawlers
@@ -68,6 +68,33 @@ test('search covers the HB series, brand names, bodies and scales', () => {
     ['jjrc-c8801', 'jjrc-c8801-pro'],
   )
   assert.ok(!matches(byId.get('jiabaile-3601'), '1:43'))
+})
+
+test('hobby brands can be found by manufacturer, platform and part number', () => {
+  const traxxas = crawlers.filter((c) => filtered(c, { ...emptyFilters, brands: ['Traxxas'] }))
+  assert.equal(traxxas.length, 3)
+  assert.ok(traxxas.every((c) => matches(c, '1:18 TRX4M')))
+  for (const [id, query] of [
+    ['trx-4m-defender', '97054-1'],
+    ['fms-fcx24-power-wagon', 'FCX24 Power Wagon'],
+    ['kyosho-mini-z-lc300', 'Kyosho Mini Z LC300'],
+    ['redcat-ascent-18-apex', 'Redcat Ascent 18 brushless'],
+    ['enduro24-sendero', 'Team Associated Sendero'],
+    ['hpi-venture18-cc', 'HPI 160808'],
+    ['hobbyplus-cr18p-rock-van', 'HobbyPlus Rock Van'],
+  ]) {
+    const item = byId.get(id)
+    assert.ok(matches(item, query), query)
+    assert.ok(images[id])
+  }
+})
+
+test('equal weights preserve the battery distinction when comparing', () => {
+  const [bronco, k10] = getCrawlers(['trx-4m-bronco', 'trx-4m-k10'])
+  assert.equal(display(bronco, 'weight'), '468 g (without battery)')
+  assert.equal(display(k10, 'weight'), '468 g (with battery)')
+  assert.equal(display(k10, 'weight', 'imperial'), '16.51 oz (with battery)')
+  assert.equal(display(k10, 'weight', 'metric', true), '468 g')
 })
 
 test('USD price ranges and ordering never treat unknown or foreign prices as zero', () => {

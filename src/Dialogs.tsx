@@ -338,6 +338,10 @@ export function About({ onClose }: Close) {
         chassis clearance with axle clearance.
       </p>
       <p>
+        <b>Weight</b> varies with the battery. When the source says whether the battery was installed,
+        we include that detail in the specs and comparison table.
+      </p>
+      <p>
         <b>Run times</b> are advertised figures. Terrain, throttle and lighting all affect battery life.
       </p>
       <h3>Reading the data</h3>

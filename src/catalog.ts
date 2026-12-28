@@ -9,6 +9,7 @@ export { metadata, unverified }
 
 export interface Crawler {
   id: string
+  aliases?: string[]
   brand: string
   model: string
   scale: number
@@ -24,6 +25,7 @@ export interface Crawler {
   clearancePoint?: string
   tires: number | null
   weight: number | null
+  weightBasis?: string
   drive: string | null
   motor: string | null
   suspension: string | null
@@ -76,7 +78,7 @@ export const groups = [
 
 export type Spec = keyof Crawler
 export type Units = 'metric' | 'imperial'
-export function display(c: Crawler, field: Spec, units: Units = 'metric') {
+export function display(c: Crawler, field: Spec, units: Units = 'metric', compact = false) {
   const value = c[field]
   if (field === 'price' && c.localPrice && value == null) {
     const { currency, from, to } = c.localPrice
@@ -94,8 +96,10 @@ export function display(c: Crawler, field: Spec, units: Units = 'metric') {
         return '$' + value.toFixed(2)
       case 'scale':
         return '1:' + value
-      case 'weight':
-        return units === 'metric' ? value + ' g' : +(value / 28.34952).toFixed(2) + ' oz'
+      case 'weight': {
+        const weight = units === 'metric' ? value + ' g' : +(value / 28.34952).toFixed(2) + ' oz'
+        return !compact && c.weightBasis ? weight + ' (' + c.weightBasis + ')' : weight
+      }
       case 'runtime':
         return value + ' min'
       default: {
@@ -124,6 +128,7 @@ export function matches(c: Crawler, query: string) {
       c.model,
       c.id,
       c.body,
+      c.aliases?.join(' '),
       '1:' + c.scale,
       c.format,
       c.drive,

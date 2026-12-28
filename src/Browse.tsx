@@ -88,7 +88,7 @@ function Card({ item, data }: { item: Crawler; data: Props }) {
           ).map(([field, name]) => (
             <div key={field}>
               <dt>{name}</dt>
-              <dd>{display(item, field, units)}</dd>
+              <dd>{display(item, field, units, true)}</dd>
             </div>
           ))}
         </dl>

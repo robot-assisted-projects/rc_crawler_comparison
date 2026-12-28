@@ -237,5 +237,405 @@
       "from": 2499,
       "to": 2599
     }
+  },
+  {
+    "id": "trx-4m-bronco",
+    "aliases": [
+      "97074-1"
+    ],
+    "brand": "Traxxas",
+    "model": "TRX-4M Ford Bronco",
+    "scale": 18,
+    "body": "Ford Bronco",
+    "format": "RTR",
+    "price": 179.95,
+    "length": 262,
+    "width": 124,
+    "height": 117,
+    "wheelbase": 155,
+    "clearance": 29,
+    "clearancePoint": "chassis center",
+    "tires": 57,
+    "weight": 468,
+    "drive": "4WD",
+    "motor": "Titan 180 brushed, 87T",
+    "suspension": "4-link, oil-filled shocks",
+    "steering": "Axle-mounted 2065T servo",
+    "battery": "7.4 V 750 mAh 2S LiPo",
+    "runtime": 60,
+    "summary": "The Bronco pairs 57 mm BFGoodrich tires with a short body. Its 48° departure angle gives the rear bumper more room on steep exits than the Defender’s 41°.",
+    "notes": [
+      "RC Superstore lists 468 g without the battery. The stock truck has locked axles and a single-speed transmission.",
+      "Traxxas advertises over an hour of driving on the included battery. A USB charger is included."
+    ],
+    "sources": [
+      {
+        "label": "RC Superstore · 97074-1 specifications",
+        "url": "https://www.rcsuperstore.com/traxxas-1-18-trx-4m-ford-bronco-body-4x4-rtr-crawler-w-id-battery-usb-charger/"
+      },
+      {
+        "label": "Dollar Hobbyz · Price and equipment",
+        "url": "https://www.dollarhobbyz.com/products/traxxas-97074-1-red-trx-4m-ford-bronco-1-18-4wd-crawler-rtr-red"
+      }
+    ],
+    "evidence": "retailer",
+    "weightBasis": "without battery"
+  },
+  {
+    "id": "trx-4m-defender",
+    "aliases": [
+      "97054-1"
+    ],
+    "brand": "Traxxas",
+    "model": "TRX-4M Land Rover Defender",
+    "scale": 18,
+    "body": "Land Rover Defender",
+    "format": "RTR",
+    "price": 179.95,
+    "length": 279,
+    "width": 124,
+    "height": 135,
+    "wheelbase": 155,
+    "clearance": 29,
+    "clearancePoint": "chassis center",
+    "tires": 57,
+    "weight": 483,
+    "drive": "4WD",
+    "motor": "Titan 180 brushed, 87T",
+    "suspension": "4-link, oil-filled shocks",
+    "steering": "Axle-mounted 2065T servo",
+    "battery": "7.4 V 750 mAh 2S LiPo",
+    "runtime": 60,
+    "summary": "The Defender uses the Bronco’s 155 mm wheelbase with a body that is 17 mm longer. It comes with Canyon Trail tires, a roof rack and a clipless hard body.",
+    "notes": [
+      "RC Superstore lists 483 g without the battery. The approach angle is 52° and the departure angle is 41°.",
+      "Traxxas advertises over an hour of driving on the included battery. A USB charger is included."
+    ],
+    "sources": [
+      {
+        "label": "RC Superstore · 97054-1 specifications",
+        "url": "https://www.rcsuperstore.com/traxxas-1-18-trx-4m-land-rover-defender-body-4x4-rtr-crawler-w-id-battery-usb-charger/"
+      },
+      {
+        "label": "Dollar Hobbyz · Price and equipment",
+        "url": "https://www.dollarhobbyz.com/products/trx-4m-land-rover-defender-1-18-4x4-crawler-rtr-lt-blue"
+      }
+    ],
+    "evidence": "retailer",
+    "weightBasis": "without battery"
+  },
+  {
+    "id": "trx-4m-k10",
+    "aliases": [
+      "97064-1",
+      "Chevy K10"
+    ],
+    "brand": "Traxxas",
+    "model": "TRX-4M K10 High Trail",
+    "scale": 18,
+    "body": "1979 Chevrolet K10",
+    "format": "RTR",
+    "price": 199.95,
+    "length": 269,
+    "width": 127,
+    "height": 127,
+    "wheelbase": 162,
+    "clearance": 40,
+    "clearancePoint": "chassis center",
+    "tires": 62,
+    "weight": 468,
+    "drive": "4WD",
+    "motor": "Titan 180 brushed, 87T",
+    "suspension": "Lifted 4-link, oil-filled shocks",
+    "steering": "Axle-mounted 2065T servo",
+    "battery": "7.4 V 750 mAh 2S LiPo",
+    "runtime": 60,
+    "summary": "The lifted K10 has 11 mm more clearance under the chassis than the Bronco or Defender. Its 62 mm Mickey Thompson tires and 162 mm wheelbase are standard on the High Trail edition.",
+    "notes": [
+      "RC Superstore lists 468 g with the battery fitted. The approach angle is 62° and departure angle is 52°.",
+      "Traxxas advertises over an hour of driving on the included battery. A USB charger is included."
+    ],
+    "sources": [
+      {
+        "label": "RC Superstore · 97064-1 specifications",
+        "url": "https://www.rcsuperstore.com/traxxas-1-18-trx-4m-1979-chevrolet-k10-high-trail-edition-4x4-rtr-crawler-w-id-battery-usb-charger/"
+      },
+      {
+        "label": "RC Hobby Shop · Price and equipment",
+        "url": "https://www.rchobbyshop.com/products/traxxas-97064-1-blk-trx-4m-chevrolet-k10-high-trail-edition"
+      }
+    ],
+    "evidence": "retailer",
+    "weightBasis": "with battery"
+  },
+  {
+    "id": "fms-fcx18-ii-lc80",
+    "brand": "FMS",
+    "model": "FCX18 II LC80",
+    "scale": 18,
+    "body": "Toyota Land Cruiser 80",
+    "format": "RTR",
+    "price": 179.95,
+    "length": 282,
+    "width": 122,
+    "height": 138,
+    "wheelbase": 160,
+    "clearance": 31,
+    "clearancePoint": "chassis center",
+    "tires": 58,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "180 brushed",
+    "suspension": "4-link, solid axles, oil-filled shocks",
+    "steering": "Proportional, 13 g metal-gear servo",
+    "battery": "7.4 V 900 mAh LiPo",
+    "runtime": null,
+    "summary": "The magnetic Land Cruiser body lifts off for battery access. This two-speed LC80 has metal chassis rails, oil-filled shocks and a usable spare tire.",
+    "notes": [
+      "Specs cover the brushed FCX18 II on a 160 mm wheelbase. The earlier FCX18S LC80 uses a different chassis.",
+      "FMS quotes 40–60 minutes on its product page and 15–20 minutes in the manual. Run time remains unconfirmed.",
+      "FMS measures 31 mm of clearance at the center of the chassis."
+    ],
+    "sources": [
+      {
+        "label": "FMS · FCX18 II LC80 brushed RTR",
+        "url": "https://www.fmshobby.com/products/fms-1-18-fcx18-ii-lc80-toyota-land-cruiser-80-rtr-brushed-160mm-wheelbase"
+      },
+      {
+        "label": "FMS · FCX18 II manual, dimensions and run time on p. 8",
+        "url": "https://cdn-files.myshopline.com/file/store/1772248208561/FCX18-II-LC80-Manual.pdf#page=8"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "redcat-ascent-18",
+    "brand": "Redcat",
+    "model": "Ascent-18",
+    "scale": 18,
+    "body": "Pickup",
+    "format": "RTR",
+    "price": 103.99,
+    "length": 218,
+    "width": 130,
+    "height": 114,
+    "wheelbase": 155,
+    "clearance": 42,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "RC180 brushed",
+    "suspension": "Portal axles, oil-filled shocks",
+    "steering": "Hexfly HX-M4K 4 kg metal-gear servo",
+    "battery": "7.4 V 750 mAh 2S LiPo",
+    "runtime": null,
+    "summary": "A hinged pickup body gives quick access to the battery. The Ascent-18 uses aluminum frame rails and metal gears in the portal axles.",
+    "notes": [
+      "Redcat listed the brushed model at $103.99 on sale, down from $129.99.",
+      "The 42 mm clearance figure has no stated measurement point. The radio takes four AA cells."
+    ],
+    "sources": [
+      {
+        "label": "Redcat Racing · Ascent-18 specifications and price",
+        "url": "https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "redcat-ascent-18-apex",
+    "brand": "Redcat",
+    "model": "Ascent-18 APEX",
+    "scale": 18,
+    "body": "Modular pickup",
+    "format": "RTR",
+    "price": 199.99,
+    "length": 222,
+    "width": 143,
+    "height": 98,
+    "wheelbase": 156,
+    "clearance": 38,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "HW-1621 brushless outrunner, 3500 Kv",
+    "suspension": "Wide portal axles, oil-filled shocks",
+    "steering": "4 kg waterproof metal-gear servo",
+    "battery": "3S 200 mAh LiPo",
+    "runtime": null,
+    "summary": "The APEX combines a carbon fiber frame with a forward-mounted motor and brass weights up front. Overdrive spins the front wheels faster to help pull the truck through turns.",
+    "notes": [
+      "Redcat listed the brushless APEX at $199.99 on sale, down from $249.99.",
+      "The bed is removable. The 38 mm clearance figure has no stated measurement point."
+    ],
+    "sources": [
+      {
+        "label": "Redcat Racing · Ascent-18 APEX specifications and price",
+        "url": "https://www.redcatracing.com/products/redcat-ascent-18-apex-1-18-scale-brushless-electric-rock-crawler"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "hpi-venture18-hilux",
+    "aliases": [
+      "161252"
+    ],
+    "brand": "HPI Racing",
+    "model": "Venture18 Hilux",
+    "scale": 18,
+    "body": "1985 Toyota Hilux SR5",
+    "format": "RTR",
+    "price": 159.99,
+    "length": 272,
+    "width": 127,
+    "height": 125.6,
+    "wheelbase": 155.4,
+    "clearance": 28.7,
+    "clearancePoint": "chassis",
+    "tires": null,
+    "weight": 500,
+    "drive": "4WD",
+    "motor": "180 brushed, 55T",
+    "suspension": "4-link, oil-filled coilovers",
+    "steering": "SD-01WR axle-mounted servo",
+    "battery": "7.4 V 600 mAh 2S LiPo",
+    "runtime": null,
+    "summary": "The Hilux has a clipless body and an all-metal two-speed transmission. HPI lists a 50.5° approach angle and a 44.8° departure angle.",
+    "notes": [
+      "Dimensions cover the blue 161252 with its roll bar lights. Clearance under the axles is 17 mm.",
+      "HPI lists a running weight of 500 g and a weight of 470 g without the battery."
+    ],
+    "sources": [
+      {
+        "label": "HPI Racing · 161252 specifications",
+        "url": "https://www.hpiracing.com/en/kit/161252"
+      },
+      {
+        "label": "Hobby Recreation Products · Blue Hilux price",
+        "url": "https://www.hobbyrecreationproducts.com/products/hpi161252-venture18-1985-toyota-hilux"
+      }
+    ],
+    "evidence": "manufacturer",
+    "weightBasis": "with battery"
+  },
+  {
+    "id": "hpi-venture18-cc",
+    "aliases": [
+      "160808"
+    ],
+    "brand": "HPI Racing",
+    "model": "Venture18 CC Flux",
+    "scale": 18,
+    "body": "Competition crawler",
+    "format": "RTR",
+    "price": 239.99,
+    "length": 230,
+    "width": 134,
+    "height": 103,
+    "wheelbase": 162,
+    "clearance": 35.5,
+    "clearancePoint": "front",
+    "tires": null,
+    "weight": 505,
+    "drive": "4WD",
+    "motor": "FLX18-1621 brushless outrunner, 3500 Kv",
+    "suspension": "4-link, oil-filled coilovers",
+    "steering": "SD-02MGWR metal-gear servo",
+    "battery": "11.1 V 360 mAh 3S LiPo",
+    "runtime": null,
+    "summary": "The CC pairs a short competition body with a longer wheelbase than the Venture18 Hilux. Front overdrive and brass wheel weights help the tires keep their grip on climbs.",
+    "notes": [
+      "HPI lists 35.5 mm of clearance at the front, 41 mm at the rear and 20 mm under the axles.",
+      "The gunmetal 160808 weighs 505 g ready to drive and 475 g without its battery."
+    ],
+    "sources": [
+      {
+        "label": "HPI Racing · 160808 specifications",
+        "url": "https://www.hpiracing.com/en/kit/160808"
+      },
+      {
+        "label": "Hobby Recreation Products · CC Flux price",
+        "url": "https://www.hobbyrecreationproducts.com/products/hpi160808-venture18-cc-flux-competition"
+      }
+    ],
+    "evidence": "manufacturer",
+    "weightBasis": "with battery"
+  },
+  {
+    "id": "hobbyplus-cr18p-evo-pro",
+    "aliases": [
+      "HBP1810386"
+    ],
+    "brand": "Hobby Plus",
+    "model": "CR18P EVO Pro",
+    "scale": 18,
+    "body": "Pinched pickup",
+    "format": "RTR",
+    "price": 179.99,
+    "length": 225,
+    "width": 135,
+    "height": 98,
+    "wheelbase": 160,
+    "clearance": 49.5,
+    "tires": 68,
+    "weight": 400,
+    "drive": "4WD",
+    "motor": "280 brushed, 58T",
+    "suspension": "Portal axles, oil-filled shocks",
+    "steering": "Waterproof axle-mounted servo",
+    "battery": "7.4 V 360 mAh 2S LiPo",
+    "runtime": 30,
+    "summary": "The narrow pickup body leaves room for 68 mm tires. A dedicated servo shifts the two-speed transmission from the radio.",
+    "notes": [
+      "Motion RC lists 49.5 mm of clearance and a conflicting 1.75 inches. The table uses its metric figure.",
+      "The 400 g weight excludes the battery. Motion RC claims over 30 minutes of driving per charge."
+    ],
+    "sources": [
+      {
+        "label": "Motion RC · HBP1810386 specifications and price",
+        "url": "https://motionrc.com/products/hobby-plus-cr18p-evo-pro-1-18-scale-4wd-mini-crawler-rtr-hbp1810386"
+      }
+    ],
+    "evidence": "retailer",
+    "weightBasis": "without battery"
+  },
+  {
+    "id": "hobbyplus-cr18p-rock-van",
+    "aliases": [
+      "HBP1810503-BL"
+    ],
+    "brand": "Hobby Plus",
+    "model": "CR18P EVO 2 Rock Van",
+    "scale": 18,
+    "body": "Van",
+    "format": "RTR",
+    "price": 129.99,
+    "length": 253,
+    "width": 143,
+    "height": 130,
+    "wheelbase": 160,
+    "clearance": 29,
+    "tires": null,
+    "weight": 559,
+    "drive": "4WD",
+    "motor": "180 brushed, 55T",
+    "suspension": "4-link, portal axles, oil-filled shocks",
+    "steering": "Axle-mounted servo",
+    "battery": "7.4 V 600 mAh 2S LiPo",
+    "runtime": null,
+    "summary": "The Rock Van shares the EVO Pro’s 160 mm wheelbase. The taller body carries a full-length roof rack with an LED light bar, and the radio shifts the two-speed gearbox.",
+    "notes": [
+      "Motion RC lists 253 mm in length and a conflicting 10.9 inches. The table uses its metric figure.",
+      "The listed 559 g includes the battery. The radio requires four AAA cells."
+    ],
+    "sources": [
+      {
+        "label": "Motion RC · HBP1810503-BL specifications and price",
+        "url": "https://motionrc.com/products/hobby-plus-cr18p-evo-2-blue-rock-van-1-18-scale-4wd-mini-crawler-rtr-hbp1810503-bl"
+      }
+    ],
+    "evidence": "retailer",
+    "weightBasis": "with battery"
   }
 ]

@@ -503,6 +503,38 @@ kbd {
   margin-left: calc(-0.5 * var(--size));
   margin-top: calc(-1 * var(--size) * var(--pos) / 100);
 }
+.photo.trx-4m-bronco,
+.photo.trx-4m-defender,
+.photo.trx-4m-k10 {
+  --size: 89%;
+  --pos: 35;
+}
+.photo.kyosho-mini-z-lc300,
+.photo.hobbyplus-cr18p-rock-van,
+.photo.hobbyplus-cr18p-evo-pro {
+  --size: 79%;
+  --pos: 34;
+}
+.photo.enduro24-sendero {
+  --size: 104%;
+  --pos: 40;
+}
+.photo.fms-fcx24-power-wagon,
+.photo.fms-fcx18-ii-lc80 {
+  --size: 76%;
+  --pos: 52;
+}
+.photo.fms-fcx24-k5,
+.photo.scx24-c10 {
+  --size: 83%;
+}
+.photo.scx24-wrangler-jlu,
+.photo.redcat-ascent-18 {
+  --size: 104%;
+}
+.photo.redcat-ascent-18-apex {
+  --size: 81%;
+}
 .photo.scx24-base-camp {
   --size: 96%;
   --pos: 53;

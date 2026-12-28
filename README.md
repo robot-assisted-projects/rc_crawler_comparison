@@ -41,6 +41,8 @@ All factual records and photo credits live in `data/`. The site imports these fi
 
 To add a vehicle, copy a record in the appropriate JSON file and give it a unique, stable lowercase ID. The ID connects the record to bookmarks, comparison links and photos. Use the denominator for scale, millimeters for lengths, grams for weight and minutes for run time. `tires` is the outer diameter. Set unknown values to `null`. A price is a snapshot of a US dollar listing. For a local listing only, keep `price` null and provide `localPrice` with currency, from and to. A local listing does not enter USD range calculations.
 
+Use `aliases` for extra search terms such as part numbers and alternate names. Where documented, record `weightBasis` as `with battery` or `without battery` and use `clearancePoint` to identify where ground clearance was measured. These qualifiers appear in the specs and comparison table.
+
 Record the source links and describe conflicting measurements, variants or uncertainty in `notes`. The evidence category identifies the kind of primary source. It does not establish independent verification. Check the relevant sources before buying, especially for included electronics, battery capacity and regional pricing.
 
 Add a corresponding WebP under `assets/images/` and credit it in `photos.json`. Product photos belong to their respective owners. The MRC24 photo is a community build. The Electrobotic photo shows retail packaging. Confirm image usage rights before publishing a public copy.

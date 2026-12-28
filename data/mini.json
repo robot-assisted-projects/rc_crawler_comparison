@@ -109,5 +109,269 @@
       }
     ],
     "evidence": "community"
+  },
+  {
+    "id": "fms-fcx24-power-wagon",
+    "brand": "FMS",
+    "model": "FCX24S Power Wagon",
+    "scale": 24,
+    "body": "1949 Power Wagon",
+    "format": "RTR",
+    "price": 99.99,
+    "length": 210,
+    "width": 124,
+    "height": 132,
+    "wheelbase": 138,
+    "clearance": 26,
+    "clearancePoint": "under axle",
+    "tires": 60,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "130 brushed",
+    "suspension": "4-link, portal axles",
+    "steering": "Proportional, metal-gear servo",
+    "battery": "7.4 V 380 mAh LiPo",
+    "runtime": 20,
+    "summary": "The short rear cage leaves the back tires exposed for steep exits. A two-speed gearbox offers a 99:1 reduction in low gear.",
+    "notes": [
+      "FMS lists the brushed FCX24 Power Wagon as the FCX24S. The sale price covers the standard truck without the decoration set. Regular price is $159.99.",
+      "The manual shows 26 mm of clearance beneath the axle and 40 mm at the center of the chassis."
+    ],
+    "sources": [
+      {
+        "label": "FMS · Power Wagon S brushed RTR",
+        "url": "https://www.fmshobby.com/products/1-24-power-wagon-fcx24"
+      },
+      {
+        "label": "FMS · Power Wagon manual, dimensions on p. 7",
+        "url": "https://cdn-files.myshopline.com/file/store/1772248208561/475438ebf2014fcb807b50de30ba6989.pdf#page=8"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "fms-fcx24-k5",
+    "aliases": [
+      "Chevy Blazer"
+    ],
+    "brand": "FMS",
+    "model": "FCX24S K5 Blazer",
+    "scale": 24,
+    "body": "Chevrolet K5 Blazer",
+    "format": "RTR",
+    "price": 159.99,
+    "length": 253,
+    "width": 129,
+    "height": 128,
+    "wheelbase": 139,
+    "clearance": 38,
+    "clearancePoint": "chassis center",
+    "tires": 54.8,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "130 brushed",
+    "suspension": "4-link, portal axles",
+    "steering": "Proportional, 13 g metal-gear servo",
+    "battery": "7.4 V 380 mAh LiPo",
+    "runtime": 20,
+    "summary": "The K5 has a hard body, two speeds and metal gears in the portal axles. It runs on smaller tires than the Power Wagon despite a nearly identical wheelbase.",
+    "notes": [
+      "FMS lists the brushed FCX24 Chevrolet K5 Blazer as the FCX24S. Pricing excludes the optional decoration set.",
+      "The 38 mm measurement is taken under the center of the chassis. The axles sit lower."
+    ],
+    "sources": [
+      {
+        "label": "FMS · Chevrolet K5 Blazer S RTR",
+        "url": "https://www.fmshobby.com/products/fms-1-24-fcx24-chevrolet-k5-blazer-rtr"
+      },
+      {
+        "label": "FMS · K5 Blazer manual, dimensions on p. 7",
+        "url": "https://cdn-files.myshopline.com/file/store/1772248208561/4f35f65a43e54b13b0e1f88fd1b38e31.pdf#page=7"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "kyosho-mini-z-lc300",
+    "aliases": [
+      "32533PW",
+      "MX-01",
+      "LC300"
+    ],
+    "brand": "Kyosho",
+    "model": "MINI-Z 4x4 Land Cruiser 300",
+    "scale": 24,
+    "body": "Toyota Land Cruiser 300",
+    "format": "RTR",
+    "price": 139.99,
+    "length": 207,
+    "width": 88.5,
+    "height": 90,
+    "wheelbase": 120,
+    "clearance": null,
+    "tires": 37,
+    "weight": 242,
+    "drive": "4WD",
+    "motor": "130 class",
+    "suspension": "3-link, solid axles",
+    "steering": "High-torque servo",
+    "battery": "4 × AAA alkaline",
+    "runtime": 60,
+    "summary": "The MX-01 chassis pairs a steel ladder frame with three-link suspension. Six included pinion gears let you trade speed for low-speed control.",
+    "notes": [
+      "Kyosho and Campbelltown Hobbies list 1:24. Motion RC lists the same 32533PW model at 1:27.",
+      "The truck weighs 242 g without batteries. It needs four AAA cells for driving and four for the radio, all sold separately."
+    ],
+    "sources": [
+      {
+        "label": "Kyosho America · 32533PW specifications",
+        "url": "https://kyoshoamerica.com/products/32533pw"
+      },
+      {
+        "label": "Kyosho · LC300 scale and dimensions",
+        "url": "https://rc.kyosho.com/en/miniz4x4-lc300"
+      },
+      {
+        "label": "Campbelltown Hobbies · 1:24 listing",
+        "url": "https://www.campbelltownhobbies.com.au/kyosho-1-24-mini-z-toyota-land-cruiser-300-preciou"
+      },
+      {
+        "label": "Motion RC · Conflicting 1:27 listing",
+        "url": "https://motionrc.com/products/kyosho-mini-z-4x4-pearl-white-toyota-land-cruiser-300-1-27-awd-truck-rtr-kyo32533pw"
+      }
+    ],
+    "evidence": "manufacturer",
+    "weightBasis": "without battery"
+  },
+  {
+    "id": "scx24-c10",
+    "aliases": [
+      "AXI-3408T2",
+      "Chevy C10"
+    ],
+    "brand": "Axial",
+    "model": "SCX24 Chevrolet C10",
+    "scale": 24,
+    "body": "1971 Chevrolet C10",
+    "format": "RTR",
+    "price": 149.99,
+    "length": 213,
+    "width": 99,
+    "height": 112,
+    "wheelbase": 132,
+    "clearance": 27,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "Dynamite 030 brushed, 88T",
+    "suspension": "Solid axles, oil-filled shocks",
+    "steering": "Axial AS-1 micro servo",
+    "battery": "7.4 V 350 mAh LiPo",
+    "runtime": null,
+    "summary": "The C10 is 12 mm shorter than the Base Camp and shares its 132 mm wheelbase. It comes with oil-filled shocks and Interco Super Swamper tires.",
+    "notes": [
+      "This is the orange AXI-3408T2. Three interchangeable grilles cover the 1967–1972 model years.",
+      "The box includes a Spektrum SLT2 radio, transmitter batteries and a USB charger."
+    ],
+    "sources": [
+      {
+        "label": "Axial · 1971 Chevrolet C10 (AXI-3408T2)",
+        "url": "https://www.axialadventure.com/product/axial-1-24-scx24-1971-chevrolet-c10-4x4-rtr-brushed-truck-battery-and-charger-included-orange/AXI-3408T2.html"
+      },
+      {
+        "label": "Great Hobbies · Steering servo and battery",
+        "url": "https://www.greathobbies.com/productinfo/?prod_id=AXL-3408T2"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "scx24-wrangler-jlu",
+    "aliases": [
+      "AXI00002V3T4",
+      "V3"
+    ],
+    "brand": "Axial",
+    "model": "SCX24 Jeep Wrangler JLU",
+    "scale": 24,
+    "body": "2019 Jeep Wrangler JLU",
+    "format": "RTR",
+    "price": 139.99,
+    "length": 198,
+    "width": 99,
+    "height": 104,
+    "wheelbase": 132,
+    "clearance": 25.5,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "Dynamite 030 brushed, 88T",
+    "suspension": "Solid axles, oil-filled shocks",
+    "steering": "Axial AS-1 micro servo",
+    "battery": "7.4 V 350 mAh LiPo",
+    "runtime": null,
+    "summary": "The Wrangler is 15 mm shorter than the C10 with the same wheelbase. One clip releases the hinged body for battery changes.",
+    "notes": [
+      "Axial discontinued the V3. The price comes from Michael’s RC Hobbies for the green AXI00002V3T4.",
+      "This version includes oil-filled shocks, Nitto Trail Grappler tires and two front bumper LEDs."
+    ],
+    "sources": [
+      {
+        "label": "Axial · Jeep Wrangler JLU V3 (AXI00002V3T4)",
+        "url": "https://www.axialadventure.com/product/axial-1-24-scx24-2019-jeep-wrangler-jlu-crc-4x4-rtr-brushed-rock-crawler-battery-and-charger-included-green/AXI00002V3T4.html"
+      },
+      {
+        "label": "Michael’s RC Hobbies · Green V3 price",
+        "url": "https://www.michaelsrchobbies.com/axi00002v3t4-124-scx24-green-2019-jeep-wrangler-jl.html"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "enduro24-sendero",
+    "aliases": [
+      "Team Associated",
+      "Associated Electrics",
+      "20181"
+    ],
+    "brand": "Element RC",
+    "model": "Enduro24 Sendero",
+    "scale": 24,
+    "body": "Sendero Trail Truck",
+    "format": "RTR",
+    "price": 89.99,
+    "length": 215,
+    "width": 102,
+    "height": null,
+    "wheelbase": 128,
+    "clearance": null,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "Front-mounted brushed motor",
+    "suspension": "4-link front and rear, coilovers",
+    "steering": "Chassis-mounted servo",
+    "battery": "3.7 V LiPo (1S)",
+    "runtime": null,
+    "summary": "The Sendero puts its motor over the front wheels for grip on climbs. A separate transfer case sends power to both axles.",
+    "notes": [
+      "Associated Electrics listed the red and blue 20181 at $89.99 and marked it out of stock.",
+      "A single-cell LiPo and charger come with the truck. The listing does not specify battery capacity."
+    ],
+    "sources": [
+      {
+        "label": "Associated Electrics · Enduro24 Sendero (20181)",
+        "url": "https://60years.associatedelectrics.com/enduro24-crawler-rtr-sendero-trail-truck/"
+      },
+      {
+        "label": "Element RC · Dimensions and drivetrain",
+        "url": "https://portal.associatedelectrics.com/element/cars_and_trucks/Enduro24/RTR/specs/"
+      },
+      {
+        "label": "Hobbies Direct · Motor and battery voltage",
+        "url": "https://hobbiesdirect.com.au/products/element-rc-enduro24-sendero-trail-truck-rc-rock-crawler-electric-4wd-124-scale-rtr-blue-red-20181-30971"
+      }
+    ],
+    "evidence": "manufacturer"
   }
 ]
