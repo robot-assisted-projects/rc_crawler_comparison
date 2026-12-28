@@ -1,5 +1,7 @@
 # Crawlbase
 
+[Open the live catalog](https://robot-assisted-projects.github.io/rc_crawler_comparison/)
+
 A searchable, static comparison site for small-scale RC crawlers. It uses React, TypeScript and Vite. There is no backend. Bookmarks stay in the current browser. Hosted comparisons use hash links that work without a routing service.
 
 ## Development
@@ -18,9 +20,9 @@ The dev server uses port 3000. Deploy the contents of `dist/` for normal hosting
 
 ## GitHub Pages
 
-Choose **Settings → Pages → Build and deployment → Source → GitHub Actions** in the repository. The [Pages workflow](.github/workflows/pages.yml) runs on pushes to the default branch. It installs locked dependencies with Node.js 24, runs the catalog tests, builds the app and publishes only `dist/`. A failed test or build stops the deployment.
+The live site uses **Settings → Pages → Deploy from a branch → gh-pages → / (root)**. The [Pages workflow](.github/workflows/pages.yml) runs on pushes to the default branch. It installs locked dependencies with Node.js 24, runs the catalog tests and builds the app. A failed test or build stops the deployment.
 
-If the workflow is already on the default branch when you enable Pages, open **Actions → Deploy Crawlbase to GitHub Pages → Run workflow** and select that branch. The deployment job reports the site URL. Later pushes, including edits to the JSON catalog, trigger fresh builds automatically.
+Only the compiled site is copied to `gh-pages`. GitHub Pages publishes from that branch. Make all changes to the source and data on the default branch. The next publication replaces generated assets. To redeploy manually, open **Actions → Deploy Crawlbase to GitHub Pages → Run workflow** and select the default branch.
 
 Vite uses relative asset URLs so the same build works at the domain root and under a project path such as `/rc_crawler_comparison/`. Comparison links use URL fragments, so refreshing a shared link needs no server redirects.
 
