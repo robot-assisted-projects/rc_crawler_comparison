@@ -1,0 +1,54 @@
+# Crawlbase
+
+A searchable, static comparison site for small-scale RC crawlers. It uses React, TypeScript and Vite. There is no backend. Bookmarks stay in the current browser. Hosted comparisons use hash links that work without a routing service.
+
+## Development
+
+Use Node.js 24 and npm.
+
+```sh
+npm ci
+npm run dev
+npm test
+npm run build
+npm run standalone
+```
+
+The dev server uses port 3000. Deploy the contents of `dist/` for normal hosting. The separate standalone build writes `standalone/index.html` with all photos, code and fonts embedded. The copy-link action is available on the hosted site. Source links require an internet connection.
+
+## GitHub Pages
+
+Choose **Settings → Pages → Build and deployment → Source → GitHub Actions** in the repository. The [Pages workflow](.github/workflows/pages.yml) runs on pushes to the default branch. It installs locked dependencies with Node.js 24, runs the catalog tests, builds the app and publishes only `dist/`. A failed test or build stops the deployment.
+
+If the workflow is already on the default branch when you enable Pages, open **Actions → Deploy Crawlbase to GitHub Pages → Run workflow** and select that branch. The deployment job reports the site URL. Later pushes, including edits to the JSON catalog, trigger fresh builds automatically.
+
+Vite uses relative asset URLs so the same build works at the domain root and under a project path such as `/rc_crawler_comparison/`. Comparison links use URL fragments, so refreshing a shared link needs no server redirects.
+
+## Changing the catalog
+
+All factual records and photo credits live in `data/`. The site imports these files locally. Editing React components does not require changing the underlying records. Use **About → Download catalog data (JSON)** to export the complete catalog, credits and unverified entries together.
+
+| File | Contents |
+| --- | --- |
+| `micro.json` | 1:43 and 1:36 vehicles, including all 12 HB R43 variants under R4302 |
+| `mini.json` | 1:24 vehicles and the DIY project |
+| `large.json` | 1:18 vehicles |
+| `unverified.json` | Unresolved identities and links to separately documented alternatives |
+| `metadata.json` | Research date and measurement units |
+| `photos.json` | Original image URL, source credit and WebP filename by model ID |
+
+To add a vehicle, copy a record in the appropriate JSON file and give it a unique, stable lowercase ID. The ID connects the record to bookmarks, comparison links and photos. Use the denominator for scale, millimeters for lengths, grams for weight and minutes for run time. `tires` is the outer diameter. Set unknown values to `null`. A price is a snapshot of a US dollar listing. For a local listing only, keep `price` null and provide `localPrice` with currency, from and to. A local listing does not enter USD range calculations.
+
+Record the source links and describe conflicting measurements, variants or uncertainty in `notes`. The evidence category identifies the kind of primary source. It does not establish independent verification. Check the relevant sources before buying, especially for included electronics, battery capacity and regional pricing.
+
+Add a corresponding WebP under `assets/images/` and credit it in `photos.json`. Product photos belong to their respective owners. The MRC24 photo is a community build. The Electrobotic photo shows retail packaging. Confirm image usage rights before publishing a public copy.
+
+## Changing the interface
+
+- `src/layout.ts` sets the featured order. Other entries appear afterward.
+- `src/catalog.ts` defines the field types, comparison groups, search, units, filtering and sorting.
+- `src/Browse.tsx`, `src/Compare.tsx` and `src/Dialogs.tsx` contain the main views.
+- `src/main.tsx` handles navigation, bookmarks and selection state.
+- `src/ui.tsx` and `src/style.css` contain shared UI and styling. Product framing is controlled by CSS. A missing photo falls back to a text label.
+
+Run `npm test` after catalog changes. It checks required fields, units, URLs, image files, search, filtering and sorting. Run the build to type-check the application and refresh the generated files.

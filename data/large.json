@@ -1,0 +1,241 @@
+[
+  {
+    "id": "jjrc-c8809",
+    "brand": "JJRC",
+    "model": "C8809",
+    "scale": 18,
+    "body": "Jeep Cherokee",
+    "format": "RTR",
+    "price": 99,
+    "length": 280,
+    "width": 133,
+    "height": 123,
+    "wheelbase": 150,
+    "clearance": 40,
+    "clearancePoint": "chassis center",
+    "tires": 60,
+    "weight": 598.3,
+    "drive": "4WD",
+    "motor": "370 brushed",
+    "suspension": "4-link, solid axles",
+    "steering": "Proportional, 9 g metal-gear servo",
+    "battery": "7.4 V 600 mAh Li-ion",
+    "runtime": 40,
+    "summary": "The Cherokee-style C8809 is 20 mm longer than the C8801. Both use a 150 mm wheelbase, so the extra length adds overhang.",
+    "notes": [
+      "Specs and price cover the standard version. The upgrade kit adds metal shocks, driveshafts and stainless steel links.",
+      "JJRC lists 40+ minutes on a 600 mAh battery. Makerfire lists a 500 mAh pack.",
+      "JJRC shows the car at 598.3 g. JJRC Toys gives a 510 g body weight.",
+      "The diagram measures 40 mm under the center of the chassis. The axles sit lower."
+    ],
+    "sources": [
+      {
+        "label": "JJRC · Standard C8809",
+        "url": "https://jjrcmodel.com/products/jjrc-c8809-1-18-rc-crawler"
+      },
+      {
+        "label": "JJRC Toys · Chassis and steering",
+        "url": "https://www.jjrctoys.com/jjrc-cars/375-jjrc-c8809-24ghz-4wd-brushed-rc-truck.html"
+      },
+      {
+        "label": "Makerfire · Alternate battery and weight listing",
+        "url": "https://shop.makerfire.com/products/jjrc-c8809-1-18-4wd-rc-rock-crawler-jeep-cherokee-off-road-truck"
+      },
+      {
+        "label": "JJRC · Vehicle and box weights",
+        "url": "https://cdn.shopify.com/s/files/1/0687/8655/2934/files/GB7009_---__19.jpg?v=1776410431"
+      },
+      {
+        "label": "JJRC · Chassis dimensions",
+        "url": "https://cdn.shopify.com/s/files/1/0687/8655/2934/files/GB7009_---__14.jpg?v=1776410411"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "jjrc-c8801",
+    "brand": "JJRC",
+    "model": "C8801",
+    "scale": 18,
+    "body": "Jeep Wrangler",
+    "format": "RTR",
+    "price": 99,
+    "length": 260,
+    "width": 130,
+    "height": 120,
+    "wheelbase": 150,
+    "clearance": 40,
+    "clearancePoint": "chassis center",
+    "tires": 60,
+    "weight": 586,
+    "drive": "4WD",
+    "motor": "370 brushed",
+    "suspension": "4-link, solid axles",
+    "steering": "Proportional, 9 g metal-gear servo",
+    "battery": "7.4 V 600 mAh Li-ion",
+    "runtime": 40,
+    "summary": "A clipless Wrangler-style body sits over a four-link chassis. A third radio channel controls the grille spotlight.",
+    "notes": [
+      "JJRC Toys lists a 10–40 minute runtime. The figure shown is the upper end.",
+      "JJRC shows the standard model at 586 g. Retailers list different weights and omit the weighing conditions.",
+      "The diagram measures 40 mm under the center of the chassis. The axles sit lower."
+    ],
+    "sources": [
+      {
+        "label": "JJRC · Standard C8801",
+        "url": "https://jjrcmodel.com/products/jjrc-c8801-1-18-rc-crawler"
+      },
+      {
+        "label": "JJRC Toys · Chassis and steering",
+        "url": "https://www.jjrctoys.com/jjrc-cars/369-jjrc-c8801-118-24ghz-4wd-off-road-rc-crawler.html"
+      },
+      {
+        "label": "Makerfire · Alternate weight",
+        "url": "https://shop.makerfire.com/products/jjrc-c8801-1-18-4wd-rc-rock-crawler-truck-with-led-lights"
+      },
+      {
+        "label": "JJRC · Standard model weight",
+        "url": "https://cdn.shopify.com/s/files/1/0687/8655/2934/files/11_64b9a825-9c8c-4589-8755-46cfcedd9519.jpg?v=1779261533"
+      },
+      {
+        "label": "JJRC · Chassis dimensions",
+        "url": "https://cdn.shopify.com/s/files/1/0687/8655/2934/files/10_e3485012-f7b6-410a-8368-f4bf3dc51aa4.jpg?v=1779261533"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "jjrc-c8801-pro",
+    "brand": "JJRC",
+    "model": "C8801 Pro",
+    "scale": 18,
+    "body": "Jeep Wrangler",
+    "format": "RTR",
+    "price": 125,
+    "length": 260,
+    "width": 130,
+    "height": 120,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "370 brushed",
+    "suspension": "4-link, adjustable hydraulic shocks",
+    "steering": "Proportional, 9 g metal-gear servo",
+    "battery": "7.4 V 600 mAh Li-ion",
+    "runtime": 40,
+    "summary": "The black Pro adds a two-speed gearbox, hydraulic shocks, a metal driveshaft and metal wheel hubs to the Wrangler platform.",
+    "notes": [
+      "JJRC and JJRC Toys quote 40 minutes. Makerfire estimates 30 minutes for the YW Pro.",
+      "The Pro’s wheelbase and tire size are unconfirmed. Retailers quote 490 g and 1,150 g without clarifying what they weighed."
+    ],
+    "sources": [
+      {
+        "label": "JJRC · Black Pro option",
+        "url": "https://jjrcmodel.com/products/jjrc-c8801-1-18-rc-crawler?variant=44400815308902"
+      },
+      {
+        "label": "Makerfire · C8801 YW Pro",
+        "url": "https://shop.makerfire.com/products/jjrc-8801-yw-pro-1-18-4wd-rc-rock-crawler-full-proportional-off-road-climbing-truck"
+      },
+      {
+        "label": "JJRC Toys · Pro servo and suspension",
+        "url": "https://www.jjrctoys.com/jjrc-cars/1922-jjrc-c8801-pro-118-4wd-climbing-off-road-rc-crawler.html"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "austar-ax8560",
+    "brand": "Austar",
+    "model": "AX8560",
+    "scale": 18,
+    "body": "Jeep Wrangler",
+    "format": "RTR",
+    "price": 85.99,
+    "length": 260,
+    "width": 130,
+    "height": 120,
+    "wheelbase": 150,
+    "clearance": 40,
+    "clearancePoint": "chassis center",
+    "tires": 60,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "370 brushed",
+    "suspension": "Solid axles, coil springs",
+    "steering": "Proportional",
+    "battery": "7.4 V 500 mAh",
+    "runtime": 40,
+    "summary": "A Wrangler-style truck with proportional controls, a brushed 370 motor and a third channel for the grille lights.",
+    "notes": [
+      "Also sold as AX-8560. Check individual part dimensions before fitting Traxxas TRX-4M upgrades.",
+      "Retailers list 900–950 g without clarifying whether that includes the radio and accessories.",
+      "The gray truck in the Banggood gallery has tires marked 60 × 21 mm. The orange version shows a different tread pattern.",
+      "The diagram measures 40 mm under the center of the chassis. The axles sit lower."
+    ],
+    "sources": [
+      {
+        "label": "Banggood USA · Price and photos",
+        "url": "https://usa.banggood.com/AUSTAR-AX8560-1-or-18-2_4G-RTR-Waterproof-RC-Car-Full-Proportional-Rock-Crawler-LED-Light-Off-Road-Climbing-Truck-Vehicles-Models-Toys-p-1999075.html"
+      },
+      {
+        "label": "Alexnld · Dimensions and electronics",
+        "url": "https://alexnld.com/product/austar-ax8560-1-18-2-4g-rtr-waterproof-rc-car-full-proportional-rock-crawler-led-light-off-road-climbing-truck-vehicles-models-toys/"
+      },
+      {
+        "label": "Alexnld · Chassis dimensions",
+        "url": "https://alexnld.com/wp-content/uploads/2023/10/98c02e03-ecfe-48ec-8e24-4a4a4e7009be-0.jpg"
+      },
+      {
+        "label": "Banggood USA · Gray model tire markings",
+        "url": "https://imgaz2.staticbg.com/thumb/large/oaupload/banggood/images/E6/76/96fc18f2-a4f4-46c9-92cc-9eae1c16066e.jpg.webp"
+      },
+      {
+        "label": "Toucan RC Hobby · AX-8560 drivetrain",
+        "url": "https://www.toucanhobby.com/products/ax-8560-rtr-gy-dzn1"
+      }
+    ],
+    "evidence": "retailer"
+  },
+  {
+    "id": "electrobotic-rock-crawler",
+    "brand": "Electrobotic",
+    "model": "Rock Crawler 4WD",
+    "scale": 18,
+    "body": "Rock buggy",
+    "format": "RTR",
+    "price": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "4 motors (unverified)",
+    "suspension": "Coil springs",
+    "steering": null,
+    "battery": "3.7 V rechargeable",
+    "runtime": null,
+    "summary": "An open-cage buggy with a 2.4 GHz radio and rechargeable battery. The packaging advertises four motors, but their layout is unconfirmed.",
+    "notes": [
+      "Toycra and the packaging both claim four motors. The available product details do not show how many drive the wheels.",
+      "Toycra lists ₹2,499–₹2,599 depending on color and marked the model sold out. No USD price was available."
+    ],
+    "sources": [
+      {
+        "label": "Toycra · Product details and packaging",
+        "url": "https://toycra.com/products/rock-crawler-off-roader-car"
+      }
+    ],
+    "evidence": "retailer",
+    "localPrice": {
+      "currency": "INR",
+      "from": 2499,
+      "to": 2599
+    }
+  }
+]

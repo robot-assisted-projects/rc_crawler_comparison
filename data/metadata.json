@@ -1,0 +1,15 @@
+{
+  "name": "Crawlbase",
+  "checked": "2026-12-28",
+  "units": {
+    "price": "USD",
+    "length": "mm",
+    "width": "mm",
+    "height": "mm",
+    "wheelbase": "mm",
+    "clearance": "mm",
+    "tires": "mm diameter",
+    "weight": "g",
+    "runtime": "minutes"
+  }
+}

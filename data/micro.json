@@ -1,0 +1,256 @@
+[
+  {
+    "id": "ldarc-x43",
+    "brand": "LDARC",
+    "model": "X43",
+    "scale": 43,
+    "body": "LAA SUV",
+    "format": "RTR",
+    "price": 112,
+    "length": 100,
+    "width": 52.8,
+    "height": 53,
+    "wheelbase": 56,
+    "clearance": 5.75,
+    "tires": 21.5,
+    "weight": 93,
+    "drive": "4WD",
+    "motor": "716",
+    "suspension": "Solid axles with shocks",
+    "steering": "Proportional, S17E servo",
+    "battery": "3.7 V 230 mAh Li-ion",
+    "runtime": 80,
+    "summary": "Three speed settings and proportional steering give the X43 fine control on tabletop courses. It has a metal front bumper and wheel hubs.",
+    "notes": [
+      "The RTR package includes an eight-channel CT01 transmitter. The BNR version requires a separate radio.",
+      "LDARC claims up to 80 minutes of driving. Banggood specifies that the lights must be off.",
+      "Price is Makerfire’s regular RTR listing. The retailer showed the model as sold out."
+    ],
+    "sources": [
+      {
+        "label": "LDARC · X43 specifications",
+        "url": "https://www.ldarc.com/X43Crawler-en.html"
+      },
+      {
+        "label": "Makerfire · RTR pricing",
+        "url": "https://shop.makerfire.com/products/ldarc-x43-1-43-simulation-rtr-crawler-rc-car-fulltime-4wd-desktop-off-roader-remote-control-mini-climbing-vehicle"
+      },
+      {
+        "label": "Banggood · X43 variants and runtime",
+        "url": "https://www.banggood.com/LDARC-X43-1-or-43-2_4G-4WD-RC-Car-Rock-Crawler-Mini-Climbing-LED-Light-Off-Road-Vehicles-Models-Remote-Control-Racing-Toys-p-1998293.html?ID=6325535"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "hb-r4302",
+    "brand": "HB Toys",
+    "model": "R4302",
+    "scale": 43,
+    "body": "Land Cruiser LC76 style",
+    "format": "RTR",
+    "price": 35.99,
+    "length": 120,
+    "width": 50,
+    "height": 50,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": 100,
+    "drive": "4WD",
+    "motor": null,
+    "suspension": null,
+    "steering": "Proportional with trim",
+    "battery": "3.7 V 240 mAh",
+    "runtime": 20,
+    "summary": "This yellow LC76-style crawler represents the R4301–R4312 series. Drive it with the included radio or a compatible phone.",
+    "notes": [
+      "The R4302 listing gives approximate dimensions of 120 × 50 × 50 mm and at least 20 minutes of driving. Yikong RC lists 115 × 50 × 53 mm and about 30 minutes for the series.",
+      "Huangbo Toys and BestBuyBoxes list a 240 mAh battery. YOUCLIQ lists 180 mAh. Check the included battery before ordering.",
+      "Yikong RC lists the same price for all 12 versions. The transmitter takes two AA batteries.",
+      "Yikong RC groups the body options as TLC (R4301, R4302, R4303), LRD (R4304, R4305, R4306), JW (R4307, R4308, R4309) and MB (R4310, R4311, R4312)."
+    ],
+    "sources": [
+      {
+        "label": "Huangbo Toys · R4301–R4303 specifications",
+        "url": "https://www.huangbotoys.com/hb-toys-mini-rc-car/2807-1599-huangbotoys-hb-r43-1-43-mini-crawler-hb-r4301-r4302-r4303-for-kids.html#/16-color-yellow"
+      },
+      {
+        "label": "YOUCLIQ · R4302 specifications",
+        "url": "https://youcliq.com/product/hb-toys-r4302-lc76-1-43-4wd-mini-rc-crawler-yellow/"
+      },
+      {
+        "label": "Yikong RC · R4301–R4312 pricing and variants",
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids"
+      },
+      {
+        "label": "BestBuyBoxes · R43 series specifications",
+        "url": "https://bestbuyboxes.com/products/hb-toys-1-43-mini-rc-rock-crawler-4wd-app-remote"
+      }
+    ],
+    "evidence": "retailer",
+    "variants": [
+      {
+        "code": "R4301",
+        "body": "Land Cruiser LC76 · White",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647107315"
+      },
+      {
+        "code": "R4302",
+        "body": "Land Cruiser LC76 · Desert Yellow",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647140083"
+      },
+      {
+        "code": "R4303",
+        "body": "Land Cruiser LC76 · Silver Black",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647172851"
+      },
+      {
+        "code": "R4304",
+        "body": "Land Rover Defender · Yellow",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647205619"
+      },
+      {
+        "code": "R4305",
+        "body": "Land Rover Defender · Orange",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647238387"
+      },
+      {
+        "code": "R4306",
+        "body": "Land Rover Defender · Blue",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647271155"
+      },
+      {
+        "code": "R4307",
+        "body": "Jeep Wrangler · Red",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647303923"
+      },
+      {
+        "code": "R4308",
+        "body": "Jeep Wrangler · Silver",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647336691"
+      },
+      {
+        "code": "R4309",
+        "body": "Jeep Wrangler · Purple",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647369459"
+      },
+      {
+        "code": "R4310",
+        "body": "Mercedes-Benz G-Class · Black",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647402227"
+      },
+      {
+        "code": "R4311",
+        "body": "Mercedes-Benz G-Class · Silver",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647434995"
+      },
+      {
+        "code": "R4312",
+        "body": "Mercedes-Benz G-Class · Green",
+        "price": 35.99,
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids?variant=67691647467763"
+      }
+    ]
+  },
+  {
+    "id": "wnf-z6761",
+    "brand": "Wen Nan Feng",
+    "model": "Z6761",
+    "scale": 43,
+    "body": "Land Rover Defender 110",
+    "format": "RTR",
+    "price": 57.99,
+    "length": 105,
+    "width": 55,
+    "height": 55,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": 98.6,
+    "drive": "4WD",
+    "motor": "Mini brushed",
+    "suspension": "Articulated solid axles",
+    "steering": "Proportional with trim",
+    "battery": "3.7 V 250 mAh Li-ion",
+    "runtime": 20,
+    "summary": "This licensed 1993 Land Rover Defender 110 pickup has two speed modes, front and rear drive shafts and working lights.",
+    "notes": [
+      "Z6761 is the model code. Wen Nan Feng (WNF) sells this Defender internationally under the BRRRRT brand.",
+      "Price is for the ChinaHobbyLine package with transmitter. Some sellers offer the truck on its own.",
+      "The specification sheets give about 20 minutes of runtime. BRRRRT’s FAQ quotes a longer 30–45 minutes. Battery capacity comes from Banggood."
+    ],
+    "sources": [
+      {
+        "label": "ChinaHobbyLine · WNF Defender pricing",
+        "url": "https://chinahobbyline.com/products/1-43-land-rover-defender-110-pick-up-rc-crawler"
+      },
+      {
+        "label": "BRRRRT · Defender specifications and FAQ",
+        "url": "https://brrrrt.com/products/licensed-1-43-land-rover-defender-110-rc-crawler"
+      },
+      {
+        "label": "Banggood · Z6761 motor and battery",
+        "url": "https://www.banggood.com/Z6761-1-or-43-2_4G-4WD-for-Land-Rover-1993-110-Official-Licensed-Mini-RC-Car-Rock-Crawler-Off-Road-Climbing-Pickup-Truck-LED-Light-Full-Proportional-Control-Desktop-Micro-Vehicles-Models-Toys-p-2054976.html"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "jiabaile-3601",
+    "brand": "Jiabaile",
+    "model": "3601",
+    "scale": 36,
+    "body": "Two-door SUV",
+    "format": "RTR",
+    "price": 49.99,
+    "length": 125,
+    "width": 60,
+    "height": 60,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": 100,
+    "drive": "4WD",
+    "motor": "716 brushed",
+    "suspension": "Multi-link with dampers",
+    "steering": "Proportional",
+    "battery": "3.7 V 200 mAh Li-ion",
+    "runtime": 60,
+    "summary": "This 1:36 crawler features a low-geared drivetrain and three throttle limits. The yellow 3601 is longer and narrower than the blue 3602.",
+    "notes": [
+      "The 3601 is a confirmed 1:36 crawler. The catalog lists 1:43 drift cars, but a 1:43 Jiabaile crawler remains unverified.",
+      "Jiabaile and Yikong RC list up to 60 minutes of runtime. Banggood lists about 30 minutes and a running weight of roughly 100 g."
+    ],
+    "sources": [
+      {
+        "label": "Jiabaile · 3601 specifications and price",
+        "url": "https://www.jiabaile.net/products/jbl-rc-jiabaile-3601-1-36-rtr-off-road-mini-rc-crawler-for-kids-and-adults"
+      },
+      {
+        "label": "Yikong RC · 3601 and 3602 drivetrain",
+        "url": "https://www.yikongrc.net/products/jiabaile-3601-3602-1-36-mini-rc-crawler"
+      },
+      {
+        "label": "Banggood · 3601 and 3602 dimensions",
+        "url": "https://www.banggood.com/JIABAILE-3601-3602-RTR-1-or-36-2_4G-4WD-RC-Car-Rock-Crawler-Off-Road-Climbing-Truck-LED-Lights-Full-Proportional-Vehicles-Models-Toys-p-2033703.html"
+      },
+      {
+        "label": "Jiabaile · 1:43 drift range",
+        "url": "https://www.jiabaile.net/collections/jiabaile-1-43-drift-rc-cars"
+      }
+    ],
+    "evidence": "retailer"
+  }
+]

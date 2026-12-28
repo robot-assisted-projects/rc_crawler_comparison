@@ -1,0 +1,113 @@
+[
+  {
+    "id": "scx24-base-camp",
+    "brand": "Axial",
+    "model": "SCX24 Base Camp",
+    "scale": 24,
+    "body": "Pickup",
+    "format": "RTR",
+    "price": 119.99,
+    "length": 225,
+    "width": 105,
+    "height": 98,
+    "wheelbase": 132,
+    "clearance": 17,
+    "tires": null,
+    "weight": 226.8,
+    "drive": "4WD",
+    "motor": "Dynamite 030 brushed, 88T",
+    "suspension": "Solid axles, friction shocks",
+    "steering": "Axial AS-1 micro servo",
+    "battery": "7.4 V 350 mAh LiPo",
+    "runtime": null,
+    "summary": "A compact pickup with a 132 mm wheelbase and worm gears in both axles. The body hinges open for quick battery changes.",
+    "notes": [
+      "Axial includes a Spektrum SLT2 radio, transmitter batteries and a USB charger.",
+      "The stock Falken Wildpeak M/T tires fit 1-inch wheels. Axial does not specify the tire diameter."
+    ],
+    "sources": [
+      {
+        "label": "Axial · SCX24 Base Camp (AXI-1219)",
+        "url": "https://www.axialadventure.com/product/axial-1-24-scx24-base-camp-4wd-rock-crawler-brushed-rtr-with-battery-and-charger/AXI-1219.html"
+      },
+      {
+        "label": "Axial · Falken M/T wheel and tire set",
+        "url": "https://www.axialadventure.com/product/axial-1.0-black-rhino-primm-and-falken-m-t-tires-4-scx24/AXI-1538.html"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "scx24-gladiator",
+    "brand": "Axial",
+    "model": "SCX24 Jeep Gladiator",
+    "scale": 24,
+    "body": "Jeep JT Gladiator",
+    "format": "RTR",
+    "price": 139.99,
+    "length": 250,
+    "width": 122,
+    "height": 107,
+    "wheelbase": 155,
+    "clearance": null,
+    "tires": null,
+    "weight": 269.6,
+    "drive": "4WD",
+    "motor": "Dynamite 030 brushed, 88T",
+    "suspension": "Solid axles, oil-filled shocks",
+    "steering": "Front-wheel servo",
+    "battery": "7.4 V 350 mAh LiPo",
+    "runtime": null,
+    "summary": "The Gladiator stretches the SCX24 wheelbase by 23 mm compared with the Base Camp. It comes with oil-filled shocks and two LED lights in the front bumper.",
+    "notes": [
+      "Specifications cover the V2. Axial listed the green version on backorder at the quoted price.",
+      "The package includes a Spektrum SLT2 radio, transmitter batteries and a USB charger.",
+      "The 1-inch measurement for the Nitto Trail Grappler M/T tires refers to the wheel diameter."
+    ],
+    "sources": [
+      {
+        "label": "Axial · SCX24 Jeep Gladiator (AXI00005V2)",
+        "url": "https://www.axialadventure.com/product/axial-1-24-scx24-jeep-jt-gladiator-4wd-rock-crawler-brushed-rtr/AXI00005V2.html"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "mrc24",
+    "brand": "DIY",
+    "model": "MRC24",
+    "scale": 24,
+    "body": "Open chassis",
+    "format": "DIY",
+    "price": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "4 × N20 brushed gearmotors",
+    "suspension": "Links with four dampers",
+    "steering": "8 mm servo",
+    "battery": "7.4 V LiPo (2S)",
+    "runtime": null,
+    "summary": "Each wheel has its own geared motor. The builder prints the chassis, axles and wheels, then adds electronics and hardware.",
+    "notes": [
+      "The designer describes the scale as approximate. Finished dimensions, cost and runtime depend on the parts you choose.",
+      "The example uses 6 V, 200 rpm N20 motors. A three-channel radio can vary power between the front and rear axles."
+    ],
+    "sources": [
+      {
+        "label": "Printables · Designer’s parts list",
+        "url": "https://www.printables.com/model/821780-mrc24-3d-printed-micro-rc-rock-crawler"
+      },
+      {
+        "label": "Hackster.io · Assembly and controls",
+        "url": "https://www.hackster.io/news/mrc24-3d-printed-micro-rock-crawler-e340b55e966f"
+      }
+    ],
+    "evidence": "community"
+  }
+]

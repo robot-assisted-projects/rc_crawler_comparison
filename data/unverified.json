@@ -1,0 +1,25 @@
+[
+  {
+    "id": "jiabaile-143",
+    "brand": "Jiabaile",
+    "model": "1:43 crawler",
+    "scale": 43,
+    "summary": "Jiabaile lists its 1:43 cars as drift models. The mini crawlers in its catalog use a 1:36 scale.",
+    "notes": [
+      "A 1:43 crawler model number remains unconfirmed. Check the packaging for the model code and scale.",
+      "Jiabaile’s 3601 and 3602 are documented 1:36 crawlers. Their specifications are excluded here."
+    ],
+    "sources": [
+      {
+        "label": "Jiabaile · 1:43 drift range",
+        "url": "https://www.jiabaile.net/collections/jiabaile-1-43-drift-rc-cars"
+      },
+      {
+        "label": "Jiabaile · 1:36 crawler range",
+        "url": "https://www.jiabaile.net/collections/jiabaile-1-36-mini-rc-crawler"
+      }
+    ],
+    "evidence": "unverified",
+    "alternative": "jiabaile-3601"
+  }
+]
