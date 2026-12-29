@@ -342,7 +342,8 @@ kbd {
   font-size: 14px;
   height: 38px;
   letter-spacing: -0.012em;
-  padding: 0 18px;
+  padding: 0 15px;
+  white-space: nowrap;
   font-weight: 550;
 }
 .pill:hover,
@@ -434,6 +435,14 @@ kbd {
   gap: 6px 16px;
   flex-wrap: wrap;
   margin: -3px 0 18px;
+}
+.exact-scale {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 6px 7px;
+  font-size: 13px;
+  color: var(--ink);
+  background: white;
 }
 .result-count button {
   color: var(--ink);
@@ -527,6 +536,38 @@ kbd {
 .photo.furitek-fx118 {
   --size: 87%;
   --pos: 53;
+}
+.photo.redcat-ascent-32-v2 {
+  --size: 84%;
+  --pos: 44;
+}
+.photo.redcat-ascent-32-v2 img {
+  clip-path: inset(0 0 24%);
+}
+.photo.furitek-fx132-nomad {
+  --size: 75%;
+  --pos: 40;
+}
+.photo.orlandoo-oh32a03 {
+  --size: 90%;
+}
+.photo.orlandoo-oh35a01 {
+  --size: 94%;
+  --pos: 31;
+}
+.photo.jjrc-c8842,
+.photo.austar-ax30 {
+  --size: 79%;
+  --pos: 52;
+}
+.photo.furitek-krawl-30-trail-pro,
+.photo.furitek-krawl-30-comp,
+.photo.furitek-krawl-buggy-30-4ws {
+  --size: 76%;
+  --pos: 52;
+}
+.photo:is(.furitek-krawl-30-trail-pro, .furitek-krawl-30-comp, .furitek-krawl-buggy-30-4ws) img {
+  filter: brightness(1.13) contrast(1.05);
 }
 .photo.enduro24-sendero {
   --size: 104%;
@@ -685,6 +726,10 @@ kbd {
   text-transform: uppercase;
   color: #70747a;
   display: block;
+}
+.cards:not(.as-list) .model-info .brand {
+  width: max-content;
+  max-width: calc(100% + 68px);
 }
 .model-info h2 {
   font-size: clamp(17px, 1.38vw, 20px);
@@ -1321,7 +1366,7 @@ td strong {
 .scale-chart > div {
   display: grid;
   align-items: center;
-  grid-template-columns: 34px 1fr 100px;
+  grid-template-columns: 58px 1fr 100px;
   gap: 12px;
   text-align: right;
   font-size: 12px;
@@ -1445,6 +1490,13 @@ td strong {
   font-size: 12px;
 }
 @media (max-width: 580px) {
+  .scale-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .result-count {
+    gap: 6px 10px;
+  }
   .guide-topics button {
     flex: 1 0 auto;
     font-size: clamp(11px, 3.15vw, 14px);
@@ -1638,7 +1690,7 @@ td .notes {
     --pad: 17px;
   }
   .scale-tabs .pill {
-    padding-inline: 16px;
+    padding-inline: 10px;
   }
   .as-list .card {
     grid-template-columns: 134px 1fr 72px 29% 140px;
@@ -1667,15 +1719,24 @@ td .notes {
   .intro .search {
     width: 290px;
   }
-  .toolbar,
-  .tools-right {
-    gap: 13px;
+  .toolbar {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 14px;
+  }
+  .toolbar > .divider {
+    display: none;
   }
   .scale-tabs {
-    gap: 6px;
+    grid-column: 1 / -1;
+    gap: 8px;
   }
   .scale-tabs .pill {
-    padding-inline: 14px;
+    flex: 1 0 auto;
+    padding-inline: 8px;
+  }
+  .tools-right {
+    gap: 13px;
   }
   .as-list .card {
     grid-template-columns: 128px 1fr 92px 134px;
@@ -1836,26 +1897,11 @@ td .notes {
     height: 44px;
   }
   .toolbar {
-    display: grid;
-    grid-template-columns: auto 1fr;
     margin-bottom: 15px;
-    gap: 14px;
-  }
-  .toolbar > .divider {
-    display: none;
-  }
-  .scale-tabs {
-    grid-column: 1/3;
-    gap: 8px;
   }
   .scale-tabs .pill {
-    flex: 1;
-    padding: 0 6px;
+    padding-inline: 6px;
     height: 36px;
-    white-space: nowrap;
-  }
-  .scale-tabs .pill:first-child {
-    flex: 1.35;
   }
   .tools-right {
     gap: 10px;
@@ -2150,7 +2196,8 @@ td .notes {
     padding: 12px;
   }
   .scale-chart > div {
-    grid-template-columns: 30px 1fr 90px;
+    grid-template-columns: 54px 1fr 90px;
+    gap: 6px;
     font-size: 11px;
   }
 }
@@ -2262,7 +2309,7 @@ td .notes {
   }
 }
 @media (max-width: 349px) {
-  .scale-tabs .pill {
+  .exact-scale {
     font-size: 12px;
     padding-inline: 3px;
   }

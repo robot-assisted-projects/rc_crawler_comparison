@@ -21,7 +21,9 @@ import {
   ratingFields,
   ratings,
   matches,
-  scales,
+  scaleGroups,
+  scaleGroup,
+  inScale,
   sortResults,
   sorts,
   type Crawler,
@@ -33,9 +35,9 @@ import { CheckBox, ProductImage, Save, SearchField } from './ui'
 import { FilterDialog } from './Dialogs'
 
 interface Props {
-  scale: number
+  scale: string
   brushless: boolean
-  setScale: (scale: number, brushless?: boolean) => void
+  setScale: (scale: string, brushless?: boolean) => void
   savedPage: boolean
   saved: string[]
   selected: string[]
@@ -60,6 +62,8 @@ function Card({ item, data }: { item: Crawler; data: Props }) {
         <div className="brand">
           {item.brand}
           {item.motorType === 'Brushless' && <span className="motor-label"> · Brushless</span>}
+          {item.format === 'Kit' && ' · Kit'}
+          {item.format === 'ARTR' && ' · ARTR'}
         </div>
         <h2>
           <button
@@ -83,7 +87,7 @@ function Card({ item, data }: { item: Crawler; data: Props }) {
       ) : (
         <div className="price missing">{item.format === 'DIY' ? 'DIY build' : 'Price unknown'}</div>
       )}
-      {item.length == null ? (
+      {item.length == null && item.wheelbase == null && item.weight == null ? (
         <p className="alt-info">{item.summary}</p>
       ) : (
         <dl className="specs">
@@ -135,7 +139,7 @@ export function Browse(props: Props) {
   const search = useRef<HTMLInputElement>(null)
   function reset() {
     setQuery('')
-    setScale(0, false)
+    setScale('', false)
     setFilters(emptyFilters)
   }
   useEffect(() => {
@@ -159,8 +163,9 @@ export function Browse(props: Props) {
     setQuery('')
     setFilters(emptyFilters)
   }, [savedPage])
+  const group = scaleGroup(scale)
   const items = savedPage ? crawlers.filter((c) => saved.includes(c.id)) : crawlers
-  const relevant = items.filter((c) => (!scale || c.scale === scale) && matches(c, query))
+  const relevant = items.filter((c) => inScale(c.scale, scale) && matches(c, query))
   const results = sortResults(
     relevant.filter((c) => filtered(c, filters)),
     sort,
@@ -176,8 +181,8 @@ export function Browse(props: Props) {
     (c) =>
       !savedPage &&
       !selectedFields.length &&
-      (!scale || scale === c.scale) &&
-      (scale === c.scale || query.trim().length > 1 || filters.brands.includes(c.brand)) &&
+      inScale(c.scale, scale) &&
+      (scale || query.trim().length > 1 || filters.brands.includes(c.brand)) &&
       (!filters.brands.length || filters.brands.includes(c.brand)) &&
       query
         .toLowerCase()
@@ -215,14 +220,17 @@ export function Browse(props: Props) {
       {!emptySaved && (
         <div className="toolbar">
           <div className="scale-tabs" role="group" aria-label="Filter by scale">
-            {[0, ...scales].map((s) => (
+            <button className="pill" aria-pressed={!group} onClick={() => setScale('')}>
+              All scales
+            </button>
+            {scaleGroups.map(({ key, label }) => (
               <button
                 className="pill"
-                aria-pressed={s === scale}
-                key={s}
-                onClick={() => setScale(s)}
+                aria-pressed={key === group?.key}
+                key={key}
+                onClick={() => setScale(key)}
               >
-                {s ? '1:' + s : 'All scales'}
+                {label}
               </button>
             ))}
           </div>
@@ -275,6 +283,21 @@ export function Browse(props: Props) {
       )}
       {active || scale || query ? (
         <div className="result-count">
+          {group && group.scales.length > 1 && (
+            <select
+              className="exact-scale"
+              aria-label="Exact scale"
+              value={scale}
+              onChange={(e) => setScale(e.target.value)}
+            >
+              <option value={group.key}>Both scales</option>
+              {group.scales.map((n) => (
+                <option key={n} value={n}>
+                  1:{n} only
+                </option>
+              ))}
+            </select>
+          )}
           <span role="status">
             {results.length} {results.length === 1 ? 'crawler' : 'crawlers'}
             {selectedFields.map((key) => (

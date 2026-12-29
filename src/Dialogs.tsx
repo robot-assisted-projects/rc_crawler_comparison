@@ -128,6 +128,8 @@ export function FilterDialog({
       <h3>Build type</h3>
       <div className="options">
         {checkbox('formats', 'RTR', 'Ready to run')}
+        {checkbox('formats', 'ARTR', 'Almost ready (ARTR)')}
+        {checkbox('formats', 'Kit', 'Assembly kit')}
         {checkbox('formats', 'DIY', 'DIY build')}
       </div>
     </Dialog>
@@ -328,8 +330,9 @@ export function About({ onClose }: Close) {
         sorting use US dollar listings only. DIY costs depend on the parts you choose.
       </p>
       <p>
-        RTR means ready to run. Check the individual listing for included batteries, chargers and
-        radio gear.
+        RTR means ready to run. ARTR means almost ready to run. The ARTR trucks listed here need a
+        battery and charger. Kits require assembly and may need separate electronics. Check the
+        listing for what comes in the box.
       </p>
       <p>Data checked {checked}.</p>
       <p>

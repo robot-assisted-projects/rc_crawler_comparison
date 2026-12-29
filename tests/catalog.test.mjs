@@ -12,6 +12,9 @@ import {
   groups,
   guide,
   scales,
+  scaleGroups,
+  scaleGroup,
+  inScale,
   images,
   matches,
   ownershipById,
@@ -32,7 +35,8 @@ test('catalog IDs are unique and every record includes sources and comparison fi
       assert.equal(new URL(url).protocol, 'https:')
       assert.ok(label)
     }
-    assert.ok(!item.wheelbase || item.wheelbase < item.length)
+    if (item.wheelbase != null && item.length != null)
+      assert.ok(item.wheelbase < item.length, item.id)
     for (const field of Object.keys(catalog.metadata.units)) {
       const value = item[field]
       assert.ok(value === null || (Number.isFinite(value) && value > 0))
@@ -125,7 +129,7 @@ test('comparison ignores unknown and duplicate IDs and formats measurements with
 
 test('scale guide covers every scale with sources for run time and repair guidance', () => {
   assert.deepEqual(
-    guide.entries.map((entry) => entry.scale),
+    guide.entries.flatMap((entry) => entry.scales).sort((a, b) => b - a),
     scales,
   )
   assert.deepEqual(catalog.guide, guide)
@@ -200,13 +204,79 @@ test('brushless searches and filters include installed conversions and exclude u
   )
   assert.deepEqual(
     scales.map((scale) => results.filter((c) => c.scale === scale).length),
-    [0, 0, 2, 5],
+    [0, 0, 0, 1, 3, 2, 5],
   )
-  assert.ok(results.every((c) => c.format === 'RTR' && /brushless/i.test(c.motor) && images[c.id]))
+  assert.ok(
+    results.every(
+      (c) => ['RTR', 'ARTR'].includes(c.format) && /brushless/i.test(c.motor) && images[c.id],
+    ),
+  )
   assert.ok(matches(byId.get('fairrc-fcx24-k5-brushless'), 'brushless 1:24 K5'))
   for (const c of getCrawlers(['scx24-base-camp', 'trx-4m-defender'])) {
     assert.ok(c.notes.some((note) => note.includes('brushless')))
     assert.equal(c.motorType, 'Brushed')
     assert.ok(!matches(c, 'brushless'))
   }
+})
+
+test('group links and exact scale links filter the same catalog without changing any scales', () => {
+  assert.deepEqual(
+    scaleGroups.map((g) => g.key),
+    ['43', '35-36', '30-32', '24', '18'],
+  )
+  assert.deepEqual(
+    scaleGroups.map((g) => g.label),
+    ['1:43', '1:35–36', '1:30–32', '1:24', '1:18'],
+  )
+  for (const item of crawlers) {
+    const exact = String(item.scale)
+    const group = scaleGroup(exact)
+    assert.ok(group)
+    assert.ok(inScale(item.scale, ''))
+    assert.ok(inScale(item.scale, exact))
+    assert.deepEqual(
+      scaleGroups.filter((g) => inScale(item.scale, g.key)),
+      [group],
+    )
+    assert.ok(matches(item, group.label))
+    assert.ok(matches(item, '1/' + exact))
+  }
+  assert.equal(scaleGroup('31'), undefined)
+  assert.equal(scaleGroup('36').key, '35-36')
+  assert.ok(!inScale(35, '36'))
+  assert.ok(!inScale(32, '30'))
+  assert.ok(!inScale(31, '30-32'))
+  assert.deepEqual(
+    crawlers.filter((c) => inScale(c.scale, '30-32')),
+    crawlers.filter((c) => matches(c, '1/30-32')),
+  )
+})
+test('SC30 aliases, budget models, assembly kits and battery requirements stay distinct', () => {
+  const axial = crawlers.filter((c) => matches(c, 'SC30'))
+  assert.equal(axial.length, 5)
+  assert.deepEqual(
+    axial,
+    crawlers.filter((c) => matches(c, 'Axial 1:30 SCX30')),
+  )
+  assert.ok(axial.every((c) => c.format === 'RTR' && c.batteryAccess === 'Swappable'))
+  assert.deepEqual(
+    crawlers.filter((c) => matches(c, 'AX30')).map((c) => c.id),
+    ['austar-ax30'],
+  )
+  assert.notEqual(byId.get('jjrc-c8842').id, byId.get('austar-ax30').id)
+  for (const [format, ids] of [
+    ['ARTR', ['furitek-krawl-30-trail-pro', 'furitek-krawl-30-comp', 'furitek-krawl-buggy-30-4ws']],
+    ['Kit', ['orlandoo-oh32a03', 'orlandoo-oh35a01']],
+  ]) {
+    assert.deepEqual(
+      crawlers
+        .filter((c) => filtered(c, { ...emptyFilters, formats: [format] }))
+        .map((c) => c.id)
+        .sort(),
+      ids.sort(),
+    )
+  }
+  assert.equal(byId.get('furitek-fx132-nomad').format, 'RTR')
+  assert.equal(byId.get('redcat-ascent-32-v2').width, 98)
+  assert.equal(byId.get('scx30-bronco').width, 72)
 })

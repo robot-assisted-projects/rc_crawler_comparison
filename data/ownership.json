@@ -823,5 +823,298 @@
       }
     ],
     "motorType": "Brushless"
+  },
+  "redcat-ascent-32-v2": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Turn the rear latch a quarter turn and tilt the shell forward to unplug pack RER44283.",
+    "partsNote": "Redcat lists a complete front axle, gearbox and three-wire servo for the V2.",
+    "repairNote": "The manual shows how the axle and gearbox bolt together. Both are sold as complete units.",
+    "sources": [
+      {
+        "label": "Redcat · V2 front axle",
+        "url": "https://www.redcatracing.com/products/rer44275"
+      },
+      {
+        "label": "Redcat · V2 gearbox",
+        "url": "https://www.redcatracing.com/products/rer44280"
+      },
+      {
+        "label": "Redcat · V2 servo",
+        "url": "https://www.redcatracing.com/products/rer44282"
+      },
+      {
+        "label": "Redcat · V2 battery RER44283",
+        "url": "https://www.redcatracing.com/products/rer44283"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "furitek-fx132-nomad": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Selected parts",
+    "repairEase": "Moderate",
+    "batteryNote": "Removing the body exposes the plug-in 2S pack beside the electronics.",
+    "partsNote": "RC Visions lists Orlandoo OH32A03 compatibility. Furitek labels several FX132 spares for the Mt Etna only.",
+    "repairNote": "Check axle and driveshaft fit before ordering. The speed controller and receiver share one board.",
+    "sources": [
+      {
+        "label": "Furitek · Nomad chassis and pack photo",
+        "url": "https://furitek.com/cdn/shop/files/2_b46fed46-40f9-4021-ac92-e2e093b14f0a_1200x.jpg?v=1704665445"
+      },
+      {
+        "label": "Furitek · FX132 spares and fit notes",
+        "url": "https://furitek.com/collections/fx132-spare-parts"
+      },
+      {
+        "label": "Tiny 4×4 · Orlandoo axle options",
+        "url": "https://www.tiny4x4.com/orlandoo-hunter/drivetrain-parts-orlandoo-hunter/orlandoo-hunter-a-complete-axle-set-51mm56mm/"
+      }
+    ],
+    "motorType": "Brushless"
+  },
+  "orlandoo-oh32a03": {
+    "batteryAccess": "Build-dependent",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "The chassis has a battery compartment. Tiny 4×4 suggests a 240 mAh 2S pack. Check connector fit with your electronics.",
+    "partsNote": "Tiny 4×4 lists stock-width axle kits, bevel gears and transfer gears.",
+    "repairNote": "The manual shows how to center the axles by adjusting individual suspension links.",
+    "sources": [
+      {
+        "label": "Tiny 4×4 · 51 mm stock axle kit",
+        "url": "https://www.tiny4x4.com/orlandoo-hunter/drivetrain-parts-orlandoo-hunter/orlandoo-hunter-a-complete-axle-set-51mm56mm/"
+      },
+      {
+        "label": "Tiny 4×4 · Transfer gear set",
+        "url": "https://www.tiny4x4.com/orlandoo-hunter/drivetrain-parts-orlandoo-hunter/ta0023-transfer-gear-set-for-orlandoo-a01-a02-and-a03/"
+      },
+      {
+        "label": "Tiny 4×4 · Bevel gears",
+        "url": "https://www.tiny4x4.com/orlandoo-hunter/drivetrain-parts-orlandoo-hunter/ta0024-axle-gear-set/"
+      }
+    ],
+    "motorType": "Build-dependent"
+  },
+  "orlandoo-oh35a01": {
+    "batteryAccess": "Build-dependent",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "The chassis has a battery compartment. Tiny 4×4 suggests a 260 mAh 2S pack. Check connector fit with your electronics.",
+    "partsNote": "Replacement axle kits, transfer gears and a Jeep-specific metal driveshaft are listed.",
+    "repairNote": "The axle kits require assembly. Use the manual to set the link lengths and center the axles.",
+    "sources": [
+      {
+        "label": "Tiny 4×4 · 51 mm stock axle kit",
+        "url": "https://www.tiny4x4.com/orlandoo-hunter/drivetrain-parts-orlandoo-hunter/orlandoo-hunter-a-complete-axle-set-51mm56mm/"
+      },
+      {
+        "label": "Tiny 4×4 · Transfer gear set",
+        "url": "https://www.tiny4x4.com/orlandoo-hunter/drivetrain-parts-orlandoo-hunter/ta0023-transfer-gear-set-for-orlandoo-a01-a02-and-a03/"
+      },
+      {
+        "label": "Tiny 4×4 · Wrangler driveshaft",
+        "url": "https://www.tiny4x4.com/orlandoo-hunter/drivetrain-parts-orlandoo-hunter/md5-260-single-metal-drive-shaft-for-orlandoo-hunter-a01-jeep/"
+      }
+    ],
+    "motorType": "Build-dependent"
+  },
+  "scx30-k10": {
+    "motorType": "Brushed",
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Lift the clipless body and release the strap to swap the SPMX-1122 pack.",
+    "partsNote": "Axial lists complete front and rear axles, driveshafts and an assembled transmission.",
+    "repairNote": "The transmission is accessible under the body. Axial’s service sheet identifies the updated servo saver as AXI-3755.",
+    "sources": [
+      {
+        "label": "Axial · Chevrolet K10 manual and parts list",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dwe9d98430/Manuals/AXI-2260-MANUAL-EN.pdf"
+      },
+      {
+        "label": "Axial · SCX30 servo saver update",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw1dc4df74/Manuals/AXI-2260-SERVO-SAVER-SLIP-SHEET.pdf"
+      }
+    ]
+  },
+  "scx30-bronco": {
+    "motorType": "Brushed",
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Lift the clipless body and release the strap to swap the SPMX-1122 pack.",
+    "partsNote": "Axial lists a complete transmission, axles, an SX112 servo and battery straps.",
+    "repairNote": "The exploded views show the screw locations for swapping the servo and axle assemblies.",
+    "sources": [
+      {
+        "label": "Axial · Ford Bronco manual and parts list",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw54e57831/Manuals/AXI-2048-MANUAL-EN.pdf"
+      },
+      {
+        "label": "Axial · Ford Bronco exploded views",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw6177be3d/Manuals/AXI-2048-EXPLODED-VIEW-ML.pdf"
+      }
+    ]
+  },
+  "scx30-wrangler-jlu": {
+    "motorType": "Brushed",
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Lift the clipless body and release the strap to swap the SPMX-1122 pack.",
+    "partsNote": "The manual lists assembled axles, driveshafts, a servo and a transmission.",
+    "repairNote": "The axle and transmission diagrams identify the fasteners for replacing each assembly.",
+    "sources": [
+      {
+        "label": "Axial · Jeep Wrangler JLU manual and parts list",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw91c903bc/Manuals/AXI-2261-MANUAL-EN.pdf"
+      },
+      {
+        "label": "Axial · Jeep Wrangler JLU exploded views",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dwd5beee61/Manuals/AXI-2261-EXPLODED-VIEW-ML.pdf"
+      }
+    ]
+  },
+  "scx30-cj7": {
+    "motorType": "Brushed",
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Lift the clipless body and release the strap to swap the SPMX-1122 pack.",
+    "partsNote": "Axial lists preassembled shocks, complete axles and CJ-7 body components.",
+    "repairNote": "The manual shows how to replace complete assemblies. Choose links for the short 91 mm wheelbase.",
+    "sources": [
+      {
+        "label": "Axial · Jeep CJ-7 GenRight manual and parts list",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dwb617863c/Manuals/AXI-3273_MANUAL_EN.pdf"
+      },
+      {
+        "label": "Axial · Jeep CJ-7 GenRight exploded views",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw3ef96ed7/Manuals/AXI-3273_EXPLODED_VIEW.pdf"
+      }
+    ]
+  },
+  "scx30-tacoma": {
+    "motorType": "Brushed",
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Lift the clipless body and release the strap to swap the SPMX-1122 pack.",
+    "partsNote": "Axial lists shock sets, complete axles and a replacement lens kit.",
+    "repairNote": "The diagrams show how to remove the transmission and axles. Match replacement links to the 107 mm wheelbase.",
+    "sources": [
+      {
+        "label": "Axial · Toyota Tacoma TRD Pro manual and parts list",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw4b50b16a/Manuals/AXI-3289_MANUAL_EN.pdf"
+      },
+      {
+        "label": "Axial · Toyota Tacoma TRD Pro exploded views",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw4e999749/Manuals/AXI-3289_EXPLODED_VIEW.pdf"
+      }
+    ]
+  },
+  "jjrc-c8842": {
+    "motorType": "Brushed",
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Undo the front clip and rear pin to unplug the pack.",
+    "partsNote": "JJRC Toys lists a gearbox, receiver, shocks and links.",
+    "repairNote": "The gearbox is available separately. Verify the motor size before fitting a replacement.",
+    "sources": [
+      {
+        "label": "JJRC Toys · C8842 parts catalog",
+        "url": "https://www.jjrctoys.com/78-jjrc-c8842-parts"
+      },
+      {
+        "label": "JJRC Toys · C8842 and C8852 body fit",
+        "url": "https://www.jjrctoys.com/84-jjrc-c8852-parts"
+      }
+    ]
+  },
+  "jjrc-c8852": {
+    "motorType": "Brushed",
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Lift off the pickup body to reach the 160 mAh pack.",
+    "partsNote": "JJRC Toys lists shocks, linkages, body shells and a gearbox with motor.",
+    "repairNote": "The motor and gearbox can be replaced together. Check the motor version first.",
+    "sources": [
+      {
+        "label": "JJRC Toys · C8852 parts catalog",
+        "url": "https://www.jjrctoys.com/84-jjrc-c8852-parts"
+      }
+    ]
+  },
+  "austar-ax30": {
+    "motorType": "Brushed",
+    "batteryAccess": "Swappable",
+    "partsSupport": "Selected parts",
+    "repairEase": "Moderate",
+    "batteryNote": "Lift the shell to reach the side-mounted plug-in pack.",
+    "partsNote": "Sellers list an AX30 gearbox, shafts, shocks and body shells.",
+    "repairNote": "The body comes off easily. Verify the gearbox and skid plate fit before disassembly.",
+    "sources": [
+      {
+        "label": "Toucan Hobby · battery and body access",
+        "url": "https://www.toucanhobby.com/cdn/shop/files/364A9215_772e55ad-b5df-476b-8a49-009cf02d6b92.jpg?v=1795592723"
+      },
+      {
+        "label": "Lazada · AX30 spares",
+        "url": "https://h5.lazada.com.ph/products/yesido-130-ax30-rc-car-upgrade-parts-nylon-frame-lc79-body-shell-front-rear-axle-cvd-shock-tire-servo-gearbox-motor-diy-spare-parts-i15683151535-s133877824418.html"
+      },
+      {
+        "label": "Lazada · AX30 gearbox and skid plate",
+        "url": "https://www.lazada.com.ph/products/for-130-ax30-rc-crawler-nylon-gearbox-with-skid-plate-lightweight-transmission-upgrade-parts-i15663437129-s133805202450.html"
+      }
+    ]
+  },
+  "furitek-krawl-30-comp": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Lift off the magnetic shell to change the removable pack.",
+    "partsNote": "Furitek lists replacement shocks, steering pivots and high-clearance links.",
+    "repairNote": "The motor, transmission and controller share one assembly. Match steering links to the wider axles.",
+    "sources": [
+      {
+        "label": "Furitek · 1:30 spare parts",
+        "url": "https://furitek.com/collections/1-30-spare-parts"
+      }
+    ],
+    "motorType": "Brushless"
+  },
+  "furitek-krawl-30-trail-pro": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "The magnetic body lifts off to reach the SCX30-size pack.",
+    "partsNote": "Furitek lists steering links, suspension links and gear sets.",
+    "repairNote": "The drivetrain combines the motor, gears and controller. Check axle width before ordering steering links.",
+    "sources": [
+      {
+        "label": "Furitek · 1:30 spare parts",
+        "url": "https://furitek.com/collections/1-30-spare-parts"
+      }
+    ],
+    "motorType": "Brushless"
+  },
+  "furitek-krawl-buggy-30-4ws": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Use a removable 2S pack that fits the compact side tray.",
+    "partsNote": "Furitek lists steering pivots, links, shocks and gear sets.",
+    "repairNote": "The two axles use different servos. Check which end needs service before ordering a replacement.",
+    "sources": [
+      {
+        "label": "Furitek · 1:30 spare parts",
+        "url": "https://furitek.com/collections/1-30-spare-parts"
+      }
+    ],
+    "motorType": "Brushless"
   }
 }

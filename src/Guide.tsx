@@ -1,19 +1,17 @@
 import { useRef, useState, useEffect } from 'react'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
-import { crawlers, display, guide, type Crawler, type Units } from './catalog'
+import { crawlers, display, guide, scaleGroups, type Crawler, type Units } from './catalog'
 import { Dialog, UnitSwitch } from './ui'
 
 type Topic = keyof typeof guide.topics
 const topics = Object.keys(guide.topics) as Topic[]
-const classes = guide.entries.map((entry) => {
-  const models = crawlers.filter((item) => item.scale === entry.scale)
+const classes = scaleGroups.map((entry) => {
+  const models = crawlers.filter((item) => entry.scales.includes(item.scale))
   const measured = models.filter((item) => item.length).sort((a, b) => a.length! - b.length!)
   const priced = models
     .filter((item) => item.format === 'RTR' && item.price != null)
     .sort((a, b) => a.price! - b.price!)
-  const brushlessCount = models.filter(
-    (c) => c.motorType === 'Brushless' && c.format === 'RTR',
-  ).length
+  const brushlessCount = models.filter((c) => c.motorType === 'Brushless').length
   return { ...entry, count: models.length, measured, priced, brushlessCount }
 })
 const totalBrushless = classes.reduce((sum, entry) => sum + entry.brushlessCount, 0)
@@ -30,7 +28,7 @@ function range(items: Crawler[], field: 'length' | 'price', units: Units) {
 
 type Props = {
   onClose: () => void
-  onBrowse: (scale: number, brushless?: boolean) => void
+  onBrowse: (scale: string, brushless?: boolean) => void
   units: Units
   change: (units: Units) => void
 }
@@ -66,13 +64,13 @@ export function Guide({ onClose, onBrowse, units, change }: Props) {
         longest.
       </p>
       <div className="scale-chart">
-        {classes.map(({ scale, measured }) => {
+        {classes.map(({ key, label, measured }) => {
           const min = measured[0]?.length
           const max = measured.at(-1)?.length
           if (!min || !max) return null
           return (
-            <div key={scale}>
-              <strong>1:{scale}</strong>
+            <div key={key}>
+              <strong>{label}</strong>
               <span aria-hidden="true">
                 <i style={{ width: (max / longest) * 100 + '%' }}>
                   <b style={{ width: (min / max) * 100 + '%' }} />
@@ -94,25 +92,25 @@ export function Guide({ onClose, onBrowse, units, change }: Props) {
         <p className="guide-intro" aria-live="polite">
           {guide.topics[topic].intro}
           {brushless && (
-            <button className="link brushless-link" onClick={() => onBrowse(0, true)}>
+            <button className="link brushless-link" onClick={() => onBrowse('', true)}>
               View all {totalBrushless} brushless trucks <ArrowRight size={14} />
             </button>
           )}
         </p>
         <dl className="tradeoffs">
           {classes.map((entry) => {
-            const { scale, course, priced } = entry
+            const { key, label, course, priced } = entry
             const count = brushless ? entry.brushlessCount : entry.count
             const { text, sources } = entry[topic]
             return (
-              <div key={scale}>
+              <div key={key}>
                 <dt>
-                  <strong>1:{scale}</strong>
+                  <strong>{label}</strong>
                   <span>{course}</span>
                   {count ? (
                     <button
-                      onClick={() => onBrowse(scale, brushless)}
-                      aria-label={`Browse ${count} ${brushless ? 'brushless ' : ''}crawlers at 1:${scale}`}
+                      onClick={() => onBrowse(key, brushless)}
+                      aria-label={`Browse ${count} ${brushless ? 'brushless ' : ''}crawlers at ${label}`}
                     >
                       {count} {count === 1 ? 'model' : 'models'} <ArrowRight size={13} />
                     </button>

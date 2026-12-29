@@ -14,16 +14,18 @@
     },
     "buying": {
       "label": "Buying",
-      "intro": "USD prices cover ready-to-run listings, including sales and sold-out models. Counts include DIY builds and group color variants."
+      "intro": "Prices cover ready-to-run trucks with USD listings, including sales and sold-out models. Model counts also include kits, DIY builds and trucks that need a battery."
     },
     "brushless": {
       "label": "Brushless",
-      "intro": "For slow climbs, look for smooth starts under load. We count ready-to-run trucks with a brushless motor and matching controller installed. Upgrade kits are listed separately."
+      "intro": "For slow climbs, look for smooth starts under load. Counts include trucks with a brushless motor and controller installed. Some need a separate battery and charger. Upgrade kits are listed separately."
     }
   },
   "entries": [
     {
-      "scale": 43,
+      "scales": [
+        43
+      ],
       "course": "Desk course",
       "driving": {
         "text": "A pencil makes a good first obstacle. The X43’s small tires turn a book edge into a steep step, so try a ramp on a hard surface.",
@@ -75,11 +77,19 @@
       }
     },
     {
-      "scale": 36,
+      "scales": [
+        35,
+        36
+      ],
       "course": "Home course",
       "driving": {
-        "text": "Measure the gaps on your floor course. The Jiabaile 3602 is shorter than the 3601 but a quarter wider, so it needs more space between obstacles.",
-        "sources": []
+        "text": "A 1:35 Orlandoo Wrangler is just 57 mm wide. The shorter 1:36 Jiabaile 3602 is 75 mm wide, so leave room at gates and tight turns on a floor course.",
+        "sources": [
+          {
+            "label": "Orlandoo Wrangler",
+            "url": "https://www.tiny4x4.com/orlandoo-hunter/kits/orlandoo-hunter-oh35a01-kit/"
+          }
+        ]
       },
       "runtime": {
         "text": "Jiabaile quotes 60 minutes for the 3601. Banggood estimates about 30. Plan for the shorter session, plus 30 minutes to recharge the built-in battery.",
@@ -108,20 +118,20 @@
         ]
       },
       "buying": {
-        "text": "All four models we verified come from Jiabaile. PowerHobby also lists the green 3603A as a VoleRusher. Compare model codes to spot the same truck under different names.",
+        "text": "Jiabaile’s 1:36 trucks come ready to run. The 1:35 Orlandoo Wrangler is a kit. Budget for a motor, servo, electronics, battery and radio, plus time to assemble it.",
         "sources": [
           {
             "label": "Jiabaile 3603",
             "url": "https://www.jiabaile.net/products/jiabaile-3603-1-36-4wd-mini-rc-crawler-for-kids-and-adults"
           },
           {
-            "label": "VoleRusher 3603A",
-            "url": "https://www.powerhobby.com/products/volerusher-1-36-mini-rc-crawler-4wd-micro-off-road-cargo-truck-rtr-green"
+            "label": "Kit contents",
+            "url": "https://www.tiny4x4.com/orlandoo-hunter/kits/orlandoo-hunter-oh35a01-kit/"
           }
         ]
       },
       "brushless": {
-        "text": "The four Jiabaile trucks here use brushed motors. We found no verified factory brushless crawler or matching conversion kit at 1:36. Check the electronics before buying a modified truck.",
+        "text": "The Jiabaile 1:36 trucks use brushed motors. Orlandoo’s 1:35 Wrangler kit leaves the motor to the builder. We found no verified ready-to-run brushless model in either size.",
         "sources": [
           {
             "label": "3601 and 3602",
@@ -130,12 +140,98 @@
           {
             "label": "3603 and 3604",
             "url": "https://www.banggood.com/JIABAILE-3603-3604A-RTR-1-or-36-2_4G-4WD-RC-Car-Rock-Crawler-Off-Road-Climbing-Truck-LED-Lights-Full-Proportional-Vehicles-Models-Toys-p-2055243.html"
+          },
+          {
+            "label": "Wrangler kit",
+            "url": "https://www.tiny4x4.com/orlandoo-hunter/kits/orlandoo-hunter-oh35a01-kit/"
           }
         ]
       }
     },
     {
-      "scale": 24,
+      "scales": [
+        30,
+        32
+      ],
+      "course": "Table or floor",
+      "driving": {
+        "text": "Width makes a big difference on a narrow course. The 1:32 Redcat Ascent is 98 mm wide, while the 1:30 Axial Bronco is only 72 mm wide. A gate that fits the Bronco can stop the Redcat.",
+        "sources": [
+          {
+            "label": "Ascent-32 V2",
+            "url": "https://www.redcatracing.com/products/redcat-ascent-32-v2-1-32-scale-brushed-electric-rock-crawler"
+          },
+          {
+            "label": "SCX30 Bronco",
+            "url": "https://www.axialadventure.com/product/axial-1-30-scx30-ford-bronco-4x4-brushed-rtr/AXI-2048.html"
+          }
+        ]
+      },
+      "runtime": {
+        "text": "JJRC quotes about 30 minutes of driving for the C8852. Axial lists 20–40 minutes to recharge the SCX30 Bronco’s pack. Both take removable 160 mAh packs. Check connector fit before buying spares.",
+        "sources": [
+          {
+            "label": "JJRC C8852",
+            "url": "https://jjrcmodel.com/products/jjrc-c8852-1-30-scale-full-proportional-rc-crawler-worm-gear-drive-2-4g-remote"
+          },
+          {
+            "label": "SCX30 manual",
+            "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw54e57831/Manuals/AXI-2048-MANUAL-EN.pdf"
+          }
+        ]
+      },
+      "reliability": {
+        "text": "The SCX30 Bronco’s quick-release body makes battery changes and maintenance easy. On the Krawl Buggy, four-wheel steering adds a second servo, and the front and rear replacements differ.",
+        "sources": [
+          {
+            "label": "Bronco access",
+            "url": "https://www.axialadventure.com/product/axial-1-30-scx30-ford-bronco-4x4-brushed-rtr/AXI-2048.html"
+          },
+          {
+            "label": "Buggy servos",
+            "url": "https://furitek.com/products/furitek-krawl-buggy-30-4ws-fullrange-comp-artr-with-tri-unity30-next-gen-foc-drivetrain-nebula-edition"
+          }
+        ]
+      },
+      "buying": {
+        "text": "The 1:30 Axial SCX30 and JJRC C8842 include a battery and radio. At 1:32, the Orlandoo Defender kit requires assembly and separate electronics. Check the build type before comparing prices.",
+        "sources": [
+          {
+            "label": "Axial lineup",
+            "url": "https://www.axialadventure.com/by-scale/1-30th/"
+          },
+          {
+            "label": "JJRC C8842",
+            "url": "https://jjrcmodel.com/products/jjrc-c8842-1-30-scale-full-proportional-rc-desktop-crawler-off-road-truck"
+          },
+          {
+            "label": "Defender kit",
+            "url": "https://www.tiny4x4.com/orlandoo-hunter/kits/orlandoo-hunter-oh32a03-kit/"
+          }
+        ]
+      },
+      "brushless": {
+        "text": "The 1:32 Furitek FX132 Nomad includes a 210 mAh battery. The 1:30 Krawl 30 Comp and Trail Pro come assembled with brushless electronics and a radio. Supply an SCX30-compatible 2S battery and charger.",
+        "sources": [
+          {
+            "label": "FX132 Nomad",
+            "url": "https://furitek.com/products/furitek-fx132-nomad-1-32-brushless-rtr-rc-crawler-kit-red"
+          },
+          {
+            "label": "Krawl 30 Comp",
+            "url": "https://furitek.com/products/furitek-krawl-30-fullrange-comp-artr-with-tri-unity30-next-gen-foc-drivetrain-white-edition"
+          },
+          {
+            "label": "Trail Pro",
+            "url": "https://furitek.com/products/furitek-krawl-30-fullrange-trail-pro-pickup-artr-with-tri-unity30-next-gen-foc-drivetrain-yellow-edition"
+          }
+        ]
+      }
+    },
+    {
+      "scales": [
+        24
+      ],
       "course": "Rock garden",
       "driving": {
         "text": "Try indoor ramps or a small outdoor rock garden. The SCX24 Base Camp’s short wheelbase helps it clear crests. The longer Gladiator can feel steadier on climbs.",
@@ -190,7 +286,9 @@
       }
     },
     {
-      "scale": 18,
+      "scales": [
+        18
+      ],
       "course": "Outdoor trail",
       "driving": {
         "text": "Larger tires roll over roots and bigger steps, but you need room to turn. The TRX-4M Defender’s rear bumper can catch on steep exits where the shorter Bronco clears.",

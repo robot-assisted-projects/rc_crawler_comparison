@@ -66,6 +66,20 @@ export const brands = Array.from(new Set(crawlers.map((c) => c.brand))).sort((a,
   a.localeCompare(b),
 )
 export const scales = Array.from(new Set(crawlers.map((c) => c.scale))).sort((a, b) => b - a)
+export const scaleGroups = guide.entries.map((entry) => ({
+  ...entry,
+  key: entry.scales.join('-'),
+  label: '1:' + entry.scales.join('–'),
+}))
+export function scaleGroup(key: string) {
+  return scaleGroups.find(
+    (group) => group.key === key || group.scales.some((n) => String(n) === key),
+  )
+}
+export function inScale(scale: number, key: string) {
+  if (!key || key === String(scale)) return true
+  return scaleGroups.some((group) => group.key === key && group.scales.includes(scale))
+}
 export const compareLimit = 4
 
 export const groups = [
@@ -177,8 +191,8 @@ export function matches(c: Crawler, query: string) {
     .trim()
     .split(/\s+/)
     .every((word) =>
-      /^1[:/]\d+$/.test(word)
-        ? Number(word.slice(2)) === c.scale
+      /^1[:/]\d+(?:[-–]\d+)?$/.test(word)
+        ? inScale(c.scale, word.slice(2).replace('–', '-'))
         : haystack.includes(normalize(word)),
     )
 }

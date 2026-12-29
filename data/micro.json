@@ -553,5 +553,665 @@
       }
     ],
     "evidence": "community"
+  },
+  {
+    "id": "redcat-ascent-32-v2",
+    "brand": "Redcat",
+    "model": "Ascent-32 V2",
+    "scale": 32,
+    "body": "Pickup",
+    "format": "RTR",
+    "price": 71.99,
+    "length": 148,
+    "width": 98,
+    "height": 85,
+    "wheelbase": 105,
+    "clearance": 27,
+    "tires": 42,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "RC130 brushed",
+    "suspension": "4-link, straight axles and oil-filled shocks",
+    "steering": "2 g three-wire servo",
+    "battery": "7.4 V 180 mAh LiPo (2S)",
+    "runtime": null,
+    "summary": "The Ascent-32 V2 pairs 42 mm tires with a steel frame. At 98 mm wide, it needs more room between obstacles than many trucks of similar length.",
+    "notes": [
+      "Redcat listed the V2 at $71.99 on sale, down from $89.99. It includes a USB charger. The radio takes four AA cells.",
+      "The overview says 300 mAh. The V2 manual and specification table both identify a 180 mAh 2S pack. Redcat does not specify where it measures ground clearance."
+    ],
+    "sources": [
+      {
+        "label": "Redcat · V2 specifications and price",
+        "url": "https://www.redcatracing.com/products/redcat-ascent-32-v2-1-32-scale-brushed-electric-rock-crawler"
+      },
+      {
+        "label": "Redcat · V2 manual and parts diagrams",
+        "url": "https://drive.google.com/file/d/1cZKryMdeJee5-V1tT1NWnuLqLzQzq4C0/view?usp=drive_link"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "RER44373",
+      "RER44374",
+      "RER44375",
+      "RER44376"
+    ]
+  },
+  {
+    "id": "furitek-fx132-nomad",
+    "brand": "Furitek",
+    "model": "FX132 Nomad",
+    "scale": 32,
+    "body": "Hardbody SUV",
+    "format": "RTR",
+    "price": 269.99,
+    "length": 151,
+    "width": 59,
+    "height": 62,
+    "wheelbase": 87,
+    "clearance": 11.9,
+    "tires": null,
+    "weight": 130,
+    "drive": "4WD",
+    "motor": "ANT brushless",
+    "suspension": "Steel 4-link with friction shocks",
+    "steering": "Steel steering links",
+    "battery": "7.4 V 210 mAh LiPo (2S)",
+    "runtime": null,
+    "summary": "Furitek pairs a brushless motor with field-oriented control for smooth starts. The Nomad comes assembled with a painted hardbody, LED lights and steel driveshafts.",
+    "notes": [
+      "The red FUR-2511 includes a three-channel radio, battery and USB charger. The transmitter requires four AAA cells.",
+      "RC Visions supplies the dimensions and ready-to-run weight. The location of its clearance measurement is unspecified."
+    ],
+    "sources": [
+      {
+        "label": "Furitek · FX132 Nomad electronics and price",
+        "url": "https://furitek.com/products/furitek-fx132-nomad-1-32-brushless-rtr-rc-crawler-kit-red"
+      },
+      {
+        "label": "RC Visions · Dimensions, equipment and compatibility",
+        "url": "https://rcvisions.com/products/furitek-fx132-nomad-1-32-brushless-4wd-rtr-micro-trial-truck-red-w-brushless-esc-motor"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "FUR-2511"
+    ],
+    "weightBasis": "with battery"
+  },
+  {
+    "id": "orlandoo-oh32a03",
+    "brand": "Orlandoo Hunter",
+    "model": "OH32A03 Defender D110",
+    "scale": 32,
+    "body": "Land Rover Defender 110",
+    "format": "Kit",
+    "price": 69.9,
+    "length": 145,
+    "width": 58,
+    "height": 65,
+    "wheelbase": 87,
+    "clearance": null,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "Geared motor, sold separately",
+    "suspension": "4-link with friction shocks",
+    "steering": "2.2 g servo, sold separately",
+    "battery": "7.4 V 240 mAh LiPo suggested (2S, separate)",
+    "runtime": null,
+    "summary": "The Defender combines a hard plastic body with full-time shaft drive. Its 87 mm wheelbase is 10 mm longer than the Orlandoo Wrangler’s.",
+    "notes": [
+      "Tiny 4×4 listed the unassembled kit at $69.90 and showed it as sold out.",
+      "Budget separately for a motor, servo, speed controller, radio system, battery and charger. The hardbody needs paint and glue."
+    ],
+    "sources": [
+      {
+        "label": "Orlandoo Hunter · OH32A03 assembly manual",
+        "url": "https://www.tiny4x4.com/wp-content/uploads/2020/05/OH32A03.pdf"
+      },
+      {
+        "label": "Tiny 4×4 · Kit price and required components",
+        "url": "https://www.tiny4x4.com/orlandoo-hunter/kits/orlandoo-hunter-oh32a03-kit/"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "OHK1004",
+      "Land Rover Defender 110"
+    ]
+  },
+  {
+    "id": "orlandoo-oh35a01",
+    "brand": "Orlandoo Hunter",
+    "model": "OH35A01 Wrangler Rubicon",
+    "scale": 35,
+    "body": "Jeep Wrangler Rubicon",
+    "format": "Kit",
+    "price": 69.9,
+    "length": 126,
+    "width": 57,
+    "height": 63,
+    "wheelbase": 77,
+    "clearance": null,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "Geared motor, sold separately",
+    "suspension": "4-link with friction shocks",
+    "steering": "2.2 g servo, sold separately",
+    "battery": "7.4 V 260 mAh LiPo suggested (2S, separate)",
+    "runtime": null,
+    "summary": "The Wrangler fits a four-link suspension and shaft drive into a 126 mm body. Its short 77 mm wheelbase helps it clear sharp crests on a tabletop course.",
+    "notes": [
+      "The $69.90 price covers the unassembled kit. The finished truck is shown as a build example.",
+      "Budget separately for a motor, servo, speed controller, radio system, battery and charger. The hardbody needs paint and glue."
+    ],
+    "sources": [
+      {
+        "label": "Orlandoo Hunter · OH35A01 assembly manual",
+        "url": "https://www.tiny4x4.com/wp-content/uploads/2020/05/OH35A01.pdf"
+      },
+      {
+        "label": "Tiny 4×4 · Kit price and required components",
+        "url": "https://www.tiny4x4.com/orlandoo-hunter/kits/orlandoo-hunter-oh35a01-kit/"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "OHK1002",
+      "Jeep Wrangler"
+    ]
+  },
+  {
+    "id": "scx30-k10",
+    "brand": "Axial",
+    "model": "SCX30 Chevrolet K10",
+    "aliases": [
+      "SC30",
+      "AXI-2260",
+      "AXI-2260T1",
+      "AXI-2260T2",
+      "Chevy K10"
+    ],
+    "scale": 30,
+    "body": "Pickup",
+    "format": "RTR",
+    "price": 99.99,
+    "length": 161,
+    "width": 77,
+    "height": 75,
+    "wheelbase": 99,
+    "clearance": null,
+    "tires": 36,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "Axial 65T brushed",
+    "suspension": "Solid axles, 25 mm damped shocks",
+    "steering": "Spektrum SX112 servo",
+    "battery": "7.4 V 160 mAh LiPo, PH 2.0",
+    "runtime": null,
+    "summary": "The K10 runs a 65T motor and 25 mm shocks. Its 77 mm stance needs a wider gate than the SCX30 Bronco or Wrangler.",
+    "notes": [
+      "The K10 uses Interco Super Swamper tires and a clipless ABS body with front and rear lights.",
+      "INJORA measured the stock tires by hand and estimates up to 1 mm of variation. The supplied charger takes about 20–40 minutes to recharge a depleted pack."
+    ],
+    "sources": [
+      {
+        "label": "Axial · Chevrolet K10 (AXI-2260)",
+        "url": "https://www.axialadventure.com/product/axial-1-30-scx30-chevrolet-k10-4x4-truck-brushed-rtr/AXI-2260.html"
+      },
+      {
+        "label": "INJORA · SCX30 wheelbases and stock tire measurements",
+        "url": "https://www.injora.com/blogs/blog/axial-scx30-tacoma-vs-cj-7-whats-different-and-which-upgrades-fit"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "scx30-bronco",
+    "brand": "Axial",
+    "model": "SCX30 Ford Bronco",
+    "aliases": [
+      "SC30",
+      "AXI-2048",
+      "AXI-2048T1",
+      "AXI-2048T2"
+    ],
+    "scale": 30,
+    "body": "SUV",
+    "format": "RTR",
+    "price": 99.99,
+    "length": 162,
+    "width": 72,
+    "height": 71,
+    "wheelbase": 99,
+    "clearance": null,
+    "tires": 34,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "Axial 030 brushed, 88T",
+    "suspension": "Solid axles, 21.5 mm damped shocks",
+    "steering": "Spektrum SX112 servo",
+    "battery": "7.4 V 160 mAh LiPo, PH 2.0",
+    "runtime": null,
+    "summary": "The Bronco shares its 99 mm wheelbase with the Wrangler JLU. Its longer body adds 10 mm of overhang in total.",
+    "notes": [
+      "The Mickey Thompson Baja Boss tires use foam inserts. Axial includes front and rear lights.",
+      "INJORA measured the stock tires by hand and estimates up to 1 mm of variation. The supplied charger takes about 20–40 minutes to recharge a depleted pack."
+    ],
+    "sources": [
+      {
+        "label": "Axial · Ford Bronco (AXI-2048)",
+        "url": "https://www.axialadventure.com/product/axial-1-30-scx30-ford-bronco-4x4-brushed-rtr/AXI-2048.html"
+      },
+      {
+        "label": "INJORA · SCX30 wheelbases and stock tire measurements",
+        "url": "https://www.injora.com/blogs/blog/axial-scx30-tacoma-vs-cj-7-whats-different-and-which-upgrades-fit"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "scx30-wrangler-jlu",
+    "brand": "Axial",
+    "model": "SCX30 Jeep Wrangler JLU",
+    "aliases": [
+      "SC30",
+      "AXI-2261",
+      "AXI-2261T1",
+      "AXI-2261T2"
+    ],
+    "scale": 30,
+    "body": "SUV",
+    "format": "RTR",
+    "price": 99.99,
+    "length": 152,
+    "width": 70,
+    "height": 70,
+    "wheelbase": 99,
+    "clearance": null,
+    "tires": 34,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "Axial 030 brushed, 88T",
+    "suspension": "Solid axles, damped shocks",
+    "steering": "Spektrum SX112 servo",
+    "battery": "7.4 V 160 mAh LiPo, PH 2.0",
+    "runtime": null,
+    "summary": "The narrow Wrangler body fits tighter gates than the SCX30 K10. An angled skid plate and raised rear links help it clear ledges.",
+    "notes": [
+      "The JLU wears Yokohama Geolandar X-MT tires. INJORA lists the wheelbase as 99 mm.",
+      "INJORA measured the stock tires by hand and estimates up to 1 mm of variation. The supplied charger takes about 20–40 minutes to recharge a depleted pack."
+    ],
+    "sources": [
+      {
+        "label": "Axial · Jeep Wrangler JLU (AXI-2261)",
+        "url": "https://www.axialadventure.com/product/axial-1-30-scx30-jeep-wrangler-jlu-4x4-brushed-rtr/AXI-2261.html"
+      },
+      {
+        "label": "INJORA · SCX30 wheelbases and stock tire measurements",
+        "url": "https://www.injora.com/blogs/blog/axial-scx30-tacoma-vs-cj-7-whats-different-and-which-upgrades-fit"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "scx30-cj7",
+    "brand": "Axial",
+    "model": "SCX30 Jeep CJ-7 GenRight",
+    "aliases": [
+      "SC30",
+      "AXI-3273",
+      "AXI-3273T1",
+      "AXI-3273T2",
+      "Jeep CJ-7 Renegade",
+      "AXI-3273T3"
+    ],
+    "scale": 30,
+    "body": "Two-door Jeep",
+    "format": "RTR",
+    "price": 99.99,
+    "length": 144.5,
+    "width": 73.2,
+    "height": 73.2,
+    "wheelbase": 91,
+    "clearance": null,
+    "tires": 37,
+    "weight": 148.3,
+    "drive": "4WD",
+    "motor": "Axial 030 brushed, 88T",
+    "suspension": "Solid axles, high-clearance links",
+    "steering": "Spektrum SX112 servo",
+    "battery": "7.4 V 160 mAh LiPo, PH 2.0",
+    "runtime": null,
+    "summary": "The CJ-7 has the shortest wheelbase of these five SCX30 trucks. That helps with tight turns and sharp crests on a tabletop course.",
+    "notes": [
+      "Dimensions are for the red GenRight (AXI-3273T1). The green and yellow Renegades are 141.4 mm long and 72.9 mm wide. INJORA measured 34 mm tires on the green truck.",
+      "INJORA measured the stock tires by hand and estimates up to 1 mm of variation. The supplied charger takes about 20–40 minutes to recharge a depleted pack."
+    ],
+    "sources": [
+      {
+        "label": "Axial · Jeep CJ-7 GenRight (AXI-3273)",
+        "url": "https://www.axialadventure.com/product/axial-1-30-scx30-jeep-cj-7-4x4-rtr-brushed-rock-crawler-battery-and-charger-included/AXI-3273.html"
+      },
+      {
+        "label": "INJORA · SCX30 wheelbases and stock tire measurements",
+        "url": "https://www.injora.com/blogs/blog/axial-scx30-tacoma-vs-cj-7-whats-different-and-which-upgrades-fit"
+      }
+    ],
+    "evidence": "manufacturer",
+    "weightBasis": "battery status unspecified"
+  },
+  {
+    "id": "scx30-tacoma",
+    "brand": "Axial",
+    "model": "SCX30 Toyota Tacoma TRD Pro",
+    "aliases": [
+      "SC30",
+      "AXI-3289",
+      "AXI-3289T1",
+      "AXI-3289T2",
+      "Extreme Off-Road"
+    ],
+    "scale": 30,
+    "body": "Pickup",
+    "format": "RTR",
+    "price": 99.99,
+    "length": 175,
+    "width": 72,
+    "height": 68,
+    "wheelbase": 107,
+    "clearance": null,
+    "tires": 37,
+    "weight": 150.3,
+    "drive": "4WD",
+    "motor": "Axial 030 brushed, 88T",
+    "suspension": "Solid axles, high-clearance rear links",
+    "steering": "Spektrum SX112 servo",
+    "battery": "7.4 V 160 mAh LiPo, PH 2.0",
+    "runtime": null,
+    "summary": "The Tacoma’s 107 mm wheelbase helps it bridge gaps. Its longer belly can catch on sharper crests that the short CJ-7 clears.",
+    "notes": [
+      "Specs cover the green Extreme Off-Road version (AXI-3289T1). INJORA measured 34 mm tires on the tan version. Axial listed the green truck on backorder.",
+      "INJORA measured the stock tires by hand and estimates up to 1 mm of variation. The supplied charger takes about 20–40 minutes to recharge a depleted pack."
+    ],
+    "sources": [
+      {
+        "label": "Axial · Toyota Tacoma TRD Pro (AXI-3289)",
+        "url": "https://www.axialadventure.com/product/axial-1-30-scx30-toyota-tacoma-trd-pro-4x4-rtr-brushed-rock-crawler-battery-and-charger-included/AXI-3289.html"
+      },
+      {
+        "label": "INJORA · SCX30 wheelbases and stock tire measurements",
+        "url": "https://www.injora.com/blogs/blog/axial-scx30-tacoma-vs-cj-7-whats-different-and-which-upgrades-fit"
+      }
+    ],
+    "evidence": "manufacturer",
+    "weightBasis": "with battery"
+  },
+  {
+    "id": "jjrc-c8842",
+    "brand": "JJRC",
+    "model": "C8842",
+    "aliases": [
+      "G-Class",
+      "G-Wagen",
+      "G-Wagon"
+    ],
+    "body": "G-Class style SUV",
+    "price": 69.99,
+    "weight": 144,
+    "suspension": "Four-link solid axles with spring shocks",
+    "scale": 30,
+    "format": "RTR",
+    "length": 160,
+    "width": 76,
+    "height": 80,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "drive": "4WD, worm gears",
+    "motor": "030 brushed",
+    "steering": "Proportional",
+    "battery": "7.4 V 160 mAh",
+    "runtime": 30,
+    "evidence": "retailer",
+    "summary": "Worm gears help the C8842 hold its position on slopes. A front clip and rear pin secure the hard plastic SUV body.",
+    "notes": [
+      "JJRC Model lists a 030 motor and about 30 minutes of driving per two-hour charge. JJRC Toys lists a 050 motor. Check the marking before buying a spare.",
+      "The C8842 and C8852 accept some of the same bodies. JJRC Model lists the C8842 at 144 g and the C8852 pickup at 153 g. Battery inclusion in those weights is unclear.",
+      "Avoid pushing the truck by hand. Forcing the wheels to turn can damage the worm gears."
+    ],
+    "sources": [
+      {
+        "label": "JJRC Model · C8842 specifications and price",
+        "url": "https://jjrcmodel.com/products/jjrc-c8842-1-30-scale-full-proportional-rc-desktop-crawler-off-road-truck"
+      },
+      {
+        "label": "JJRC Toys · C8842 motor and suspension",
+        "url": "https://www.jjrctoys.com/jjrc-cars/2430-jjrc-c8842-130-full-proportional-4wd-rc-crawler.html"
+      },
+      {
+        "label": "JJRC Toys · G-style body removal and worm gears",
+        "url": "https://www.jjrctoys.com/smartblog/154_JJRC-C8842-RC-Car.html"
+      },
+      {
+        "label": "JJRC Model · C8852 specifications and price",
+        "url": "https://jjrcmodel.com/products/jjrc-c8852-1-30-scale-full-proportional-rc-crawler-worm-gear-drive-2-4g-remote"
+      }
+    ]
+  },
+  {
+    "id": "jjrc-c8852",
+    "brand": "JJRC",
+    "model": "C8852 LC79",
+    "aliases": [
+      "Land Cruiser 79",
+      "LC79 pickup"
+    ],
+    "body": "LC79 style pickup",
+    "price": 71.99,
+    "weight": 153,
+    "suspension": "Multi-link solid axles with spring shocks",
+    "scale": 30,
+    "format": "RTR",
+    "length": 160,
+    "width": 76,
+    "height": 80,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "drive": "4WD, worm gears",
+    "motor": "030 brushed",
+    "steering": "Proportional",
+    "battery": "7.4 V 160 mAh",
+    "runtime": 30,
+    "evidence": "retailer",
+    "summary": "The C8852 pickup pairs worm gears with proportional throttle and steering. Its quick-release body lifts off for battery changes.",
+    "notes": [
+      "JJRC Model quotes 30 minutes per two-hour charge. GomniRC quotes up to 20 minutes. JJRC Model gives a net weight of 153 g and GomniRC describes that weight as ready to run.",
+      "JJRC Model lists a 030 motor and a LiPo pack. JJRC Toys lists a 050 motor and a Li-ion pack. Check the labels before buying replacements."
+    ],
+    "sources": [
+      {
+        "label": "JJRC Model · C8852 specifications and price",
+        "url": "https://jjrcmodel.com/products/jjrc-c8852-1-30-scale-full-proportional-rc-crawler-worm-gear-drive-2-4g-remote"
+      },
+      {
+        "label": "JJRC Toys · C8852 motor and suspension",
+        "url": "https://www.jjrctoys.com/jjrc-cars/2512-jjrc-c8852-130-scale-rc-crawler.html"
+      },
+      {
+        "label": "GomniRC · LC79 steering and run time",
+        "url": "https://gomnirc.com/products/jjrc-c8852-1-30-4wd-lc79-land-cruiser-rc-rock-crawler"
+      }
+    ]
+  },
+  {
+    "id": "austar-ax30",
+    "brand": "Austar",
+    "model": "AX30",
+    "aliases": [
+      "AX-30",
+      "Austarhobby",
+      "G-Class",
+      "G-Wagen",
+      "G-Wagon",
+      "AX30 G63",
+      "AliExpress AX30"
+    ],
+    "body": "G-Class style SUV",
+    "price": 57.9,
+    "weight": 144,
+    "suspension": "Spring shocks",
+    "scale": 30,
+    "format": "RTR",
+    "length": 160,
+    "width": 76,
+    "height": 80,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "drive": "4WD, worm gears",
+    "motor": "030 brushed",
+    "steering": "Proportional",
+    "battery": "7.4 V 160 mAh",
+    "runtime": 30,
+    "evidence": "retailer",
+    "summary": "The AX30 combines a quick-release SUV body, worm gears and proportional steering. The electronics cut power if they overheat.",
+    "notes": [
+      "Banggood lists the truck as the Austar AX30. Toucan Hobby lists it by model number AX30, with a 2S 160 mAh pack and an XH-3P charging plug.",
+      "Toucan Hobby quotes 25–30 minutes per two-hour charge. Its 144 g net weight does not specify whether the battery is installed.",
+      "The AX30 and JJRC C8842 share listed dimensions, weight and motor size. We could not confirm that they use the same chassis or interchangeable parts."
+    ],
+    "sources": [
+      {
+        "label": "Banggood · Austar AX30 RTR",
+        "url": "https://usa.banggood.com/AUSTAR-AX30-RTR-1-or-30-2_4G-4WD-RC-Car-Rock-Crawler-Off-Road-Climbing-Truck-Full-Proportional-Remote-Control-LED-Light-Vehicles-Models-Toys-p-2054473.html"
+      },
+      {
+        "label": "Toucan Hobby · AX30 dimensions, battery and price",
+        "url": "https://www.toucanhobby.com/products/ax-ax30-rtr-gy-dzn1"
+      },
+      {
+        "label": "JJRC Model · C8842 specifications and price",
+        "url": "https://jjrcmodel.com/products/jjrc-c8842-1-30-scale-full-proportional-rc-desktop-crawler-off-road-truck"
+      }
+    ]
+  },
+  {
+    "id": "furitek-krawl-30-comp",
+    "brand": "Furitek",
+    "model": "Krawl 30 Comp",
+    "scale": 30,
+    "body": "Competition truck",
+    "format": "ARTR",
+    "price": 469.99,
+    "length": null,
+    "width": null,
+    "height": null,
+    "wheelbase": 99,
+    "clearance": null,
+    "tires": 40,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "TRI-UNITY30 brushless with FOC controller",
+    "suspension": "High-clearance links, 25 mm oil-filled shocks",
+    "steering": "ANT PRO digital servo, up to 45°",
+    "battery": "SCX30-compatible 2S LiPo (sold separately)",
+    "runtime": null,
+    "summary": "Wider axles increase the truck’s stance. Brass wheels concentrate weight close to the ground. The magnetic shell lifts off for access.",
+    "notes": [
+      "The white edition (FUR-2869) includes a transmitter and receiver. Supply a compatible 2S battery and charger.",
+      "The standard 99 mm wheelbase extends to 107 mm with optional rear links. Furitek specifies 40-16-R0.7 tires."
+    ],
+    "sources": [
+      {
+        "label": "Furitek · FUR-2869 specifications",
+        "url": "https://furitek.com/products/furitek-krawl-30-fullrange-comp-artr-with-tri-unity30-next-gen-foc-drivetrain-white-edition"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "FUR-2869",
+      "Fullrange Drive"
+    ]
+  },
+  {
+    "id": "furitek-krawl-30-trail-pro",
+    "brand": "Furitek",
+    "model": "Krawl 30 Trail Pro",
+    "scale": 30,
+    "body": "Pickup",
+    "format": "ARTR",
+    "price": 399.99,
+    "length": null,
+    "width": null,
+    "height": null,
+    "wheelbase": 99,
+    "clearance": null,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "TRI-UNITY30 brushless with FOC controller",
+    "suspension": "High-clearance links, 25 mm oil-filled shocks",
+    "steering": "NANO FORCE digital servo",
+    "battery": "SCX30-compatible 2S LiPo (sold separately)",
+    "runtime": null,
+    "summary": "A magnetic pickup body sits on titanium rails. The brushless controller supports Wi-Fi tuning through the FuriCar app.",
+    "notes": [
+      "The yellow edition (FUR-2864) includes a transmitter and receiver. Supply a compatible 2S battery and charger.",
+      "The 99 mm wheelbase and standard-width axles also accept the SCX30 K10, Bronco and Wrangler JLU bodies."
+    ],
+    "sources": [
+      {
+        "label": "Furitek · FUR-2864 specifications",
+        "url": "https://furitek.com/products/furitek-krawl-30-fullrange-trail-pro-pickup-artr-with-tri-unity30-next-gen-foc-drivetrain-yellow-edition"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "FUR-2864",
+      "Fullrange Drive"
+    ]
+  },
+  {
+    "id": "furitek-krawl-buggy-30-4ws",
+    "brand": "Furitek",
+    "model": "Krawl Buggy 30 4WS",
+    "scale": 30,
+    "body": "Competition buggy",
+    "format": "ARTR",
+    "price": 569.99,
+    "length": null,
+    "width": null,
+    "height": null,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "TRI-UNITY30 brushless with FOC controller",
+    "suspension": null,
+    "steering": "Four-wheel steering, ANT PRO front and NANO FORCE rear",
+    "battery": "SCX30-compatible 2S LiPo (sold separately)",
+    "runtime": null,
+    "summary": "Two steering servos let the buggy turn both axles. The titanium cage surrounds a side-mounted battery bay.",
+    "notes": [
+      "The Nebula edition (FUR-2889) includes a transmitter and receiver. Supply a compatible 2S battery and charger.",
+      "Furitek has yet to publish the dimensions, weight or wheelbase. The battery bay fits an SCX30-size 2S pack."
+    ],
+    "sources": [
+      {
+        "label": "Furitek · FUR-2889 specifications",
+        "url": "https://furitek.com/products/furitek-krawl-buggy-30-4ws-fullrange-comp-artr-with-tri-unity30-next-gen-foc-drivetrain-nebula-edition"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "FUR-2889",
+      "Fullrange Drive"
+    ]
   }
 ]

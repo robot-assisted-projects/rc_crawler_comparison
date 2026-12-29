@@ -193,5 +193,80 @@
     "file": "fairrc-fcx24-k5-brushless.webp",
     "credit": "FairRC",
     "url": "https://cdn.shopify.com/s/files/1/0600/4277/2687/files/003-1_1f477548-c618-47a3-80a8-1846ab6cab56.jpg?v=1791539115"
+  },
+  "redcat-ascent-32-v2": {
+    "file": "redcat-ascent-32-v2.webp",
+    "credit": "Redcat Racing",
+    "url": "https://www.redcatracing.com/cdn/shop/files/A-32-RED_v2-THUMB.jpg?v=1785192723"
+  },
+  "furitek-fx132-nomad": {
+    "file": "furitek-fx132-nomad.webp",
+    "credit": "Furitek / RC Visions",
+    "url": "https://rcvisions.com/cdn/shop/files/ftk-fur-2511.webp?v=1755632083"
+  },
+  "orlandoo-oh32a03": {
+    "file": "orlandoo-oh32a03.webp",
+    "credit": "Tiny 4×4",
+    "url": "https://www.tiny4x4.com/wp-content/uploads/2018/11/OH32A03-2.jpg"
+  },
+  "orlandoo-oh35a01": {
+    "file": "orlandoo-oh35a01.webp",
+    "credit": "Tiny 4×4",
+    "url": "https://www.tiny4x4.com/wp-content/uploads/2018/12/5b21fc73521a2.jpg"
+  },
+  "scx30-k10": {
+    "file": "scx30-k10.webp",
+    "credit": "Axial / Horizon Hobby",
+    "url": "https://www.axialadventure.com/dw/image/v2/BFBR_PRD/on/demandware.static/-/Sites-horizon-master/default/dwfde1e927/Images/AXI/AXI-2260T1_A9_F94H9OGQ.jpg"
+  },
+  "scx30-bronco": {
+    "file": "scx30-bronco.webp",
+    "credit": "Axial / Horizon Hobby",
+    "url": "https://www.axialadventure.com/dw/image/v2/BFBR_PRD/on/demandware.static/-/Sites-horizon-master/default/dwc4e55427/Images/AXI/AXI-2048T1_A9_KDZA8NQZ.jpg"
+  },
+  "scx30-wrangler-jlu": {
+    "file": "scx30-wrangler-jlu.webp",
+    "credit": "Axial / Horizon Hobby",
+    "url": "https://www.axialadventure.com/dw/image/v2/BFBR_PRD/on/demandware.static/-/Sites-horizon-master/default/dw076e7092/Images/AXI/AXI-2261T1_A45_SR4CRL5I.jpg"
+  },
+  "scx30-cj7": {
+    "file": "scx30-cj7.webp",
+    "credit": "Axial / Horizon Hobby",
+    "url": "https://www.axialadventure.com/dw/image/v2/BFBR_PRD/on/demandware.static/-/Sites-horizon-master/default/dw30734962/Images/AXI/AXI-3273T1_A18_KBZ6CKRG.jpg"
+  },
+  "scx30-tacoma": {
+    "file": "scx30-tacoma.webp",
+    "credit": "Axial / Horizon Hobby",
+    "url": "https://www.axialadventure.com/dw/image/v2/BFBR_PRD/on/demandware.static/-/Sites-horizon-master/default/dwf9c4dad0/Images/AXI/AXI-3289T1_A20_7CE9TW1R.jpg"
+  },
+  "jjrc-c8842": {
+    "file": "jjrc-c8842.webp",
+    "credit": "JJRC Model",
+    "url": "https://jjrcmodel.com/cdn/shop/files/33ffae0206d3c7cd1aadac09875e5e96.jpg?v=1786528575"
+  },
+  "jjrc-c8852": {
+    "file": "jjrc-c8852.webp",
+    "credit": "JJRC Model",
+    "url": "https://jjrcmodel.com/cdn/shop/files/02_afa3a57f-b017-4f65-b562-2fed68c16601.jpg?v=1794304529"
+  },
+  "austar-ax30": {
+    "file": "austar-ax30.webp",
+    "credit": "Banggood",
+    "url": "https://imgaz.staticbg.com/thumb/large/oaupload/banggood/images/B1/50/c41f390b-e850-439d-9529-6e992002bc12.jpg.webp"
+  },
+  "furitek-krawl-30-comp": {
+    "file": "furitek-krawl-30-comp.webp",
+    "credit": "Furitek",
+    "url": "https://furitek.com/cdn/shop/files/t1_b61163ee-f17b-49ec-8059-1b90a3bd4c3f_1024x1024.png?v=1793283575"
+  },
+  "furitek-krawl-30-trail-pro": {
+    "file": "furitek-krawl-30-trail-pro.webp",
+    "credit": "Furitek",
+    "url": "https://furitek.com/cdn/shop/files/x5_ffc2b7a6-6d58-4dfa-9cc4-241d4ad71469_680x680.png?v=1792967212"
+  },
+  "furitek-krawl-buggy-30-4ws": {
+    "file": "furitek-krawl-buggy-30-4ws.webp",
+    "credit": "Furitek",
+    "url": "https://furitek.com/cdn/shop/files/xt8_7af3926d-bbfa-4215-9002-bc8c0e0d7d40_680x680.png?v=1795641962"
   }
 }

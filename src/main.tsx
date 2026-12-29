@@ -1,7 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Bookmark, Columns2, Menu, X } from 'lucide-react'
-import { compareLimit, getCrawlers, scales, validIds, type Crawler, type Units } from './catalog'
+import {
+  compareLimit,
+  getCrawlers,
+  scaleGroup,
+  validIds,
+  type Crawler,
+  type Units,
+} from './catalog'
 import { Browse } from './Browse'
 import { Guide } from './Guide'
 import { Compare, CompareBar } from './Compare'
@@ -11,7 +18,7 @@ import './style.css'
 
 const route = () => window.location.hash.slice(1) || 'browse'
 const inGuide = () => route() === 'guide' || route().startsWith('guide/')
-const browseRoute = (scale: number, brushless: boolean) => {
+const browseRoute = (scale: string, brushless: boolean) => {
   const suffix = scale ? '/' + scale : ''
   return brushless ? 'brushless' + suffix : scale ? 'scale' + suffix : 'browse'
 }
@@ -41,17 +48,16 @@ function App() {
   const previous = useRef({ page: 'browse', scroll: 0 })
   const comparing = page.startsWith('compare/') && selected.length > 1
   const browsing = comparing ? previous.current.page : page
-  const [view, size] = browsing.split('/')
+  const [view, size = ''] = browsing.split('/')
   const savedPage = view === 'saved'
   const brushless = view === 'brushless'
-  const scale =
-    (savedPage || brushless || view === 'scale') && scales.includes(Number(size)) ? Number(size) : 0
+  const scale = (savedPage || brushless || view === 'scale') && scaleGroup(size) ? size : ''
   const items = getCrawlers(selected)
   const close = () => {
     if (inGuide()) history.replaceState(null, '', '#' + page)
     setModal(null)
   }
-  function setScale(value: number, onlyBrushless = brushless) {
+  function setScale(value: string, onlyBrushless = brushless) {
     const next = savedPage
       ? 'saved' + (value ? '/' + value : '')
       : browseRoute(value, onlyBrushless)
