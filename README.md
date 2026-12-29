@@ -24,7 +24,7 @@ The live site uses **Settings → Pages → Deploy from a branch → gh-pages �
 
 Only the compiled site is copied to `gh-pages`. GitHub Pages publishes from that branch. Make all changes to the source and data on the default branch. The next publication replaces generated assets. To redeploy manually, open **Actions → Deploy Crawlbase to GitHub Pages → Run workflow** and select the default branch.
 
-Vite uses relative asset URLs so the same build works at the domain root and under a project path such as `/rc_crawler_comparison/`. Comparison links use URL fragments, so refreshing a shared link needs no server redirects. Use `#scale/43` or `#scale/36` to open the catalog at a particular scale. Share the guide at `#guide` or link to an individual topic such as `#guide/runtime` or `#guide/reliability`.
+Vite uses relative asset URLs so the same build works at the domain root and under a project path such as `/rc_crawler_comparison/`. Comparison links use URL fragments, so refreshing a shared link needs no server redirects. Use `#scale/43` or `#scale/36` to open the catalog at a particular scale. Share the guide at `#guide` or link to an individual topic such as `#guide/runtime` or `#guide/reliability`. Open `#guide/brushless` for complete trucks and upgrade paths. Use `#brushless`, `#brushless/24` or `#brushless/18` for models sold with brushless electronics installed.
 
 ## Changing the catalog
 
@@ -37,12 +37,16 @@ All factual records and photo credits live in `data/`. The site imports these fi
 | `large.json` | 1:18 vehicles |
 | `unverified.json` | Unresolved identities and links to separately documented alternatives |
 | `guide.json` | Scale settings, ownership advice, advertised run time examples and supporting links |
+| `ownership.json` | Motor type, battery access, parts support, repair difficulty, evidence notes and additional sources by model ID |
+| `ratings.json` | Filter choices and explanations for each ownership rating and motor type |
 | `metadata.json` | Research date and measurement units |
 | `photos.json` | Original image URL, source credit and WebP filename by model ID |
 
 To add a vehicle, copy a record in the appropriate JSON file and give it a unique, stable lowercase ID. The ID connects the record to bookmarks, comparison links and photos. Use the denominator for scale, millimeters for lengths, grams for weight and minutes for run time. `tires` is the outer diameter. Set unknown values to `null`. A price is a snapshot of a US dollar listing. For a local listing only, keep `price` null and provide `localPrice` with currency, from and to. A local listing does not enter USD range calculations.
 
 Use `aliases` for extra search terms such as part numbers and alternate names. Where documented, record `weightBasis` as `with battery` or `without battery` and use `clearancePoint` to identify where ground clearance was measured. These qualifiers appear in the specs and comparison table.
+
+Add a matching entry to `ownership.json`. Use the values defined in `ratings.json` and explain your assessment in `batteryNote`, `partsNote` and `repairNote`. Cite additional manuals and parts listings under `sources`. The app merges these fields and links into each exported model. Mark weak evidence as unknown or unverified. Assess the configuration as sold. Keep aftermarket upgrades in the model notes and guide.
 
 Record the source links and describe conflicting measurements, variants or uncertainty in `notes`. The evidence category identifies the kind of primary source. It does not establish independent verification. Check the relevant sources before buying, especially for included electronics, battery capacity and regional pricing.
 

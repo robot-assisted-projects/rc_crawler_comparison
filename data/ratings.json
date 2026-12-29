@@ -1,0 +1,39 @@
+{
+  "motorType": {
+    "label": "Motor type",
+    "values": {
+      "Brushless": "The listed truck comes with a brushless motor and controller installed, including ready-to-run dealer conversions.",
+      "Brushed": "The listed configuration uses a brushed motor, even when a brushless upgrade is available.",
+      "Build-dependent": "The builder chooses the motor.",
+      "Unverified": "Available specifications do not establish the motor type."
+    }
+  },
+  "batteryAccess": {
+    "label": "Battery replaceability",
+    "values": {
+      "Swappable": "The truck uses a removable pack. Check the connector, voltage and pack size before buying a spare.",
+      "Standard cells": "The truck uses replaceable household cells.",
+      "Internal": "The truck charges on board and we found no documented between-run swap. Replacing the cell may require opening the chassis or soldering.",
+      "Build-dependent": "The builder chooses the battery and how to mount it.",
+      "Unknown": "We could not verify how to change the battery."
+    }
+  },
+  "partsSupport": {
+    "label": "Spare parts",
+    "values": {
+      "Extensive": "We found model or platform parts across several categories, such as steering, drivetrain and electronics.",
+      "Selected parts": "We could confirm only a narrower selection or fit depends on the specific variant.",
+      "DIY sourcing": "The builder prints or fabricates parts and sources components individually.",
+      "Unverified": "We could not confirm a reliable source for compatible spares."
+    }
+  },
+  "repairEase": {
+    "label": "Ease of repair",
+    "values": {
+      "Straightforward": "Documentation and replaceable assemblies make common repairs accessible with basic tools.",
+      "Moderate": "Expect extra disassembly, small mechanisms or checks for part compatibility.",
+      "Advanced": "At least one common repair can involve soldering, removing glue or making parts.",
+      "Unknown": "We found too little repair documentation to assess the work involved."
+    }
+  }
+}

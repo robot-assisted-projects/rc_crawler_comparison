@@ -266,7 +266,8 @@
     "summary": "The Bronco pairs 57 mm BFGoodrich tires with a short body. Its 48° departure angle gives the rear bumper more room on steep exits than the Defender’s 41°.",
     "notes": [
       "RC Superstore lists 468 g without the battery. The stock truck has locked axles and a single-speed transmission.",
-      "Traxxas advertises over an hour of driving on the included battery. A USB charger is included."
+      "Traxxas advertises over an hour of driving on the included battery. A USB charger is included.",
+      "The stock motor is brushed. The Traxxas 6250 brushless motor and electronic control module are a separate upgrade."
     ],
     "sources": [
       {
@@ -309,7 +310,8 @@
     "summary": "The Defender uses the Bronco’s 155 mm wheelbase with a body that is 17 mm longer. It comes with Canyon Trail tires, a roof rack and a clipless hard body.",
     "notes": [
       "RC Superstore lists 483 g without the battery. The approach angle is 52° and the departure angle is 41°.",
-      "Traxxas advertises over an hour of driving on the included battery. A USB charger is included."
+      "Traxxas advertises over an hour of driving on the included battery. A USB charger is included.",
+      "The stock motor is brushed. The Traxxas 6250 brushless motor and electronic control module are a separate upgrade."
     ],
     "sources": [
       {
@@ -353,7 +355,8 @@
     "summary": "The lifted K10 has 11 mm more clearance under the chassis than the Bronco or Defender. Its 62 mm Mickey Thompson tires and 162 mm wheelbase are standard on the High Trail edition.",
     "notes": [
       "RC Superstore lists 468 g with the battery fitted. The approach angle is 62° and departure angle is 52°.",
-      "Traxxas advertises over an hour of driving on the included battery. A USB charger is included."
+      "Traxxas advertises over an hour of driving on the included battery. A USB charger is included.",
+      "The stock motor is brushed. The Traxxas 6250 brushless motor and electronic control module are a separate upgrade."
     ],
     "sources": [
       {
@@ -637,5 +640,124 @@
     ],
     "evidence": "retailer",
     "weightBasis": "with battery"
+  },
+  {
+    "id": "redcat-scout-ii-brushless",
+    "brand": "Redcat",
+    "model": "Ascent-18 Scout II Brushless",
+    "scale": 18,
+    "body": "International Scout II",
+    "format": "RTR",
+    "price": 159.99,
+    "length": 265,
+    "width": 126,
+    "height": 125,
+    "wheelbase": 155,
+    "clearance": 38,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "FS-MD1212 brushless outrunner, 3450 Kv",
+    "suspension": "Portal axles, oil-filled shocks",
+    "steering": "4 kg waterproof metal-gear servo",
+    "battery": "7.4 V 750 mAh 2S LiPo",
+    "runtime": null,
+    "summary": "A hinged Scout II body covers a brushless drivetrain and metal portal gears. Front and rear LEDs come installed.",
+    "notes": [
+      "Redcat listed the brushless version at $159.99 on sale, down from $199.99. The brushed Scout II is a separate model.",
+      "The R3C-BL speed controller accepts 2S LiPo packs only. Redcat does not specify where it measures clearance."
+    ],
+    "sources": [
+      {
+        "label": "Redcat Racing · Scout II Brushless specifications",
+        "url": "https://www.redcatracing.com/products/redcat-ascent-18-international-scout-ii-brushless-1-18-scale-brushed-electric-rock-crawler"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "hpi-venture18-flux-lc250",
+    "brand": "HPI Racing",
+    "model": "Venture18 Flux LC250",
+    "scale": 18,
+    "body": "Toyota Land Cruiser 250",
+    "format": "RTR",
+    "price": 219.99,
+    "length": 280,
+    "width": 126,
+    "height": 133,
+    "wheelbase": 155.4,
+    "clearance": 30,
+    "tires": null,
+    "weight": 500,
+    "drive": "4WD",
+    "motor": "FLX18-1621 brushless outrunner, 3500 Kv",
+    "suspension": "4-link, oil-filled coilovers",
+    "steering": "SD-02MGWR metal-gear servo",
+    "battery": "7.4 V 600 mAh 2S LiPo",
+    "runtime": null,
+    "summary": "The two-speed LC250 pairs a brushless motor with a locking body latch. HPI lists a 45.5° approach angle and 48° departure angle.",
+    "notes": [
+      "This is HPI 161453 in Traildust. HPI lists 280 × 126 × 133 mm and a 155.4 mm wheelbase. The distributor gives 275 × 125 × 130 mm and 155 mm.",
+      "HPI lists 20 mm of clearance under the axles and a weight of 470 g without the battery."
+    ],
+    "sources": [
+      {
+        "label": "HPI Racing · 161453 specifications",
+        "url": "https://www.hpiracing.com/en/kit/161453"
+      },
+      {
+        "label": "Hobby Recreation Products · LC250 price",
+        "url": "https://www.hobbyrecreationproducts.com/products/hpi161453-venture18-flux-toyota-land"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "161453",
+      "Traildust"
+    ],
+    "clearancePoint": "chassis",
+    "weightBasis": "with battery"
+  },
+  {
+    "id": "furitek-fx118",
+    "brand": "Furitek",
+    "model": "FX118 Fury Wagon",
+    "scale": 18,
+    "body": "Pickup",
+    "format": "RTR",
+    "price": 199.99,
+    "length": 237,
+    "width": 125,
+    "height": null,
+    "wheelbase": 160.7,
+    "clearance": null,
+    "tires": null,
+    "weight": 385,
+    "drive": "4WD",
+    "motor": "Venom 1212 brushless outrunner, 3450 Kv",
+    "suspension": "Portal axles, oil-filled shocks",
+    "steering": "Axle-mounted servo",
+    "battery": "7.4 V 600 mAh 2S LiPo",
+    "runtime": null,
+    "summary": "Furitek pairs its Venom motor with a Lizard Pro speed controller. Bluetooth tuning lets you adjust throttle response for slow climbs.",
+    "notes": [
+      "The green FUR-2413 was sold out at $199.99. The transmitter requires four AAA cells.",
+      "HackFab lists the same 160.7 mm for both height and wheelbase. Height remains unconfirmed, and the seller does not say whether weight includes the battery."
+    ],
+    "sources": [
+      {
+        "label": "Furitek · Green FX118 brushless RTR",
+        "url": "https://furitek.com/products/furitek-fx118-fury-wagon-rtr-brushless-1-18-rc-crawler-kit-green"
+      },
+      {
+        "label": "HackFab Hobbies · FUR-2413 dimensions and weight",
+        "url": "https://www.hackfabhobbies.com/products/furitek-fx118-fury-wagon-1-18-rtr-brushless-rock-crawler-green"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "FUR-2413"
+    ]
   }
 ]

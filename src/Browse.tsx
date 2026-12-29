@@ -18,6 +18,8 @@ import {
   display,
   emptyFilters,
   filtered,
+  ratingFields,
+  ratings,
   matches,
   scales,
   sortResults,
@@ -32,7 +34,8 @@ import { FilterDialog } from './Dialogs'
 
 interface Props {
   scale: number
-  setScale: (scale: number) => void
+  brushless: boolean
+  setScale: (scale: number, brushless?: boolean) => void
   savedPage: boolean
   saved: string[]
   selected: string[]
@@ -54,7 +57,10 @@ function Card({ item, data }: { item: Crawler; data: Props }) {
       </div>
       <Save item={item} saved={saved.includes(item.id)} onToggle={() => onSave(item)} />
       <div className="model-info">
-        <div className="brand">{item.brand}</div>
+        <div className="brand">
+          {item.brand}
+          {item.motorType === 'Brushless' && <span className="motor-label"> · Brushless</span>}
+        </div>
         <h2>
           <button
             onClick={() => details(item)}
@@ -118,12 +124,18 @@ export function Browse(props: Props) {
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState<SortKey>('featured')
   const [list, setList] = useState(false)
-  const [filters, setFilters] = useState<Filters>(emptyFilters)
+  const [criteria, setFilters] = useState<Filters>(emptyFilters)
+  const filters = props.brushless ? { ...criteria, motorType: 'Brushless' } : criteria
+  function apply(next: Filters) {
+    const onlyBrushless = !savedPage && next.motorType === 'Brushless'
+    setScale(scale, onlyBrushless)
+    setFilters(onlyBrushless ? { ...next, motorType: '' } : next)
+  }
   const [filterOpen, setFilterOpen] = useState(false)
   const search = useRef<HTMLInputElement>(null)
   function reset() {
     setQuery('')
-    setScale(0)
+    setScale(0, false)
     setFilters(emptyFilters)
   }
   useEffect(() => {
@@ -153,12 +165,17 @@ export function Browse(props: Props) {
     relevant.filter((c) => filtered(c, filters)),
     sort,
   )
+  const selectedFields = ratingFields.filter((key) => filters[key])
   const active =
-    filters.brands.length + filters.formats.length + Number(Boolean(filters.min || filters.max))
+    selectedFields.length +
+    filters.brands.length +
+    filters.formats.length +
+    Number(Boolean(filters.min || filters.max))
   const emptySaved = savedPage && !saved.length
   const unresolved = unverified.filter(
     (c) =>
       !savedPage &&
+      !selectedFields.length &&
       (!scale || scale === c.scale) &&
       (scale === c.scale || query.trim().length > 1 || filters.brands.includes(c.brand)) &&
       (!filters.brands.length || filters.brands.includes(c.brand)) &&
@@ -179,7 +196,8 @@ export function Browse(props: Props) {
               'Your bookmarks are saved on this device.'
             ) : (
               <>
-                Browse {items.length} small-scale crawlers and compare up to {compareLimit} side by side.
+                Browse {items.length} small-scale crawlers and compare up to {compareLimit} side by
+                side.
               </>
             )}
           </p>
@@ -198,7 +216,12 @@ export function Browse(props: Props) {
         <div className="toolbar">
           <div className="scale-tabs" role="group" aria-label="Filter by scale">
             {[0, ...scales].map((s) => (
-              <button className="pill" aria-pressed={s === scale} key={s} onClick={() => setScale(s)}>
+              <button
+                className="pill"
+                aria-pressed={s === scale}
+                key={s}
+                onClick={() => setScale(s)}
+              >
                 {s ? '1:' + s : 'All scales'}
               </button>
             ))}
@@ -254,6 +277,12 @@ export function Browse(props: Props) {
         <div className="result-count">
           <span role="status">
             {results.length} {results.length === 1 ? 'crawler' : 'crawlers'}
+            {selectedFields.map((key) => (
+              <span key={key}>
+                {' '}
+                · {ratings[key].label} ({filters[key]})
+              </span>
+            ))}
           </span>
           <button onClick={reset}>
             Clear all <X size={13} />
@@ -316,7 +345,7 @@ export function Browse(props: Props) {
           filters={filters}
           items={relevant}
           onClose={() => setFilterOpen(false)}
-          onApply={setFilters}
+          onApply={apply}
         />
       )}
     </>

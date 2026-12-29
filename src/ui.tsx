@@ -1,6 +1,15 @@
 import { useEffect, useRef, type ReactNode, type Ref } from 'react'
 import { ArrowUpRight, Bookmark, Check, ImageOff, Search, X } from 'lucide-react'
-import { images, type Crawler, type Units } from './catalog'
+import {
+  images,
+  display,
+  specNote,
+  ratings,
+  ratingFields,
+  type Spec,
+  type Crawler,
+  type Units,
+} from './catalog'
 
 import logo from '../assets/crawler.svg?inline'
 const photoURLs = import.meta.glob<string>('../assets/images/*.webp', {
@@ -8,6 +17,41 @@ const photoURLs = import.meta.glob<string>('../assets/images/*.webp', {
   import: 'default',
   query: '?url',
 })
+
+export function SpecValue({ item, field, units }: { item: Crawler; field: Spec; units: Units }) {
+  const note = specNote(item, field)
+  const value = display(item, field, units)
+  return note ? (
+    <>
+      <strong>{value}</strong>
+      <span className="spec-note">{note}</span>
+    </>
+  ) : (
+    value
+  )
+}
+
+export function OwnershipKey() {
+  return (
+    <details className="rubric">
+      <summary>How we rate ownership</summary>
+      <p>
+        We use manuals, product listings and repair guides to assess each configuration. We haven’t
+        bench-tested these trucks. Parts listings can change and local stock varies.
+      </p>
+      {ratingFields.map((key) => (
+        <div key={key}>
+          <h4>{ratings[key].label}</h4>
+          {Object.entries(ratings[key].values).map(([label, text]) => (
+            <p key={label}>
+              <b>{label}</b> — {text}
+            </p>
+          ))}
+        </div>
+      ))}
+    </details>
+  )
+}
 
 export function Logo({ onHome }: { onHome: () => void }) {
   return (
@@ -172,14 +216,15 @@ export function Sources({ item }: { item: Crawler }) {
   const photo = images[item.id]
   return (
     <div className="sources">
-      {[...item.sources, ...(photo ? [{ label: 'Photo · ' + photo.credit, url: photo.url }] : [])].map(
-        (s) => (
-          <a target="_blank" rel="noopener noreferrer" href={s.url} key={s.url}>
-            {s.label}
-            <ArrowUpRight size={14} />
-          </a>
-        ),
-      )}
+      {[
+        ...item.sources,
+        ...(photo ? [{ label: 'Photo · ' + photo.credit, url: photo.url }] : []),
+      ].map((s) => (
+        <a target="_blank" rel="noopener noreferrer" href={s.url} key={s.url}>
+          {s.label}
+          <ArrowUpRight size={14} />
+        </a>
+      ))}
     </div>
   )
 }

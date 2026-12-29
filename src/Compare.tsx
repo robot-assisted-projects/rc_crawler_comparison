@@ -1,7 +1,15 @@
 import { useState } from 'react'
 import { ArrowLeft, ArrowRight, Check, Link2, Plus, X } from 'lucide-react'
-import { display, groups, compareLimit, type Crawler, type Spec, type Units } from './catalog'
-import { CheckBox, Notes, ProductImage, Sources, UnitSwitch } from './ui'
+import {
+  display,
+  specNote,
+  groups,
+  compareLimit,
+  type Crawler,
+  type Spec,
+  type Units,
+} from './catalog'
+import { OwnershipKey, SpecValue, CheckBox, Notes, ProductImage, Sources, UnitSwitch } from './ui'
 
 interface CompareProps {
   items: Crawler[]
@@ -23,7 +31,11 @@ export function CompareBar({
           {items.map((item) => (
             <div className="thumb" key={item.id}>
               <ProductImage item={item} />
-              <button className="icon" aria-label={'Remove ' + item.model} onClick={() => remove(item)}>
+              <button
+                className="icon"
+                aria-label={'Remove ' + item.model}
+                onClick={() => remove(item)}
+              >
                 <X size={11} />
               </button>
             </div>
@@ -106,12 +118,17 @@ export function Compare({
         />
       )}
       <div className="row spread compare-settings">
-        <button className="select" aria-pressed={different} onClick={() => setDifferent(!different)}>
+        <button
+          className="select"
+          aria-pressed={different}
+          onClick={() => setDifferent(!different)}
+        >
           <CheckBox active={different} />
           Differences only
         </button>
         <UnitSwitch units={units} change={change} />
       </div>
+      <OwnershipKey />
       {items.length > 2 && (
         <p className="scroll-hint">
           Swipe sideways to see all {items.length} models <ArrowRight size={13} />
@@ -148,7 +165,9 @@ export function Compare({
           </thead>
           {groups.map((group) => {
             const rows = (Object.entries(group.specs) as [Spec, string][]).filter(
-              ([field]) => !different || new Set(items.map((c) => display(c, field, units))).size > 1,
+              ([field]) =>
+                !different ||
+                new Set(items.map((c) => display(c, field, units) + specNote(c, field))).size > 1,
             )
             return rows.length ? (
               <tbody key={group.title}>
@@ -161,7 +180,9 @@ export function Compare({
                   <tr key={field}>
                     <th scope="row">{label}</th>
                     {items.map((item) => (
-                      <td key={item.id}>{display(item, field, units)}</td>
+                      <td key={item.id}>
+                        <SpecValue item={item} field={field} units={units} />
+                      </td>
                     ))}
                   </tr>
                 ))}
@@ -200,7 +221,8 @@ export function Compare({
         </table>
       </div>
       <p className="table-note">
-        A dash means a specification is unavailable. Prices reflect individual listings and can change.
+        A dash means a specification is unavailable. Prices reflect individual listings and can
+        change.
       </p>
     </div>
   )

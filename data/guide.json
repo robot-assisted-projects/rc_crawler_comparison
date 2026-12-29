@@ -15,6 +15,10 @@
     "buying": {
       "label": "Buying",
       "intro": "USD prices cover ready-to-run listings, including sales and sold-out models. Counts include DIY builds and group color variants."
+    },
+    "brushless": {
+      "label": "Brushless",
+      "intro": "For slow climbs, look for smooth starts under load. We count ready-to-run trucks with a brushless motor and matching controller installed. Upgrade kits are listed separately."
     }
   },
   "entries": [
@@ -53,6 +57,19 @@
           {
             "label": "HB variants",
             "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids"
+          }
+        ]
+      },
+      "brushless": {
+        "text": "We found no verified brushless crawler at 1:43. LDARC gives the X43 motor size as 716. That number alone doesn’t identify the motor type. Sniclo leaves it unspecified for the Niva.",
+        "sources": [
+          {
+            "label": "LDARC X43",
+            "url": "https://www.ldarc.com/X43Crawler-en.html"
+          },
+          {
+            "label": "Sniclo Niva",
+            "url": "https://sniclo.com/products/snt-niva-1-43-enano-off-road-8031-series-car-remote-control-version"
           }
         ]
       }
@@ -102,6 +119,19 @@
             "url": "https://www.powerhobby.com/products/volerusher-1-36-mini-rc-crawler-4wd-micro-off-road-cargo-truck-rtr-green"
           }
         ]
+      },
+      "brushless": {
+        "text": "The four Jiabaile trucks here use brushed motors. We found no verified factory brushless crawler or matching conversion kit at 1:36. Check the electronics before buying a modified truck.",
+        "sources": [
+          {
+            "label": "3601 and 3602",
+            "url": "https://www.banggood.com/JIABAILE-3601-3602-RTR-1-or-36-2_4G-4WD-RC-Car-Rock-Crawler-Off-Road-Climbing-Truck-LED-Lights-Full-Proportional-Vehicles-Models-Toys-p-2033703.html"
+          },
+          {
+            "label": "3603 and 3604",
+            "url": "https://www.banggood.com/JIABAILE-3603-3604A-RTR-1-or-36-2_4G-4WD-RC-Car-Rock-Crawler-Off-Road-Climbing-Truck-LED-Lights-Full-Proportional-Vehicles-Models-Toys-p-2055243.html"
+          }
+        ]
       }
     },
     {
@@ -140,6 +170,23 @@
       "buying": {
         "text": "There are several platforms and battery types. Check what comes in the box. The Base Camp includes a charger and transmitter batteries. The MINI-Z needs eight AAA cells in total.",
         "sources": []
+      },
+      "brushless": {
+        "text": "FMS sells a factory brushless Power Wagon. FairRC sells a K5 with the conversion installed. For a brushed SCX24, Furitek’s FUR-2767 upgrade requires an Axial SLT2 radio.",
+        "sources": [
+          {
+            "label": "FMS Power Wagon",
+            "url": "https://www.fmshobby.com/products/fms-1-24-fcx24-power-wagon-brushless-rtr"
+          },
+          {
+            "label": "FairRC K5",
+            "url": "https://www.fairrc.com/products/fairrc-1-24-fcx24s-brushless-k5-mods-rtr-way-cool-red-blue"
+          },
+          {
+            "label": "SCX24 upgrade",
+            "url": "https://furitek.com/products/furitek-micromodo-sensored-2026-pnp-stock-slt2-compatible-outrunner-brushless-system-for-scx24"
+          }
+        ]
       }
     },
     {
@@ -185,6 +232,23 @@
           {
             "label": "TRX-4M pack",
             "url": "https://www.rcsuperstore.com/traxxas-750mah-7-4v-2-cell-20c-lipo-battery-for-1-18-vehicles/"
+          }
+        ]
+      },
+      "brushless": {
+        "text": "Redcat, Furitek and HPI sell complete brushless trucks. For a TRX-4M Bronco, Defender or K10, Traxxas kit 6250 replaces the brushed motor and control module and retains the stock 2S pack.",
+        "sources": [
+          {
+            "label": "Redcat Scout II",
+            "url": "https://www.redcatracing.com/products/redcat-ascent-18-international-scout-ii-brushless-1-18-scale-brushed-electric-rock-crawler"
+          },
+          {
+            "label": "Furitek FX118",
+            "url": "https://furitek.com/products/furitek-fx118-fury-wagon-rtr-brushless-1-18-rc-crawler-kit-green"
+          },
+          {
+            "label": "TRX-4M upgrade",
+            "url": "https://www.rcsuperstore.com/traxxas-trx-4m-brushless-power-system/"
           }
         ]
       }

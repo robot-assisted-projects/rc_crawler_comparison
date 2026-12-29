@@ -23,7 +23,8 @@
     "summary": "A compact pickup with a 132 mm wheelbase and worm gears in both axles. The body hinges open for quick battery changes.",
     "notes": [
       "Axial includes a Spektrum SLT2 radio, transmitter batteries and a USB charger.",
-      "The stock Falken Wildpeak M/T tires fit 1-inch wheels. Axial does not specify the tire diameter."
+      "The stock Falken Wildpeak M/T tires fit 1-inch wheels. Axial does not specify the tire diameter.",
+      "Furitek’s FUR-2767 brushless upgrade requires an Axial SLT2 transmitter. Check your radio before ordering."
     ],
     "sources": [
       {
@@ -62,7 +63,8 @@
     "notes": [
       "Specifications cover the V2. Axial listed the green version on backorder at the quoted price.",
       "The package includes a Spektrum SLT2 radio, transmitter batteries and a USB charger.",
-      "The 1-inch measurement for the Nitto Trail Grappler M/T tires refers to the wheel diameter."
+      "The 1-inch measurement for the Nitto Trail Grappler M/T tires refers to the wheel diameter.",
+      "Furitek’s FUR-2767 brushless upgrade requires an Axial SLT2 transmitter. Check your radio before ordering."
     ],
     "sources": [
       {
@@ -212,7 +214,7 @@
     "tires": 37,
     "weight": 242,
     "drive": "4WD",
-    "motor": "130 class",
+    "motor": "130 brushed",
     "suspension": "3-link, solid axles",
     "steering": "High-torque servo",
     "battery": "4 × AAA alkaline",
@@ -271,7 +273,8 @@
     "summary": "The C10 is 12 mm shorter than the Base Camp and shares its 132 mm wheelbase. It comes with oil-filled shocks and Interco Super Swamper tires.",
     "notes": [
       "This is the orange AXI-3408T2. Three interchangeable grilles cover the 1967–1972 model years.",
-      "The box includes a Spektrum SLT2 radio, transmitter batteries and a USB charger."
+      "The box includes a Spektrum SLT2 radio, transmitter batteries and a USB charger.",
+      "Furitek’s FUR-2767 brushless upgrade requires an Axial SLT2 transmitter. Check your radio before ordering."
     ],
     "sources": [
       {
@@ -313,7 +316,8 @@
     "summary": "The Wrangler is 15 mm shorter than the C10 with the same wheelbase. One clip releases the hinged body for battery changes.",
     "notes": [
       "Axial discontinued the V3. The price comes from Michael’s RC Hobbies for the green AXI00002V3T4.",
-      "This version includes oil-filled shocks, Nitto Trail Grappler tires and two front bumper LEDs."
+      "This version includes oil-filled shocks, Nitto Trail Grappler tires and two front bumper LEDs.",
+      "Furitek’s FUR-2767 brushless upgrade requires an Axial SLT2 transmitter. Check your radio before ordering."
     ],
     "sources": [
       {
@@ -373,5 +377,88 @@
       }
     ],
     "evidence": "manufacturer"
+  },
+  {
+    "id": "fms-fcx24-power-wagon-brushless",
+    "brand": "FMS",
+    "model": "FCX24S Power Wagon Brushless",
+    "scale": 24,
+    "body": "1949 Power Wagon",
+    "format": "RTR",
+    "price": 229.99,
+    "length": 237,
+    "width": 126,
+    "height": 126,
+    "wheelbase": 139,
+    "clearance": 26,
+    "tires": 60,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "1212 brushless outrunner, 3200 Kv",
+    "suspension": "4-link with oil-filled shocks",
+    "steering": "Metal-gear servo",
+    "battery": "7.4 V 380 mAh LiPo",
+    "runtime": 20,
+    "summary": "The metallic green Power Wagon pairs a brushless motor with a two-speed gearbox. Metal portal gears and 60 mm Batrazzi tires come standard.",
+    "notes": [
+      "FMS lists the green brushless version as FMS12401RTRGN-BLS. The MG44 transmitter needs four AAA batteries.",
+      "Hobbies Direct lists 447 g for FMS12401RTRGN-BL. The weight of the BLS version remains unconfirmed."
+    ],
+    "sources": [
+      {
+        "label": "FMS · Power Wagon Brushless specifications and price",
+        "url": "https://www.fmshobby.com/products/fms-1-24-fcx24-power-wagon-brushless-rtr"
+      },
+      {
+        "label": "Hobbies Direct · Green Power Wagon weight and drivetrain",
+        "url": "https://hobbiesdirect.com.au/products/fms-fcx24-power-wagon-rc-rock-crawler-electric-brushless-124-scale-rtr-green-fms12401rtrgn-bl-59794"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "FMS12401RTRGN-BLS"
+    ]
+  },
+  {
+    "id": "fairrc-fcx24-k5-brushless",
+    "brand": "FairRC",
+    "model": "FCX24S K5 Brushless Mod",
+    "scale": 24,
+    "body": "Chevrolet K5 Blazer",
+    "format": "RTR",
+    "price": 169.99,
+    "length": 253,
+    "width": 129,
+    "height": null,
+    "wheelbase": 139,
+    "clearance": 38,
+    "tires": 60,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "Batrazzi 1212 brushless, 3200 Kv",
+    "suspension": "4-link",
+    "steering": "Metal-gear servo",
+    "battery": "7.4 V 380 mAh LiPo",
+    "runtime": 30,
+    "summary": "FairRC fits a brushless motor, 60 mm tires and brass wheel weights to the FMS K5. The two-speed gearbox provides a low range for crawling.",
+    "notes": [
+      "FairRC sells this conversion ready to run with an MG44 transmitter. The standard FMS K5 uses a brushed motor.",
+      "The red and blue builds use different tires and wheels. FairRC quotes about 30 minutes of driving."
+    ],
+    "sources": [
+      {
+        "label": "FairRC · K5 Brushless Mod specifications and price",
+        "url": "https://www.fairrc.com/products/fairrc-1-24-fcx24s-brushless-k5-mods-rtr-way-cool-red-blue"
+      },
+      {
+        "label": "FMS · Original K5 Blazer platform",
+        "url": "https://www.fmshobby.com/products/fms-1-24-fcx24-chevrolet-k5-blazer-rtr"
+      }
+    ],
+    "evidence": "manufacturer",
+    "aliases": [
+      "FMS K5",
+      "K5 Blazer"
+    ]
   }
 ]

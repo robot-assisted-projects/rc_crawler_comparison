@@ -11,8 +11,12 @@ const classes = guide.entries.map((entry) => {
   const priced = models
     .filter((item) => item.format === 'RTR' && item.price != null)
     .sort((a, b) => a.price! - b.price!)
-  return { ...entry, count: models.length, measured, priced }
+  const brushlessCount = models.filter(
+    (c) => c.motorType === 'Brushless' && c.format === 'RTR',
+  ).length
+  return { ...entry, count: models.length, measured, priced, brushlessCount }
 })
+const totalBrushless = classes.reduce((sum, entry) => sum + entry.brushlessCount, 0)
 const longest = Math.max(...crawlers.map((item) => item.length ?? 0))
 
 function range(items: Crawler[], field: 'length' | 'price', units: Units) {
@@ -26,7 +30,7 @@ function range(items: Crawler[], field: 'length' | 'price', units: Units) {
 
 type Props = {
   onClose: () => void
-  onBrowse: (scale: number) => void
+  onBrowse: (scale: number, brushless?: boolean) => void
   units: Units
   change: (units: Units) => void
 }
@@ -37,6 +41,7 @@ function selectedTopic() {
 
 export function Guide({ onClose, onBrowse, units, change }: Props) {
   const [topic, setTopic] = useState<Topic>(selectedTopic)
+  const brushless = topic === 'brushless'
   const panel = useRef<HTMLElement>(null)
   useEffect(() => {
     const sync = () => setTopic(selectedTopic())
@@ -88,22 +93,32 @@ export function Guide({ onClose, onBrowse, units, change }: Props) {
         </div>
         <p className="guide-intro" aria-live="polite">
           {guide.topics[topic].intro}
+          {brushless && (
+            <button className="link brushless-link" onClick={() => onBrowse(0, true)}>
+              View all {totalBrushless} brushless trucks <ArrowRight size={14} />
+            </button>
+          )}
         </p>
         <dl className="tradeoffs">
           {classes.map((entry) => {
-            const { scale, course, count, priced } = entry
+            const { scale, course, priced } = entry
+            const count = brushless ? entry.brushlessCount : entry.count
             const { text, sources } = entry[topic]
             return (
               <div key={scale}>
                 <dt>
                   <strong>1:{scale}</strong>
                   <span>{course}</span>
-                  <button
-                    onClick={() => onBrowse(scale)}
-                    aria-label={`Browse ${count} crawlers at 1:${scale}`}
-                  >
-                    {count} models <ArrowRight size={13} />
-                  </button>
+                  {count ? (
+                    <button
+                      onClick={() => onBrowse(scale, brushless)}
+                      aria-label={`Browse ${count} ${brushless ? 'brushless ' : ''}crawlers at 1:${scale}`}
+                    >
+                      {count} {count === 1 ? 'model' : 'models'} <ArrowRight size={13} />
+                    </button>
+                  ) : (
+                    <small>None verified</small>
+                  )}
                 </dt>
                 <dd>
                   {topic === 'buying' && <strong>{range(priced, 'price', units)}</strong>}

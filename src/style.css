@@ -431,7 +431,8 @@ kbd {
 .result-count {
   font-size: 13px;
   color: var(--muted);
-  gap: 16px;
+  gap: 6px 16px;
+  flex-wrap: wrap;
   margin: -3px 0 18px;
 }
 .result-count button {
@@ -514,6 +515,18 @@ kbd {
 .photo.hobbyplus-cr18p-evo-pro {
   --size: 79%;
   --pos: 34;
+}
+.photo.fms-fcx24-power-wagon-brushless {
+  --size: 79%;
+  --pos: 57;
+}
+.photo.fairrc-fcx24-k5-brushless {
+  --size: 75%;
+  --pos: 33;
+}
+.photo.furitek-fx118 {
+  --size: 87%;
+  --pos: 53;
 }
 .photo.enduro24-sendero {
   --size: 104%;
@@ -1138,6 +1151,92 @@ kbd {
 .series a svg {
   margin-left: auto;
 }
+.motor-label {
+  color: var(--warm);
+}
+.ownership-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.ownership-filters label {
+  font-size: 13px;
+  font-weight: 600;
+}
+.ownership-filters select {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 8px;
+  padding: 9px 6px;
+  font-weight: 450;
+}
+.rubric {
+  color: var(--muted);
+  font-size: 13px;
+  max-width: 72ch;
+  margin-top: 12px;
+}
+.compare-page .rubric {
+  margin: 0 0 16px;
+}
+.rubric summary {
+  font-weight: 570;
+  color: var(--warm);
+  cursor: pointer;
+}
+.rubric h4 {
+  margin: 13px 0 0;
+  color: var(--ink);
+}
+.rubric p {
+  margin-top: 6px;
+}
+.spec-note {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 430;
+  line-height: 1.45;
+  color: #555b63;
+}
+.details-list.ownership dt {
+  flex-basis: 34%;
+}
+.details-list.ownership dd {
+  text-align: left;
+  flex: 1;
+}
+.ownership strong,
+td strong {
+  font-weight: 640;
+}
+@media (max-width: 480px) {
+  .details-list.ownership > div {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 3px 8px;
+  }
+  .ownership dd {
+    display: contents;
+  }
+  .ownership strong {
+    text-align: right;
+  }
+  .ownership .spec-note {
+    grid-column: 1 / -1;
+  }
+  .ownership-filters {
+    gap: 10px;
+  }
+  .ownership-filters label {
+    font-size: 12px;
+    display: grid;
+    align-content: end;
+  }
+}
 .filters h3:not(:first-child) {
   margin-top: 25px;
 }
@@ -1314,6 +1413,16 @@ kbd {
   font-size: 13px;
   font-weight: 540;
 }
+.brushless-link {
+  display: flex;
+  margin-top: 7px;
+  gap: 4px;
+}
+.tradeoffs small {
+  font-size: 12px;
+  line-height: 28px;
+  color: var(--muted);
+}
 .tradeoffs button {
   color: var(--warm);
   font-size: 12px;
@@ -1337,7 +1446,8 @@ kbd {
 }
 @media (max-width: 580px) {
   .guide-topics button {
-    font-size: clamp(11.5px, 3.4vw, 14px);
+    flex: 1 0 auto;
+    font-size: clamp(11px, 3.15vw, 14px);
     letter-spacing: -0.015em;
   }
   .tradeoffs > div {
@@ -1351,6 +1461,7 @@ kbd {
     flex-wrap: wrap;
     gap: 0 9px;
   }
+  .tradeoffs small,
   .tradeoffs button {
     margin-left: auto;
   }
@@ -2101,10 +2212,13 @@ td .notes {
 
 @media (max-width: 480px) {
   .table-scroll table {
-    min-width: calc(90px + var(--columns) * max(100px, (100vw - 126px) / 2)) !important;
+    min-width: calc(98px + var(--columns) * max(108px, (100vw - 134px) / 2)) !important;
   }
   tr:not(.group) th:first-child {
-    width: 90px;
+    width: 98px;
+  }
+  td .spec-note {
+    font-size: 12px;
   }
   td,
   th,

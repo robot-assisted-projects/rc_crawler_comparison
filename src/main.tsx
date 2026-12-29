@@ -11,6 +11,10 @@ import './style.css'
 
 const route = () => window.location.hash.slice(1) || 'browse'
 const inGuide = () => route() === 'guide' || route().startsWith('guide/')
+const browseRoute = (scale: number, brushless: boolean) => {
+  const suffix = scale ? '/' + scale : ''
+  return brushless ? 'brushless' + suffix : scale ? 'scale' + suffix : 'browse'
+}
 const comparison = () =>
   route().startsWith('compare/') ? validIds(route().slice(8).split(',')).slice(0, compareLimit) : []
 
@@ -39,18 +43,18 @@ function App() {
   const browsing = comparing ? previous.current.page : page
   const [view, size] = browsing.split('/')
   const savedPage = view === 'saved'
-  const scale = (savedPage || view === 'scale') && scales.includes(Number(size)) ? Number(size) : 0
+  const brushless = view === 'brushless'
+  const scale =
+    (savedPage || brushless || view === 'scale') && scales.includes(Number(size)) ? Number(size) : 0
   const items = getCrawlers(selected)
   const close = () => {
     if (inGuide()) history.replaceState(null, '', '#' + page)
     setModal(null)
   }
-  function setScale(value: number) {
+  function setScale(value: number, onlyBrushless = brushless) {
     const next = savedPage
       ? 'saved' + (value ? '/' + value : '')
-      : value
-        ? 'scale/' + value
-        : 'browse'
+      : browseRoute(value, onlyBrushless)
     history.replaceState(null, '', '#' + next)
     setPage(next)
   }
@@ -189,6 +193,7 @@ function App() {
             key={browseKey}
             savedPage={savedPage}
             scale={scale}
+            brushless={brushless}
             setScale={setScale}
             saved={saved}
             selected={selected}
@@ -233,10 +238,10 @@ function App() {
       {modal === 'guide' && (
         <Guide
           onClose={close}
-          onBrowse={(value) => {
+          onBrowse={(value, onlyBrushless = false) => {
             home()
             setModal(null)
-            window.location.hash = 'scale/' + value
+            window.location.hash = browseRoute(value, onlyBrushless)
           }}
           units={units}
           change={setUnits}

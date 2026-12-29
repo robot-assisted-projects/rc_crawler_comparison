@@ -1,0 +1,827 @@
+{
+  "ldarc-x43": {
+    "batteryAccess": "Internal",
+    "partsSupport": "Selected parts",
+    "repairEase": "Advanced",
+    "batteryNote": "The truck charges over USB-C. Replacing the cell requires desoldering.",
+    "partsNote": "Replacement body shells and tires are listed for the X43.",
+    "repairNote": "Servo access requires opening the front axle. Battery repairs require soldering.",
+    "sources": [
+      {
+        "label": "Unmanned Tech · battery replacement and troubleshooting",
+        "url": "https://help.unmannedtech.co.uk/portal/en-gb/kb/articles/darc-x43-micro-tabletop-rc-crawler-troubleshooting-guide"
+      },
+      {
+        "label": "RC Hotspot · X43 replacement shell",
+        "url": "https://rchotspot.com/products/ldarc-x43-shell-replacement-set"
+      },
+      {
+        "label": "Grandado · X43 replacement tires",
+        "url": "https://nzl.grandado.com/products/ldarc-x43-repair-spare-part-tires-replacement-accessories?variant=UHJvZHVjdFZhcmlhbnQ6OTUxNzc3Mzc2"
+      }
+    ],
+    "motorType": "Unverified"
+  },
+  "hb-r4302": {
+    "batteryAccess": "Internal",
+    "partsSupport": "Selected parts",
+    "repairEase": "Unknown",
+    "batteryNote": "The built-in cell charges through the truck’s USB-C port.",
+    "partsNote": "YOUCLIQ includes a spare body, two tires and a wrench.",
+    "repairNote": "The shell releases without tools. Internal repair steps remain unverified.",
+    "sources": [],
+    "motorType": "Unverified"
+  },
+  "wnf-z6761": {
+    "batteryAccess": "Internal",
+    "partsSupport": "Selected parts",
+    "repairEase": "Unknown",
+    "batteryNote": "The built-in battery charges directly through the USB-C port.",
+    "partsNote": "BRRRRT sells MT3 tires, ballast and suspension spacers together.",
+    "repairNote": "Spacers clip on, but internal service instructions remain unverified.",
+    "sources": [
+      {
+        "label": "BRRRRT · Defender MT3 tire and suspension kit",
+        "url": "https://brrrrt.com/products/1-43-land-rover-defender-rc-crawler-mt3-tire-upgrade-kit"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "jiabaile-3601": {
+    "batteryAccess": "Internal",
+    "partsSupport": "Extensive",
+    "repairEase": "Advanced",
+    "batteryNote": "Remove the chassis and circuit board to unplug the cell.",
+    "partsNote": "Axles, shocks, steering servos, wheels and receiver boards are available.",
+    "repairNote": "The steering servo is glued in place. Gearbox swaps are possible.",
+    "sources": [
+      {
+        "label": "Jiabaile · 3601 parts catalog",
+        "url": "https://www.jiabaile.net/collections/jiabaile-3601-3601a-parts"
+      },
+      {
+        "label": "Jiabaile RC · 3601 front gearbox assembly",
+        "url": "https://www.jiabailerc.com/jiabaile-3601-parts/115-jiabaile-3601-parts-front-gearbox-assembly.html"
+      },
+      {
+        "label": "Stirlingkit · 3601 built-in battery",
+        "url": "https://www.stirlingkit.com/products/jiabaile-3601-mini-4wd-rc-rock-crawler-full-proportional-realistic-micro-rc-offroad-car"
+      },
+      {
+        "label": "Jiabaile RC · plug-in replacement cell",
+        "url": "https://www.jiabailerc.com/home/113-jiabaile-3601-3602-rc-car-parts-battery-37v-200mah.html"
+      },
+      {
+        "label": "Stirlingkit · 3601 and 3602 spares",
+        "url": "https://www.stirlingkit.com/products/spare-parts-for-jiabaile-3601-3602-mini-rc-crawlers"
+      },
+      {
+        "label": "3601 battery",
+        "url": "https://www.jiabaile.net/products/jbl-jiabaile-3601-parts-original-battery"
+      },
+      {
+        "label": "3601 servo",
+        "url": "https://www.jiabaile.net/products/jiabaile-3601-1-36-rc-crawler-parts-steering-servo"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "jiabaile-3602": {
+    "batteryAccess": "Internal",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "The built-in pack charges in place. Replacements have a plug.",
+    "partsNote": "Suppliers list complete gearboxes, axles, steering servos and shocks.",
+    "repairNote": "Jiabaile supplies the front gearbox as a complete replacement unit.",
+    "sources": [
+      {
+        "label": "Jiabaile · 3602 parts catalog",
+        "url": "https://www.jiabaile.net/collections/jiabaile-3602-3602a-parts"
+      },
+      {
+        "label": "Jiabaile RC · 3602 front gearbox assembly",
+        "url": "https://www.jiabailerc.com/jiabaile-1-36-car-parts/117-jiabaile-3602-rc-car-parts-front-gearbox-assembly.html"
+      },
+      {
+        "label": "Hobby Habit · 3602 built-in battery",
+        "url": "https://www.hobbyhabit.com.au/jiabaile-3602-mini-bigfoot-mt-crawler-1-36-rtr"
+      },
+      {
+        "label": "Jiabaile RC · plug-in replacement cell",
+        "url": "https://www.jiabailerc.com/home/113-jiabaile-3601-3602-rc-car-parts-battery-37v-200mah.html"
+      },
+      {
+        "label": "Stirlingkit · 3601 and 3602 spares",
+        "url": "https://www.stirlingkit.com/products/spare-parts-for-jiabaile-3601-3602-mini-rc-crawlers"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "jiabaile-3603": {
+    "batteryAccess": "Internal",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "The cell sits under the cab and charges from underneath.",
+    "partsNote": "Replacement receivers, servos, axle assemblies and batteries are listed.",
+    "repairNote": "The replacement gearbox comes as a complete assembly.",
+    "sources": [
+      {
+        "label": "Jiabaile · 3603 parts catalog",
+        "url": "https://www.jiabaile.net/collections/jiabaile-3603-3603a-rc-car-parts"
+      },
+      {
+        "label": "Jiabaile RC · 3603 front gearbox assembly",
+        "url": "https://www.jiabailerc.com/jiabaile-1-36-car-parts/404-221-jiabaile-3603-3603a-rc-crawler-parts-front-gearbox-assembly.html#/37-size-version_1"
+      },
+      {
+        "label": "Toucan Hobby · 3603 chassis and internal battery photos",
+        "url": "https://www.toucanhobby.com/products/jiabaile-3603-rtr-y-dzn1"
+      },
+      {
+        "label": "RC Cars Parts · 3601–3604 replacement cell",
+        "url": "https://www.rccarsparts.com/jiabaile-3604-3604a-parts/9555-jiabaile-3604-3604a-rc-car-parts-200mah-battery.html"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "jiabaile-3604": {
+    "batteryAccess": "Internal",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Removing the shell and inner cover exposes the plug-in cell.",
+    "partsNote": "Suppliers list front and rear axles, gearboxes, wheels and servos.",
+    "repairNote": "The front axle swaps as a unit. Battery access requires disassembly.",
+    "sources": [
+      {
+        "label": "Jiabaile · 3604 parts catalog",
+        "url": "https://www.jiabaile.net/collections/jiabaile-3604-3604a-rc-car-parts"
+      },
+      {
+        "label": "Jiabaile RC · 3604 front axle assembly",
+        "url": "https://www.jiabailerc.com/jiabaile-1-36-car-parts/423-239-jiabaile-3604-3604a-rc-car-parts-front-axle-assembly.html#/37-size-version_1"
+      },
+      {
+        "label": "RC Cars Parts · 3601–3604 replacement cell",
+        "url": "https://www.rccarsparts.com/jiabaile-3604-3604a-parts/9555-jiabaile-3604-3604a-rc-car-parts-200mah-battery.html"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "sniclo-enano-8031": {
+    "batteryAccess": "Internal",
+    "partsSupport": "Unverified",
+    "repairEase": "Unknown",
+    "batteryNote": "BomeToys lists a built-in single-cell LiPo for the Enano.",
+    "partsNote": "Sniclo lists spare parts for other chassis. Enano compatibility remains unverified.",
+    "repairNote": "Sniclo’s listing gives no steps for servicing the drivetrain.",
+    "sources": [
+      {
+        "label": "Sniclo · off-road parts catalog",
+        "url": "https://sniclo.com/collections/c3-off-road-accessories"
+      }
+    ],
+    "motorType": "Unverified"
+  },
+  "4drc-h8-3": {
+    "batteryAccess": "Internal",
+    "partsSupport": "Unverified",
+    "repairEase": "Unknown",
+    "batteryNote": "Banggood lists the 300 mAh battery as built in.",
+    "partsNote": "We found no H8-3 chassis parts in the 4DRC catalog.",
+    "repairNote": "The H8-3 listing gives no teardown or repair instructions.",
+    "sources": [
+      {
+        "label": "4DRC · accessories catalog",
+        "url": "https://www.4drc.com/collections/accessories"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "smawler": {
+    "batteryAccess": "Build-dependent",
+    "partsSupport": "DIY sourcing",
+    "repairEase": "Advanced",
+    "batteryNote": "The builder chooses the cell, connector and mounting method.",
+    "partsNote": "Print the chassis and source gears, bearings and electronics separately.",
+    "repairNote": "Repairs can involve soldering, cutting brass rods or reprinting parts.",
+    "sources": [],
+    "motorType": "Build-dependent"
+  },
+  "scx24-base-camp": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "The clipless hinged body opens above the plug-in pack.",
+    "partsNote": "Axial lists shocks, assembled axles and a complete transmission.",
+    "repairNote": "Exploded views show how the axle assemblies bolt on.",
+    "sources": [
+      {
+        "label": "Axial · SCX24 Base Camp manual and parts list",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dwbebcb93f/Manuals/AXI-1219_MANUAL_ML.pdf#page=8"
+      },
+      {
+        "label": "Axial · SCX24 Base Camp exploded views",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dwb64dd180/Manuals/AXI-1219_EXPLODED_VIEW.pdf"
+      },
+      {
+        "label": "Furitek · SCX24 SLT2 conversion",
+        "url": "https://furitek.com/products/furitek-micromodo-sensored-2026-pnp-stock-slt2-compatible-outrunner-brushless-system-for-scx24"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "scx24-gladiator": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Pull one clip and tilt the body to unplug the pack.",
+    "partsNote": "Axial lists complete axles, shocks and replacement body hinges.",
+    "repairNote": "Separate axle assemblies come ready to fit with screws.",
+    "sources": [
+      {
+        "label": "Axial · SCX24 Jeep Gladiator manual and parts list",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dwf25e1a7b/Manuals/AXI00005V2T3_T4_SCX24_Jeep_Gladiator_Manual_EN.pdf#page=8"
+      },
+      {
+        "label": "Axial · SCX24 Jeep Gladiator exploded views",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw350d4dae/Manuals/AXI00005V2T3_T4_SCX24_Jeep_Gladiator_Exploded_View.pdf"
+      },
+      {
+        "label": "Furitek · SCX24 SLT2 conversion",
+        "url": "https://furitek.com/products/furitek-micromodo-sensored-2026-pnp-stock-slt2-compatible-outrunner-brushless-system-for-scx24"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "mrc24": {
+    "batteryAccess": "Build-dependent",
+    "partsSupport": "DIY sourcing",
+    "repairEase": "Advanced",
+    "batteryNote": "The example uses a strapped 2S pack and XT30 connector.",
+    "partsNote": "Print the chassis and source motors, bearings and hardware separately.",
+    "repairNote": "Repairs can require reprinting parts and rebuilding motor wiring.",
+    "sources": [],
+    "motorType": "Brushed"
+  },
+  "fms-fcx24-power-wagon": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Release four body clips and unstrap the plug-in pack.",
+    "partsNote": "FMS lists motors, servos and complete front axle assemblies.",
+    "repairNote": "Servicing portal gears requires opening the small axle housings.",
+    "sources": [
+      {
+        "label": "FMS · Power Wagon battery installation and parts diagrams",
+        "url": "https://cdn-files.myshopline.com/file/store/1772248208561/475438ebf2014fcb807b50de30ba6989.pdf#page=19"
+      },
+      {
+        "label": "FMS · Brushed Power Wagon parts",
+        "url": "https://www.fmshobby.com/collections/1-24-power-wagon-fcx24-accessories"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "fms-fcx24-k5": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Four clips release the body above the strapped battery.",
+    "partsNote": "FMS lists servos, shocks, motors and replacement bodies.",
+    "repairNote": "Axle service requires removing screws and aligning portal gears.",
+    "sources": [
+      {
+        "label": "FMS · K5 battery installation and parts diagrams",
+        "url": "https://cdn-files.myshopline.com/file/store/1772248208561/4f35f65a43e54b13b0e1f88fd1b38e31.pdf#page=18"
+      },
+      {
+        "label": "FMS · Chevrolet K5 Blazer parts",
+        "url": "https://www.fmshobby.com/collections/1-24-chevrolet-k5-blazer-parts"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "kyosho-mini-z-lc300": {
+    "batteryAccess": "Standard cells",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "The truck takes four replaceable AAA alkaline cells.",
+    "partsNote": "Kyosho lists gears, motors, axles and servo components.",
+    "repairNote": "Steering repairs involve disassembling a small servo gear train.",
+    "sources": [
+      {
+        "label": "Kyosho · MINI-Z 4x4 exploded views",
+        "url": "https://kyosho.com/jpn/support/instructionmanual/mini-z/pdf/MINIZCR_T04_4X4_ex.pdf"
+      },
+      {
+        "label": "Hobbies Direct · 32533PW brushed motor and batteries",
+        "url": "https://hobbiesdirect.com.au/products/kyosho-mini-z-toyota-landcruiser-4x4-rc-rock-crawler-electric-4wd-rtr-white-32533pw-47828"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "scx24-c10": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Tilt the pickup body to reach the removable 2S pack.",
+    "partsNote": "Axial lists steering axles, transmissions and oil shocks.",
+    "repairNote": "Exploded views identify fasteners for swapping complete axle units.",
+    "sources": [
+      {
+        "label": "Axial · SCX24 Chevrolet C10 manual and parts list",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw405d89c5/Manuals/AXI-3408-MANUAL-EN.pdf#page=7"
+      },
+      {
+        "label": "Furitek · SCX24 SLT2 conversion",
+        "url": "https://furitek.com/products/furitek-micromodo-sensored-2026-pnp-stock-slt2-compatible-outrunner-brushless-system-for-scx24"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "scx24-wrangler-jlu": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Remove one clip and tilt the body for battery access.",
+    "partsNote": "Axial lists assembled axles, transmissions and replacement servos.",
+    "repairNote": "Separate diagrams show both axle assemblies and the transmission.",
+    "sources": [
+      {
+        "label": "Axial · SCX24 Jeep Wrangler JLU manual and parts list",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dwc84be812/Manuals/AXI00002V3_MANUAL_EN.pdf#page=8"
+      },
+      {
+        "label": "Axial · SCX24 Jeep Wrangler JLU exploded views",
+        "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dwc9b14d14/Manuals/AXI00002V3_EXPLODED_VIEW_MULTI.pdf"
+      },
+      {
+        "label": "Furitek · SCX24 SLT2 conversion",
+        "url": "https://furitek.com/products/furitek-micromodo-sensored-2026-pnp-stock-slt2-compatible-outrunner-brushless-system-for-scx24"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "enduro24-sendero": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Remove the pack and plug it into the USB charger.",
+    "partsNote": "Element lists gearboxes and motors. Hobby Details makes brass links.",
+    "repairNote": "Complete axles are listed, but assembly instructions are limited.",
+    "sources": [
+      {
+        "label": "Associated Electrics · Enduro24 charging guide",
+        "url": "https://img2.associatedelectrics.com/pdf/cars_and_trucks/Enduro24/Enduro24-charge-instructions.pdf"
+      },
+      {
+        "label": "Associated Electrics · Enduro24 replacement parts",
+        "url": "https://portal.associatedelectrics.com/element/parts/enduro24_parts/"
+      },
+      {
+        "label": "RC-Volt · Hobby Details Enduro24 upgrades",
+        "url": "https://rc-volt.ca/collections/enduro24"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "fms-fcx24-power-wagon-brushless": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Four body clips expose a plug-in pack under a strap.",
+    "partsNote": "FMS lists brushless electronics, servos, shocks and gearbox parts.",
+    "repairNote": "Gearbox service involves removing screws and aligning small gears.",
+    "sources": [
+      {
+        "label": "FMS · Brushless Power Wagon battery and service diagrams",
+        "url": "https://cdn-files.myshopline.com/file/store/1772248208561/a62d6927036f40f59cbce4b81cdf80c2.pdf#page=22"
+      },
+      {
+        "label": "FMS · Brushless Power Wagon parts",
+        "url": "https://www.fmshobby.com/collections/fcx24-power-wagon-brushless-parts"
+      }
+    ],
+    "motorType": "Brushless"
+  },
+  "fairrc-fcx24-k5-brushless": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "The quick-release body exposes the plug-in 2S pack.",
+    "partsNote": "FairRC lists replacement electronics, portal gears and steering parts.",
+    "repairNote": "FMS diagrams cover the chassis. FairRC uses different electronics.",
+    "sources": [
+      {
+        "label": "FMS · K5 chassis and axle diagrams",
+        "url": "https://cdn-files.myshopline.com/file/store/1772248208561/4f35f65a43e54b13b0e1f88fd1b38e31.pdf#page=22"
+      }
+    ],
+    "motorType": "Brushless"
+  },
+  "jjrc-c8809": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Match the plug to your truck. Two battery versions are listed.",
+    "partsNote": "JJRC and JJRC Toys list axles, servos and driveshafts.",
+    "repairNote": "Complete gearboxes are available. Check the revision before ordering.",
+    "sources": [
+      {
+        "label": "JJRC · C8809 standard parts",
+        "url": "https://jjrcmodel.com/collections/c8809all-parts"
+      },
+      {
+        "label": "JJRC Toys · C8809 spares and batteries",
+        "url": "https://www.jjrctoys.com/15-jjrc-c8809-parts"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "jjrc-c8801": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "The 2S pack connects with a red JST plug.",
+    "partsNote": "Multiple sellers list battery 85614, servo 85616 and gearbox parts.",
+    "repairNote": "The clipless body simplifies access. Match gears to the standard transmission.",
+    "sources": [
+      {
+        "label": "JJRC · C8801 parts catalog",
+        "url": "https://jjrcmodel.com/collections/c8801-all-parts"
+      },
+      {
+        "label": "WLTech XK · C8801 parts by number",
+        "url": "https://www.wltechxk.com/collections/jjrc-c8801-parts-and-upgrade-parts"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "jjrc-c8801-pro": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Selected parts",
+    "repairEase": "Moderate",
+    "batteryNote": "The pack unplugs at the red JST connector.",
+    "partsNote": "JJRC lists a Pro speed controller. Check other parts individually.",
+    "repairNote": "The two-speed transmission needs Pro-specific fit checks.",
+    "sources": [
+      {
+        "label": "JJRC · Pro speed controller",
+        "url": "https://jjrcmodel.com/products/c8801-standard-parts-esc-pro-version"
+      },
+      {
+        "label": "Makerfire · Pro battery leads",
+        "url": "https://cdn.shopify.com/s/files/1/3002/8962/files/JJRC-8801-YW-Pro-118-4WD-RC-Rock-Crawler-_-_9.jpg?v=1761382112"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "austar-ax8560": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Selected parts",
+    "repairEase": "Moderate",
+    "batteryNote": "Kit photos show a separate wired pack and USB charger.",
+    "partsNote": "Front and rear axles and steering cups are listed.",
+    "repairNote": "Whole axles are available. Check fit before mixing brands.",
+    "sources": [
+      {
+        "label": "Alexnld · Battery and charger",
+        "url": "https://alexnld.com/wp-content/uploads/2023/10/cfdbfc0f-340f-4d08-9243-7c576c499615-0.jpg"
+      },
+      {
+        "label": "Baxinz · AX8560 axle assemblies",
+        "url": "https://baxinz.com/product/austar-ax8560-original-front-or-rear-bridge-rc-car-parts/"
+      },
+      {
+        "label": "Banggood · AX8560 steering cups",
+        "url": "https://www.banggood.com/Upgraded-metal-C-Seat-Steering-Cup-For-1-or-18-JJRC-C8801-Austar-AX8560-TRX4M-RC-Car-Parts-p-2008909.html"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "electrobotic-rock-crawler": {
+    "batteryAccess": "Unknown",
+    "partsSupport": "Unverified",
+    "repairEase": "Unknown",
+    "batteryNote": "The listing gives the voltage but shows no battery access.",
+    "partsNote": "We could not verify a parts catalog for this model.",
+    "repairNote": "The listing gives no service steps or drivetrain diagram.",
+    "sources": [],
+    "motorType": "Unverified"
+  },
+  "trx-4m-bronco": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Release the tray strap to swap the 2821 iD pack.",
+    "partsNote": "Traxxas offers the 2065T servo and 9762 shock rebuild kit.",
+    "repairNote": "The manual shows how to refill and rebuild the shocks.",
+    "sources": [
+      {
+        "label": "Traxxas · 97074-1 battery and shock service",
+        "url": "https://www.astramodel.cz/manualy/9/97074-1-OM-EN-R00.pdf"
+      },
+      {
+        "label": "Dollar Hobbyz · 2821 iD battery",
+        "url": "https://www.dollarhobbyz.com/products/traxxas-2821-power-cell-2s-lipo-battery-20c-750mah"
+      },
+      {
+        "label": "Dollar Hobbyz · 2065T steering servo",
+        "url": "https://www.dollarhobbyz.com/products/traxxas-2065t-sub-micro-servo"
+      },
+      {
+        "label": "Dollar Hobbyz · 9762 shock rebuild kit",
+        "url": "https://www.dollarhobbyz.com/products/traxxas-9762-gtm-shocks-rebuild-kit"
+      },
+      {
+        "label": "RC Superstore · 6250 brushless upgrade",
+        "url": "https://www.rcsuperstore.com/traxxas-trx-4m-brushless-power-system/"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "trx-4m-defender": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Release the tray strap to swap the 2821 iD pack.",
+    "partsNote": "Traxxas offers the 2065T servo and 9762 shock rebuild kit.",
+    "repairNote": "The manual shows how to refill and rebuild the shocks.",
+    "sources": [
+      {
+        "label": "Traxxas · 97054-1 battery and shock service",
+        "url": "https://www.astramodel.cz/manualy/9/97054-1-OM-EN-R00.pdf"
+      },
+      {
+        "label": "Dollar Hobbyz · 2821 iD battery",
+        "url": "https://www.dollarhobbyz.com/products/traxxas-2821-power-cell-2s-lipo-battery-20c-750mah"
+      },
+      {
+        "label": "Dollar Hobbyz · 2065T steering servo",
+        "url": "https://www.dollarhobbyz.com/products/traxxas-2065t-sub-micro-servo"
+      },
+      {
+        "label": "Dollar Hobbyz · 9762 shock rebuild kit",
+        "url": "https://www.dollarhobbyz.com/products/traxxas-9762-gtm-shocks-rebuild-kit"
+      },
+      {
+        "label": "RC Superstore · 6250 brushless upgrade",
+        "url": "https://www.rcsuperstore.com/traxxas-trx-4m-brushless-power-system/"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "trx-4m-k10": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Release the tray strap to swap the 2821 iD pack.",
+    "partsNote": "Traxxas offers the 2065T servo and 9762 shock rebuild kit.",
+    "repairNote": "The manual shows how to refill and rebuild the shocks.",
+    "sources": [
+      {
+        "label": "Traxxas · 97064-1 battery and shock service",
+        "url": "https://downloads.modellmarkt24.ch/traxxas-chevrolet-k10-trx4m-97064-1-anleitung-de-en-fr.pdf"
+      },
+      {
+        "label": "Dollar Hobbyz · 2821 iD battery",
+        "url": "https://www.dollarhobbyz.com/products/traxxas-2821-power-cell-2s-lipo-battery-20c-750mah"
+      },
+      {
+        "label": "Dollar Hobbyz · 2065T steering servo",
+        "url": "https://www.dollarhobbyz.com/products/traxxas-2065t-sub-micro-servo"
+      },
+      {
+        "label": "Dollar Hobbyz · 9762 shock rebuild kit",
+        "url": "https://www.dollarhobbyz.com/products/traxxas-9762-gtm-shocks-rebuild-kit"
+      },
+      {
+        "label": "RC Superstore · 6250 brushless upgrade",
+        "url": "https://www.rcsuperstore.com/traxxas-trx-4m-brushless-power-system/"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "fms-fcx18-ii-lc80": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Lift the magnetic body and release the battery strap.",
+    "partsNote": "FMS lists steering servos, complete axles and gearbox assemblies.",
+    "repairNote": "Numbered diagrams show how the shocks, gearbox and axles fit together.",
+    "sources": [
+      {
+        "label": "FMS · Battery, spares and assembly diagrams, pp. 28–36",
+        "url": "https://cdn-files.myshopline.com/file/store/1772248208561/FCX18-II-LC80-Manual.pdf#page=28"
+      },
+      {
+        "label": "FMS · FCX18 II LC80 brushed parts",
+        "url": "https://www.fmshobby.com/collections/fcx18ii-lc80-brushed-parts"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "redcat-ascent-18": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Turn the rear latch and tilt the body forward.",
+    "partsNote": "Redcat sells complete shock sets, driveshafts and servo horns.",
+    "repairNote": "The troubleshooting guide shows when to replace a clicking servo horn.",
+    "sources": [
+      {
+        "label": "Redcat · Ascent-18 manual and diagrams",
+        "url": "https://drive.google.com/file/d/1JAdic4eCIFJRQ-XWygVB1BTW4FHep1Cx/view?usp=drive_link"
+      },
+      {
+        "label": "Redcat · RER28868 shock set",
+        "url": "https://www.redcatracing.com/products/rer28868"
+      },
+      {
+        "label": "Redcat · RER28867 center driveshafts",
+        "url": "https://www.redcatracing.com/products/rer28867"
+      },
+      {
+        "label": "Redcat · RER28663 servo mount and horn",
+        "url": "https://www.redcatracing.com/products/rer28663"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "redcat-ascent-18-apex": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "Pull the rear clip and slide the cab forward.",
+    "partsNote": "Redcat lists separate front and rear shocks and center driveshafts.",
+    "repairNote": "Accessing the receiver mount requires removing both the receiver and ESC.",
+    "sources": [
+      {
+        "label": "Redcat · APEX manual and diagrams",
+        "url": "https://drive.google.com/file/d/15pktDzS-DQuaYR0wFD5oP9px11Vfdz12/view?usp=drive_link"
+      },
+      {
+        "label": "Redcat · RER42148 front shocks",
+        "url": "https://www.redcatracing.com/products/rer42148"
+      },
+      {
+        "label": "Redcat · RER42149 rear shocks",
+        "url": "https://www.redcatracing.com/products/rer42149"
+      },
+      {
+        "label": "Redcat · RER42122 center driveshafts",
+        "url": "https://www.redcatracing.com/products/rer42122"
+      }
+    ],
+    "motorType": "Brushless"
+  },
+  "hpi-venture18-hilux": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Release the twist lock and tilt the body on its rear hinge.",
+    "partsNote": "HPI lists the SD-01WR servo, shock rebuild kits and gears.",
+    "repairNote": "The user guide illustrates wheel, shock and gearbox service.",
+    "sources": [
+      {
+        "label": "HPI Racing · Stock replacement parts",
+        "url": "https://www.hpiracing.com/en/parts/161252/std"
+      },
+      {
+        "label": "HPI Racing · Maintenance guide, pp. 5–16",
+        "url": "https://www.hpiracing.com/assets/documents/manuals/venture_18/160800_006_ug_venture_18_en.pdf"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "hpi-venture18-cc": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Release the twist lock and tilt the cab on its front hinge.",
+    "partsNote": "HPI offers half-DIG transmission parts, driveshafts and shock rebuild kits.",
+    "repairNote": "The manual illustrates differential, transmission and shock maintenance.",
+    "sources": [
+      {
+        "label": "HPI Racing · Stock replacement parts",
+        "url": "https://www.hpiracing.com/en/parts/160808/std"
+      },
+      {
+        "label": "HPI Racing · Maintenance guide, pp. 5–16",
+        "url": "https://www.hpiracing.com/assets/documents/manuals/v18cc/ug/160808_006_ug_v18_compcrawler_web_en.pdf"
+      }
+    ],
+    "motorType": "Brushless"
+  },
+  "hobbyplus-cr18p-evo-pro": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "The removable 2S pack must fit a 48 × 20 × 17 mm bay.",
+    "partsNote": "Hobby Plus lists servos, axle shafts and a 280 motor.",
+    "repairNote": "The manual provides exploded views but few repair steps.",
+    "sources": [
+      {
+        "label": "Hobby Plus · EVO Pro Fighter replacement parts",
+        "url": "https://hbplusrc.com/collections/1-18-cr18p-evo-pro-fighter-4x4-rtr-replacement-parts"
+      },
+      {
+        "label": "Hobby Plus · EVO Pro assembly diagrams",
+        "url": "https://img.motionrc.com/web/content/380399/Hobby%20Plus%20CR18P%20EVO%20Pro%20Instruction%20Manual.pdf?unique=5a4f46f4"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "hobbyplus-cr18p-rock-van": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Release the hidden clips and hinge the body open.",
+    "partsNote": "Hobby Plus lists servos, transmission gears and portal hubs.",
+    "repairNote": "The manual illustrates gearbox, shock and axle assembly.",
+    "sources": [
+      {
+        "label": "Hobby Plus · EVO V2 Rock Van battery access",
+        "url": "https://hbplusrc.com/products/cr18p-evo-v2-rock_van_brushed-4x4-rtr-trail-crawler-choose-color"
+      },
+      {
+        "label": "Hobby Plus · EVO V2 Rock Van replacement parts",
+        "url": "https://hbplusrc.com/collections/1-18-cr18p-evo-v2-rockvan-brushed-4x4-rtr-replacement-parts"
+      },
+      {
+        "label": "Hobby Plus · EVO 2 assembly diagrams",
+        "url": "https://files.motionrc.net/product_manuals/HBP_CR18P_EVO_2_Instruction_Maunal.pdf"
+      }
+    ],
+    "motorType": "Brushed"
+  },
+  "redcat-scout-ii-brushless": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Tilt the body forward to reach the 2S pack.",
+    "partsNote": "Redcat lists compatible driveshafts, shock sets and servo horns.",
+    "repairNote": "The hinged shell exposes the electronics. Redcat lists complete replacement assemblies.",
+    "sources": [
+      {
+        "label": "Redcat · Scout II Brushless manual",
+        "url": "https://drive.google.com/file/d/1G-cr8A0Veezd0--e07m8TDEX4QUs9Hv3/view?usp=drive_link"
+      },
+      {
+        "label": "Redcat · Center driveshafts",
+        "url": "https://www.redcatracing.com/products/rer28867"
+      },
+      {
+        "label": "Redcat · Shock set",
+        "url": "https://www.redcatracing.com/products/rer28868"
+      },
+      {
+        "label": "Redcat · Servo horn",
+        "url": "https://www.redcatracing.com/products/rer28663"
+      }
+    ],
+    "motorType": "Brushless"
+  },
+  "hpi-venture18-flux-lc250": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Straightforward",
+    "batteryNote": "Release the twist lock and tilt the body back.",
+    "partsNote": "HPI lists pack 160838, steering servos and shock rebuild kits.",
+    "repairNote": "The hinged body and illustrated parts diagrams simplify component replacement.",
+    "sources": [
+      {
+        "label": "HPI · LC250 standard parts",
+        "url": "https://www.hpiracing.com/en/parts/161453/std"
+      },
+      {
+        "label": "HPI · LC250 manuals and exploded views",
+        "url": "https://www.hpiracing.com/en/instructions/161453"
+      }
+    ],
+    "motorType": "Brushless"
+  },
+  "furitek-fx118": {
+    "batteryAccess": "Swappable",
+    "partsSupport": "Extensive",
+    "repairEase": "Moderate",
+    "batteryNote": "The replacement 600 mAh pack uses a Molex connector.",
+    "partsNote": "Furitek lists bearings, driveline parts and complete axles.",
+    "repairNote": "A preassembled front axle includes the servo, reducing teardown work.",
+    "sources": [
+      {
+        "label": "Furitek · FX118 spares",
+        "url": "https://furitek.com/collections/fx-118-spare-parts"
+      },
+      {
+        "label": "Furitek · Front axle with servo",
+        "url": "https://furitek.com/products/furitek-complete-pre-built-front-axle-set-with-servo-for-furitek-fx118"
+      },
+      {
+        "label": "AZ Turn & Burn · Replacement pack",
+        "url": "https://www.azturnandburn.com/products/furitek-fx118-2s-lipo-battery-w-molex-connector-7-4v-600mah"
+      }
+    ],
+    "motorType": "Brushless"
+  }
+}

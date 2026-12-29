@@ -14,6 +14,9 @@ import {
   scales,
   images,
   matches,
+  ownershipById,
+  ratings,
+  specNote,
   sortResults,
   unverified,
 } from '../src/catalog.ts'
@@ -131,7 +134,7 @@ test('scale guide covers every scale with sources for run time and repair guidan
     for (const key of Object.keys(guide.topics)) {
       const { text, sources } = entry[key]
       assert.ok(text.length > 0)
-      if (['runtime', 'reliability'].includes(key)) assert.ok(sources.length)
+      if (['runtime', 'reliability', 'brushless'].includes(key)) assert.ok(sources.length)
       for (const { label, url } of sources) {
         assert.ok(label)
         assert.equal(new URL(url).protocol, 'https:')
@@ -156,4 +159,54 @@ test('new micro models keep separate identities, with color options searchable b
   }
   assert.ok(matches(byId.get('jiabaile-3603'), 'VoleRusher'))
   assert.ok(matches(byId.get('sniclo-enano-8031'), 'SNT Niva'))
+})
+
+test('every model has documented ownership ratings and exports its supporting sources', () => {
+  assert.deepEqual(new Set(Object.keys(ownershipById)), new Set(byId.keys()))
+  for (const c of catalog.models) {
+    for (const [key, rating] of Object.entries(ratings)) {
+      assert.ok(rating.values[c[key]], c.id + ' missing rating for ' + key)
+      if (key !== 'motorType') assert.ok(specNote(c, key).trim().length > 0, c.id)
+      assert.ok(filtered(c, { ...emptyFilters, [key]: c[key] }))
+    }
+    for (const source of ownershipById[c.id].sources) assert.ok(c.sources.includes(source))
+    assert.equal(new Set(c.sources.map((s) => s.url)).size, c.sources.length)
+  }
+})
+
+test('motor and ownership filters combine and keep incomplete evidence distinct', () => {
+  const filters = {
+    ...emptyFilters,
+    motorType: 'Brushed',
+    batteryAccess: 'Internal',
+    partsSupport: 'Extensive',
+    repairEase: 'Advanced',
+  }
+  assert.deepEqual(
+    crawlers.filter((c) => filtered(c, filters)).map((c) => c.id),
+    ['jiabaile-3601'],
+  )
+  const unknown = byId.get('electrobotic-rock-crawler')
+  assert.equal(unknown.partsSupport, 'Unverified')
+  assert.equal(unknown.repairEase, 'Unknown')
+  assert.ok(!filtered(unknown, { ...emptyFilters, batteryAccess: 'Swappable' }))
+})
+
+test('brushless searches and filters include installed conversions and exclude upgrade kits', () => {
+  const results = crawlers.filter((c) => filtered(c, { ...emptyFilters, motorType: 'Brushless' }))
+  assert.deepEqual(
+    crawlers.filter((c) => matches(c, 'brushless')),
+    results,
+  )
+  assert.deepEqual(
+    scales.map((scale) => results.filter((c) => c.scale === scale).length),
+    [0, 0, 2, 5],
+  )
+  assert.ok(results.every((c) => c.format === 'RTR' && /brushless/i.test(c.motor) && images[c.id]))
+  assert.ok(matches(byId.get('fairrc-fcx24-k5-brushless'), 'brushless 1:24 K5'))
+  for (const c of getCrawlers(['scx24-base-camp', 'trx-4m-defender'])) {
+    assert.ok(c.notes.some((note) => note.includes('brushless')))
+    assert.equal(c.motorType, 'Brushed')
+    assert.ok(!matches(c, 'brushless'))
+  }
 })

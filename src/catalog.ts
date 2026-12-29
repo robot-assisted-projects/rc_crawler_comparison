@@ -6,9 +6,20 @@ import { featured } from './layout.ts'
 import metadata from '../data/metadata.json' with { type: 'json' }
 import unverified from '../data/unverified.json' with { type: 'json' }
 import guide from '../data/guide.json' with { type: 'json' }
-export { metadata, unverified, guide }
+import ownership from '../data/ownership.json' with { type: 'json' }
+import ratings from '../data/ratings.json' with { type: 'json' }
+export { metadata, unverified, guide, ratings }
 
-export interface Crawler {
+export type Rating = keyof typeof ratings
+export const ratingFields = Object.keys(ratings) as Rating[]
+type Support = Record<Rating, string> & {
+  batteryNote: string
+  partsNote: string
+  repairNote: string
+}
+export const ownershipById: Record<string, Support & { sources: Crawler['sources'] }> = ownership
+
+export interface Crawler extends Support {
   id: string
   aliases?: string[]
   brand: string
@@ -41,7 +52,11 @@ export interface Crawler {
 }
 export type Photo = { file: string; url: string; credit: string }
 export const images: Record<string, Photo> = photos
-export const catalog = { metadata, models: [...micro, ...mini, ...large], unverified, photos, guide }
+const models: Crawler[] = [...micro, ...mini, ...large].map((item) => {
+  const { sources, ...support } = ownershipById[item.id]
+  return { ...item, ...support, sources: [...item.sources, ...sources] }
+})
+export const catalog = { metadata, models, unverified, photos, guide, ratings }
 const rank = new Map(featured.map((id, index) => [id, index]))
 export const crawlers: Crawler[] = catalog.models.toSorted(
   (a, b) => (rank.get(a.id) ?? featured.length) - (rank.get(b.id) ?? featured.length),
@@ -59,6 +74,14 @@ export const groups = [
     specs: { price: 'Price', scale: 'Scale', body: 'Body style', format: 'Build type' },
   },
   {
+    title: 'Ownership',
+    specs: {
+      batteryAccess: ratings.batteryAccess.label,
+      partsSupport: ratings.partsSupport.label,
+      repairEase: ratings.repairEase.label,
+    },
+  },
+  {
     title: 'Dimensions',
     specs: {
       length: 'Length',
@@ -72,12 +95,24 @@ export const groups = [
   },
   {
     title: 'Running gear',
-    specs: { drive: 'Drivetrain', motor: 'Motor', suspension: 'Suspension', steering: 'Steering' },
+    specs: {
+      drive: 'Drivetrain',
+      motorType: ratings.motorType.label,
+      motor: 'Motor details',
+      suspension: 'Suspension',
+      steering: 'Steering',
+    },
   },
   { title: 'Power', specs: { battery: 'Battery', runtime: 'Run time' } },
 ] as const
 
 export type Spec = keyof Crawler
+export function specNote(c: Crawler, field: Spec) {
+  if (field === 'batteryAccess') return c.batteryNote
+  if (field === 'partsSupport') return c.partsNote
+  if (field === 'repairEase') return c.repairNote
+  return ''
+}
 export type Units = 'metric' | 'imperial'
 export function display(c: Crawler, field: Spec, units: Units = 'metric', compact = false) {
   const value = c[field]
@@ -134,6 +169,7 @@ export function matches(c: Crawler, query: string) {
       c.format,
       c.drive,
       c.motor,
+      c.motorType,
       c.variants?.map((v) => v.code + ' ' + v.body).join(' '),
     ].join(' '),
   )
@@ -141,15 +177,32 @@ export function matches(c: Crawler, query: string) {
     .trim()
     .split(/\s+/)
     .every((word) =>
-      /^1[:/]\d+$/.test(word) ? Number(word.slice(2)) === c.scale : haystack.includes(normalize(word)),
+      /^1[:/]\d+$/.test(word)
+        ? Number(word.slice(2)) === c.scale
+        : haystack.includes(normalize(word)),
     )
 }
 
-export type Filters = { brands: string[]; formats: string[]; min: string; max: string }
-export const emptyFilters: Filters = { brands: [], formats: [], min: '', max: '' }
+export type Filters = Record<Rating, string> & {
+  brands: string[]
+  formats: string[]
+  min: string
+  max: string
+}
+export const emptyFilters: Filters = {
+  motorType: '',
+  batteryAccess: '',
+  partsSupport: '',
+  repairEase: '',
+  brands: [],
+  formats: [],
+  min: '',
+  max: '',
+}
 export function filtered(c: Crawler, filters: Filters) {
   const { brands, formats, min, max } = filters
   return (
+    ratingFields.every((key) => !filters[key] || c[key] === filters[key]) &&
     (!brands.length || brands.includes(c.brand)) &&
     (!formats.length || (c.format && formats.includes(c.format))) &&
     (!min || (c.price != null && c.price >= Number(min))) &&

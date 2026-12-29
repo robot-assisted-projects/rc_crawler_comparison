@@ -7,6 +7,8 @@ import {
   compareLimit,
   display,
   filtered,
+  ratings,
+  ratingFields,
   emptyFilters,
   groups,
   matches,
@@ -15,7 +17,18 @@ import {
   type Spec,
   type Units,
 } from './catalog'
-import { Dialog, CheckBox, ProductImage, Notes, Sources, Save, SearchField, UnitSwitch } from './ui'
+import {
+  Dialog,
+  OwnershipKey,
+  SpecValue,
+  CheckBox,
+  ProductImage,
+  Notes,
+  Sources,
+  Save,
+  SearchField,
+  UnitSwitch,
+} from './ui'
 
 export const toggle = (values: string[], value: string) =>
   values.includes(value) ? values.filter((v) => value !== v) : [...values, value]
@@ -75,6 +88,24 @@ export function FilterDialog({
         </>
       }
     >
+      <div className="ownership-filters">
+        {ratingFields.map((key) => (
+          <label key={key}>
+            {ratings[key].label}
+            <select
+              aria-label={ratings[key].label}
+              value={draft[key]}
+              onChange={(e) => setDraft({ ...draft, [key]: e.target.value })}
+            >
+              <option value="">Any</option>
+              {Object.keys(ratings[key].values).map((value) => (
+                <option key={value}>{value}</option>
+              ))}
+            </select>
+          </label>
+        ))}
+      </div>
+      <OwnershipKey />
       <h3>Brand</h3>
       <div className="options">{brands.map((b) => checkbox('brands', b))}</div>
       <h3>Price (USD)</h3>
@@ -176,14 +207,17 @@ export function DetailsDialog({
               <h3>{group.title}</h3>
               {group.title === 'Dimensions' && <UnitSwitch units={units} change={change} />}
             </div>
-            <dl className="details-list">
+            <dl className={group.title === 'Ownership' ? 'details-list ownership' : 'details-list'}>
               {rows.map(([field, label]) => (
                 <div key={field}>
                   <dt>{label}</dt>
-                  <dd>{display(item, field, units)}</dd>
+                  <dd>
+                    <SpecValue item={item} field={field} units={units} />
+                  </dd>
                 </div>
               ))}
             </dl>
+            {group.title === 'Ownership' && <OwnershipKey />}
           </section>
         )
       })}
@@ -272,19 +306,20 @@ export function About({ onClose }: Close) {
       </p>
       <h3>What to compare</h3>
       <p>
-        <b>Wheelbase</b> is the distance between axle centers. A shorter wheelbase can help a crawler
-        clear a ridge. A longer one can add stability on a steep climb.
+        <b>Wheelbase</b> is the distance between axle centers. A shorter wheelbase can help a
+        crawler clear a ridge. A longer one can add stability on a steep climb.
       </p>
       <p>
-        <b>Ground clearance</b> depends on where it’s measured. Check each model’s notes before comparing
-        chassis clearance with axle clearance.
+        <b>Ground clearance</b> depends on where it’s measured. Check each model’s notes before
+        comparing chassis clearance with axle clearance.
       </p>
       <p>
-        <b>Weight</b> varies with the battery. When the source says whether the battery was installed,
-        we include that detail in the specs and comparison table.
+        <b>Weight</b> varies with the battery. When the source says whether the battery was
+        installed, we include that detail in the specs and comparison table.
       </p>
       <p>
-        <b>Run times</b> are advertised figures. Terrain, throttle and lighting all affect battery life.
+        <b>Run times</b> are advertised figures. Terrain, throttle and lighting all affect battery
+        life.
       </p>
       <h3>Reading the data</h3>
       <p>
@@ -293,18 +328,19 @@ export function About({ onClose }: Close) {
         sorting use US dollar listings only. DIY costs depend on the parts you choose.
       </p>
       <p>
-        RTR means ready to run. Check the individual listing for included batteries, chargers and radio
-        gear.
+        RTR means ready to run. Check the individual listing for included batteries, chargers and
+        radio gear.
       </p>
       <p>Data checked {checked}.</p>
       <p>
-        Product images come from the linked sources. Photos are sized to fit the catalog. Use the scale
-        guide for relative sizes.
+        Product images come from the linked sources. Photos are sized to fit the catalog. Use the
+        scale guide for relative sizes.
       </p>
       <a
         className="secondary download"
         href={
-          'data:application/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(catalog, null, 2))
+          'data:application/json;charset=utf-8,' +
+          encodeURIComponent(JSON.stringify(catalog, null, 2))
         }
         download="crawlbase.json"
       >
