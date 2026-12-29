@@ -1,14 +1,16 @@
 import { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Bookmark, Columns2, Menu, X } from 'lucide-react'
-import { compareLimit, getCrawlers, validIds, type Crawler, type Units } from './catalog'
+import { compareLimit, getCrawlers, scales, validIds, type Crawler, type Units } from './catalog'
 import { Browse } from './Browse'
+import { Guide } from './Guide'
 import { Compare, CompareBar } from './Compare'
-import { About, DetailsDialog, Guide, PickDialog, toggle } from './Dialogs'
+import { About, DetailsDialog, PickDialog, toggle } from './Dialogs'
 import { Logo, UnitSwitch } from './ui'
 import './style.css'
 
 const route = () => window.location.hash.slice(1) || 'browse'
+const inGuide = () => route() === 'guide' || route().startsWith('guide/')
 const comparison = () =>
   route().startsWith('compare/') ? validIds(route().slice(8).split(',')).slice(0, compareLimit) : []
 
@@ -24,19 +26,34 @@ function loadSaved(): string[] {
 type DialogName = 'guide' | 'about' | 'pick' | Crawler | null
 
 function App() {
-  const [page, setPage] = useState(route)
+  const [page, setPage] = useState(() => (inGuide() ? 'browse' : route()))
   const [browseKey, setBrowseKey] = useState(0)
   const [selected, setSelected] = useState(comparison)
   const [saved, setSaved] = useState(loadSaved)
   const [units, setUnits] = useState<Units>('metric')
-  const [modal, setModal] = useState<DialogName>(null)
+  const [modal, setModal] = useState<DialogName>(() => (inGuide() ? 'guide' : null))
   const [menu, setMenu] = useState(false)
   const [limit, setLimit] = useState(false)
   const previous = useRef({ page: 'browse', scroll: 0 })
   const comparing = page.startsWith('compare/') && selected.length > 1
-  const savedPage = page === 'saved'
+  const browsing = comparing ? previous.current.page : page
+  const [view, size] = browsing.split('/')
+  const savedPage = view === 'saved'
+  const scale = (savedPage || view === 'scale') && scales.includes(Number(size)) ? Number(size) : 0
   const items = getCrawlers(selected)
-  const close = () => setModal(null)
+  const close = () => {
+    if (inGuide()) history.replaceState(null, '', '#' + page)
+    setModal(null)
+  }
+  function setScale(value: number) {
+    const next = savedPage
+      ? 'saved' + (value ? '/' + value : '')
+      : value
+        ? 'scale/' + value
+        : 'browse'
+    history.replaceState(null, '', '#' + next)
+    setPage(next)
+  }
   const home = () => {
     previous.current.scroll = 0
     setBrowseKey((key) => key + 1)
@@ -53,6 +70,11 @@ function App() {
   }, [saved])
   useEffect(() => {
     function navigate() {
+      if (inGuide()) {
+        setModal('guide')
+        setMenu(false)
+        return
+      }
       const next = route()
       const ids = comparison()
       if (ids.length >= 2) setSelected(ids)
@@ -124,7 +146,7 @@ function App() {
             >
               Explore
             </a>
-            <button onClick={() => setModal('guide')}>Scale guide</button>
+            <button onClick={() => (window.location.hash = 'guide')}>Scale guide</button>
             <button onClick={() => setModal('about')}>About</button>
           </nav>
           <div className="header-actions">
@@ -165,7 +187,9 @@ function App() {
         <div hidden={comparing}>
           <Browse
             key={browseKey}
-            savedPage={comparing ? previous.current.page === 'saved' : savedPage}
+            savedPage={savedPage}
+            scale={scale}
+            setScale={setScale}
             saved={saved}
             selected={selected}
             units={units}
@@ -206,7 +230,18 @@ function App() {
           Compare up to {compareLimit} crawlers. Remove one to add another.
         </div>
       )}
-      {modal === 'guide' && <Guide onClose={close} units={units} change={setUnits} />}
+      {modal === 'guide' && (
+        <Guide
+          onClose={close}
+          onBrowse={(value) => {
+            home()
+            setModal(null)
+            window.location.hash = 'scale/' + value
+          }}
+          units={units}
+          change={setUnits}
+        />
+      )}
       {modal === 'about' && <About onClose={close} />}
       {modal === 'pick' && <PickDialog selected={selected} onClose={close} onApply={compare} />}
       {modal && typeof modal === 'object' && (

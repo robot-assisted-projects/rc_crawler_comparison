@@ -1,0 +1,193 @@
+{
+  "topics": {
+    "driving": {
+      "label": "Driving",
+      "intro": "Size up your tightest turn and tallest step. Tire size, wheelbase and bumper overhang all matter."
+    },
+    "runtime": {
+      "label": "Run time",
+      "intro": "These are advertised driving times. For longer sessions, check whether you can swap packs or need to stop and recharge."
+    },
+    "reliability": {
+      "label": "Reliability",
+      "intro": "We found no comparable failure rates by scale. Check what can jam, how easily you can reach it and which spares you can buy."
+    },
+    "buying": {
+      "label": "Buying",
+      "intro": "USD prices cover ready-to-run listings, including sales and sold-out models. Counts include DIY builds and group color variants."
+    }
+  },
+  "entries": [
+    {
+      "scale": 43,
+      "course": "Desk course",
+      "driving": {
+        "text": "A pencil makes a good first obstacle. The X43’s small tires turn a book edge into a steep step, so try a ramp on a hard surface.",
+        "sources": []
+      },
+      "runtime": {
+        "text": "HB lists at least 20 minutes for the R4302. Sniclo quotes about 150 minutes for the Enano 8031, dropping to 45 with its live camera.",
+        "sources": [
+          {
+            "label": "HB R4302",
+            "url": "https://www.huangbotoys.com/hb-toys-mini-rc-car/2807-1599-huangbotoys-hb-r43-1-43-mini-crawler-hb-r4301-r4302-r4303-for-kids.html#/16-color-yellow"
+          },
+          {
+            "label": "Sniclo 8031",
+            "url": "https://sniclo.com/products/snt-niva-1-43-enano-off-road-8031-series-car-remote-control-version"
+          }
+        ]
+      },
+      "reliability": {
+        "text": "If the X43 binds, switch it off and check its axles for hair and carpet fibers. Replacing the steering servo means opening the front axle housing.",
+        "sources": [
+          {
+            "label": "X43 troubleshooting",
+            "url": "https://help.unmannedtech.co.uk/portal/en-gb/kb/articles/darc-x43-micro-tabletop-rc-crawler-troubleshooting-guide"
+          }
+        ]
+      },
+      "buying": {
+        "text": "We found fewer distinct trucks than at 1:24 or 1:18. HB’s 12 R43 codes cover four body styles in three colors each. Check whether the price includes a radio.",
+        "sources": [
+          {
+            "label": "HB variants",
+            "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids"
+          }
+        ]
+      }
+    },
+    {
+      "scale": 36,
+      "course": "Home course",
+      "driving": {
+        "text": "Measure the gaps on your floor course. The Jiabaile 3602 is shorter than the 3601 but a quarter wider, so it needs more space between obstacles.",
+        "sources": []
+      },
+      "runtime": {
+        "text": "Jiabaile quotes 60 minutes for the 3601. Banggood estimates about 30. Plan for the shorter session, plus 30 minutes to recharge the built-in battery.",
+        "sources": [
+          {
+            "label": "Jiabaile 3601",
+            "url": "https://www.jiabaile.net/products/jbl-rc-jiabaile-3601-1-36-rtr-off-road-mini-rc-crawler-for-kids-and-adults"
+          },
+          {
+            "label": "Banggood estimate",
+            "url": "https://www.banggood.com/JIABAILE-3601-3602-RTR-1-or-36-2_4G-4WD-RC-Car-Rock-Crawler-Off-Road-Climbing-Truck-LED-Lights-Full-Proportional-Vehicles-Models-Toys-p-2033703.html"
+          }
+        ]
+      },
+      "reliability": {
+        "text": "Jiabaile sells a spare 3601 battery, but reaching it means removing the chassis and circuit board. A glued-in steering servo also complicates repairs.",
+        "sources": [
+          {
+            "label": "3601 battery",
+            "url": "https://www.jiabaile.net/products/jbl-jiabaile-3601-parts-original-battery"
+          },
+          {
+            "label": "3601 servo",
+            "url": "https://www.jiabaile.net/products/jiabaile-3601-1-36-rc-crawler-parts-steering-servo"
+          }
+        ]
+      },
+      "buying": {
+        "text": "All four models we verified come from Jiabaile. PowerHobby also lists the green 3603A as a VoleRusher. Compare model codes to spot the same truck under different names.",
+        "sources": [
+          {
+            "label": "Jiabaile 3603",
+            "url": "https://www.jiabaile.net/products/jiabaile-3603-1-36-4wd-mini-rc-crawler-for-kids-and-adults"
+          },
+          {
+            "label": "VoleRusher 3603A",
+            "url": "https://www.powerhobby.com/products/volerusher-1-36-mini-rc-crawler-4wd-micro-off-road-cargo-truck-rtr-green"
+          }
+        ]
+      }
+    },
+    {
+      "scale": 24,
+      "course": "Rock garden",
+      "driving": {
+        "text": "Try indoor ramps or a small outdoor rock garden. The SCX24 Base Camp’s short wheelbase helps it clear crests. The longer Gladiator can feel steadier on climbs.",
+        "sources": []
+      },
+      "runtime": {
+        "text": "FMS lists about 20 minutes on the Power Wagon’s rechargeable pack. Kyosho quotes about an hour for the MINI-Z Land Cruiser 300 on four AAA cells. Budget for a spare set.",
+        "sources": [
+          {
+            "label": "FMS manual",
+            "url": "https://cdn-files.myshopline.com/file/store/1772248208561/475438ebf2014fcb807b50de30ba6989.pdf#page=8"
+          },
+          {
+            "label": "Kyosho specs",
+            "url": "https://kyoshoamerica.com/products/32533pw"
+          }
+        ]
+      },
+      "reliability": {
+        "text": "The SCX24 Base Camp has a hinged body for easy battery swaps. If it pulls to one side, adjust the steering trim first. Axial lists a replacement servo as AXI31619.",
+        "sources": [
+          {
+            "label": "SCX24 manual",
+            "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dwbebcb93f/Manuals/AXI-1219_MANUAL_ML.pdf#page=9"
+          },
+          {
+            "label": "Parts diagram",
+            "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dwb64dd180/Manuals/AXI-1219_EXPLODED_VIEW.pdf"
+          }
+        ]
+      },
+      "buying": {
+        "text": "There are several platforms and battery types. Check what comes in the box. The Base Camp includes a charger and transmitter batteries. The MINI-Z needs eight AAA cells in total.",
+        "sources": []
+      }
+    },
+    {
+      "scale": 18,
+      "course": "Outdoor trail",
+      "driving": {
+        "text": "Larger tires roll over roots and bigger steps, but you need room to turn. The TRX-4M Defender’s rear bumper can catch on steep exits where the shorter Bronco clears.",
+        "sources": []
+      },
+      "runtime": {
+        "text": "Motion RC quotes over 30 minutes for the CR18P EVO Pro. Traxxas claims over an hour for the TRX-4M Bronco. Tall grass and thick carpet add drag and shorten runs.",
+        "sources": [
+          {
+            "label": "EVO Pro listing",
+            "url": "https://motionrc.com/products/hobby-plus-cr18p-evo-pro-1-18-scale-4wd-mini-crawler-rtr-hbp1810386"
+          },
+          {
+            "label": "Bronco listing",
+            "url": "https://www.rcsuperstore.com/traxxas-1-18-trx-4m-ford-bronco-body-4x4-rtr-crawler-w-id-battery-usb-charger/"
+          },
+          {
+            "label": "Driving tips",
+            "url": "https://www.astramodel.cz/manualy/9/97074-1-OM-EN-R00.pdf#page=18"
+          }
+        ]
+      },
+      "reliability": {
+        "text": "Outdoor runs add cleanup. After wet drives with a TRX-4M Bronco, remove the battery and let the truck dry. Check the drive cups for grit and the center driveshafts for wear.",
+        "sources": [
+          {
+            "label": "Wet runs",
+            "url": "https://www.astramodel.cz/manualy/9/97074-1-OM-EN-R00.pdf#page=19"
+          },
+          {
+            "label": "Maintenance",
+            "url": "https://www.astramodel.cz/manualy/9/97074-1-OM-EN-R00.pdf#page=22"
+          }
+        ]
+      },
+      "buying": {
+        "text": "Trail trucks and competition crawlers share this scale. Choose the gearing and ground clearance for your route. Check the battery connector before ordering spares, especially for Traxxas iD packs.",
+        "sources": [
+          {
+            "label": "TRX-4M pack",
+            "url": "https://www.rcsuperstore.com/traxxas-750mah-7-4v-2-cell-20c-lipo-battery-for-1-18-vehicles/"
+          }
+        ]
+      }
+    }
+  ]
+}

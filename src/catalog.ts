@@ -5,7 +5,8 @@ import photos from '../data/photos.json' with { type: 'json' }
 import { featured } from './layout.ts'
 import metadata from '../data/metadata.json' with { type: 'json' }
 import unverified from '../data/unverified.json' with { type: 'json' }
-export { metadata, unverified }
+import guide from '../data/guide.json' with { type: 'json' }
+export { metadata, unverified, guide }
 
 export interface Crawler {
   id: string
@@ -40,7 +41,7 @@ export interface Crawler {
 }
 export type Photo = { file: string; url: string; credit: string }
 export const images: Record<string, Photo> = photos
-export const catalog = { metadata, models: [...micro, ...mini, ...large], unverified, photos }
+export const catalog = { metadata, models: [...micro, ...mini, ...large], unverified, photos, guide }
 const rank = new Map(featured.map((id, index) => [id, index]))
 export const crawlers: Crawler[] = catalog.models.toSorted(
   (a, b) => (rank.get(a.id) ?? featured.length) - (rank.get(b.id) ?? featured.length),

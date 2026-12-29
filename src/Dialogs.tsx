@@ -10,7 +10,6 @@ import {
   emptyFilters,
   groups,
   matches,
-  scales,
   type Crawler,
   type Filters,
   type Spec,
@@ -254,63 +253,6 @@ export function PickDialog({
         )
       })}
       {!match.length && <p>No matching crawlers</p>}
-    </Dialog>
-  )
-}
-
-export function Guide({ onClose, units, change }: Close & UnitProps) {
-  return (
-    <Dialog title="Scale guide" onClose={onClose} variant="guide">
-      <p>
-        The second number tells you how much smaller the model is than a full-size vehicle. For the same
-        vehicle, 1:18 is larger than 1:43.
-      </p>
-      <div className="row spread">
-        <h3>Actual model lengths</h3>
-        <UnitSwitch units={units} change={change} />
-      </div>
-      <div className="scale-chart">
-        {scales.map((scale) => {
-          const list = crawlers.filter((c) => c.scale === scale && c.length)
-          if (!list.length) return null
-          const shortest = list.reduce((a, b) => (a.length! < b.length! ? a : b))
-          const longest = list.reduce((a, b) => (a.length! > b.length! ? a : b))
-          const maxLength = Math.max(...crawlers.map((c) => c.length ?? 0))
-          return (
-            <div key={scale}>
-              <strong>1:{scale}</strong>
-              <span>
-                <i style={{ width: (longest.length! / maxLength) * 100 + '%' }}>
-                  <b style={{ width: (shortest.length! / longest.length!) * 100 + '%' }} />
-                </i>
-              </span>
-              {shortest.length !== longest.length &&
-                display(shortest, 'length', units).split(' ')[0] + '–'}
-              {display(longest, 'length', units)}
-            </div>
-          )
-        })}
-      </div>
-      <p>
-        These ranges use published lengths in this catalog. Body shape and bumper overhang can change the
-        overall size even at the same scale.
-      </p>
-      <h3>Choosing a scale</h3>
-      <p>
-        <b>1:43</b> fits a desk course. Small tires make even a book edge a sizable obstacle.
-      </p>
-      <p>
-        <b>1:36</b> suits a compact home course. Its footprint can overlap with a larger 1:43 vehicle, so
-        compare actual lengths.
-      </p>
-      <p>
-        <b>1:24</b> works for indoor obstacles and small outdoor rock gardens. Check the wheelbase if you
-        plan to swap bodies.
-      </p>
-      <p>
-        <b>1:18</b> needs more space to turn. Its larger tires can tackle bigger steps, but long
-        overhangs can catch on steep approaches.
-      </p>
     </Dialog>
   )
 }

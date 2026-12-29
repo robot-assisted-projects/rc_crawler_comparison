@@ -31,6 +31,8 @@ import { CheckBox, ProductImage, Save, SearchField } from './ui'
 import { FilterDialog } from './Dialogs'
 
 interface Props {
+  scale: number
+  setScale: (scale: number) => void
   savedPage: boolean
   saved: string[]
   selected: string[]
@@ -112,8 +114,7 @@ function Card({ item, data }: { item: Crawler; data: Props }) {
 }
 
 export function Browse(props: Props) {
-  const { saved, savedPage } = props
-  const [scale, setScale] = useState(0)
+  const { saved, savedPage, scale, setScale } = props
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState<SortKey>('featured')
   const [list, setList] = useState(false)
@@ -143,7 +144,8 @@ export function Browse(props: Props) {
     return () => document.removeEventListener('keydown', focus)
   }, [])
   useEffect(() => {
-    reset()
+    setQuery('')
+    setFilters(emptyFilters)
   }, [savedPage])
   const items = savedPage ? crawlers.filter((c) => saved.includes(c.id)) : crawlers
   const relevant = items.filter((c) => (!scale || c.scale === scale) && matches(c, query))

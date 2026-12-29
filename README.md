@@ -24,7 +24,7 @@ The live site uses **Settings → Pages → Deploy from a branch → gh-pages �
 
 Only the compiled site is copied to `gh-pages`. GitHub Pages publishes from that branch. Make all changes to the source and data on the default branch. The next publication replaces generated assets. To redeploy manually, open **Actions → Deploy Crawlbase to GitHub Pages → Run workflow** and select the default branch.
 
-Vite uses relative asset URLs so the same build works at the domain root and under a project path such as `/rc_crawler_comparison/`. Comparison links use URL fragments, so refreshing a shared link needs no server redirects.
+Vite uses relative asset URLs so the same build works at the domain root and under a project path such as `/rc_crawler_comparison/`. Comparison links use URL fragments, so refreshing a shared link needs no server redirects. Use `#scale/43` or `#scale/36` to open the catalog at a particular scale. Share the guide at `#guide` or link to an individual topic such as `#guide/runtime` or `#guide/reliability`.
 
 ## Changing the catalog
 
@@ -36,6 +36,7 @@ All factual records and photo credits live in `data/`. The site imports these fi
 | `mini.json` | 1:24 vehicles and the DIY project |
 | `large.json` | 1:18 vehicles |
 | `unverified.json` | Unresolved identities and links to separately documented alternatives |
+| `guide.json` | Scale settings, ownership advice, advertised run time examples and supporting links |
 | `metadata.json` | Research date and measurement units |
 | `photos.json` | Original image URL, source credit and WebP filename by model ID |
 
@@ -45,10 +46,11 @@ Use `aliases` for extra search terms such as part numbers and alternate names. W
 
 Record the source links and describe conflicting measurements, variants or uncertainty in `notes`. The evidence category identifies the kind of primary source. It does not establish independent verification. Check the relevant sources before buying, especially for included electronics, battery capacity and regional pricing.
 
-Add a corresponding WebP under `assets/images/` and credit it in `photos.json`. Product photos belong to their respective owners. The MRC24 photo is a community build. The Electrobotic photo shows retail packaging. Confirm image usage rights before publishing a public copy.
+Add a corresponding WebP under `assets/images/` and credit it in `photos.json`. Product photos belong to their respective owners. The MRC24 and Smawler photos show community builds. The Electrobotic photo shows retail packaging. Confirm image usage rights before publishing a public copy.
 
 ## Changing the interface
 
+- `src/Guide.tsx` displays the guide. Length ranges, model counts and USD price ranges for ready-to-run trucks come from the catalog. Add one entry in `data/guide.json` for every new scale.
 - `src/layout.ts` sets the featured order. Other entries appear afterward.
 - `src/catalog.ts` defines the field types, comparison groups, search, units, filtering and sorting.
 - `src/Browse.tsx`, `src/Compare.tsx` and `src/Dialogs.tsx` contain the main views.

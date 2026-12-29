@@ -10,6 +10,8 @@ import {
   filtered,
   getCrawlers,
   groups,
+  guide,
+  scales,
   images,
   matches,
   sortResults,
@@ -116,4 +118,42 @@ test('comparison ignores unknown and duplicate IDs and formats measurements with
   assert.equal(display(base, 'weight', 'imperial'), '8 oz')
   assert.equal(display(base, 'length'), '225 mm')
   assert.equal(display(byId.get('mrc24'), 'length'), '—')
+})
+
+test('scale guide covers every scale with sources for run time and repair guidance', () => {
+  assert.deepEqual(
+    guide.entries.map((entry) => entry.scale),
+    scales,
+  )
+  assert.deepEqual(catalog.guide, guide)
+  for (const entry of guide.entries) {
+    assert.ok(entry.course)
+    for (const key of Object.keys(guide.topics)) {
+      const { text, sources } = entry[key]
+      assert.ok(text.length > 0)
+      if (['runtime', 'reliability'].includes(key)) assert.ok(sources.length)
+      for (const { label, url } of sources) {
+        assert.ok(label)
+        assert.equal(new URL(url).protocol, 'https:')
+      }
+    }
+  }
+})
+
+test('new micro models keep separate identities, with color options searchable by code', () => {
+  for (const id of ['sniclo-enano-8031', '4drc-h8-3', 'smawler']) {
+    assert.equal(byId.get(id).scale, 43)
+    assert.ok(images[id])
+  }
+  assert.equal(byId.get('smawler').format, 'DIY')
+  assert.equal(byId.get('smawler').length, null)
+  for (const code of ['3601', '3602', '3603', '3604']) {
+    const results = crawlers.filter((item) => matches(item, '1:36 ' + code + 'A'))
+    assert.deepEqual(
+      results.map((item) => item.id),
+      ['jiabaile-' + code],
+    )
+  }
+  assert.ok(matches(byId.get('jiabaile-3603'), 'VoleRusher'))
+  assert.ok(matches(byId.get('sniclo-enano-8031'), 'SNT Niva'))
 })

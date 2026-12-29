@@ -205,7 +205,11 @@
         "url": "https://www.banggood.com/Z6761-1-or-43-2_4G-4WD-for-Land-Rover-1993-110-Official-Licensed-Mini-RC-Car-Rock-Crawler-Off-Road-Climbing-Pickup-Truck-LED-Light-Full-Proportional-Control-Desktop-Micro-Vehicles-Models-Toys-p-2054976.html"
       }
     ],
-    "evidence": "manufacturer"
+    "evidence": "manufacturer",
+    "aliases": [
+      "BRRRRT",
+      "WNF"
+    ]
   },
   {
     "id": "jiabaile-3601",
@@ -230,6 +234,7 @@
     "runtime": 60,
     "summary": "This 1:36 crawler features a low-geared drivetrain and three throttle limits. The yellow 3601 is longer and narrower than the blue 3602.",
     "notes": [
+      "The gray 3601A and the yellow 3601 share the same chassis.",
       "The 3601 is a confirmed 1:36 crawler. The catalog lists 1:43 drift cars, but a 1:43 Jiabaile crawler remains unverified.",
       "Jiabaile and Yikong RC list up to 60 minutes of runtime. Banggood lists about 30 minutes and a running weight of roughly 100 g."
     ],
@@ -249,8 +254,304 @@
       {
         "label": "Jiabaile · 1:43 drift range",
         "url": "https://www.jiabaile.net/collections/jiabaile-1-43-drift-rc-cars"
+      },
+      {
+        "label": "Jiabaile · Gray 3601A",
+        "url": "https://www.jiabaile.net/products/jiabaile-3601a-1-36-4wd-mini-rc-crawler-for-kids-and-adults"
+      }
+    ],
+    "evidence": "retailer",
+    "aliases": [
+      "3601A",
+      "JBL",
+      "Jabaile"
+    ]
+  },
+  {
+    "id": "jiabaile-3602",
+    "brand": "Jiabaile",
+    "model": "3602",
+    "scale": 36,
+    "body": "Single-cab pickup",
+    "format": "RTR",
+    "price": 49.99,
+    "length": 115,
+    "width": 75,
+    "height": 60,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": 100,
+    "drive": "4WD",
+    "motor": "716 brushed",
+    "suspension": "Multi-link with dampers",
+    "steering": "Proportional",
+    "battery": "3.7 V 200 mAh Li-ion",
+    "runtime": 60,
+    "summary": "The blue pickup is 10 mm shorter and 15 mm wider than the 3601. Its radio lets you cap the throttle at 20%, 50% or full power.",
+    "notes": [
+      "Jiabaile lists the blue pickup as 3602 and the red version as 3602A.",
+      "Dimensions follow Banggood’s 3602 measurements. Jiabaile lists 125 × 60 × 60 mm for all four models.",
+      "Jiabaile and Yikong RC quote up to 60 minutes of runtime. Banggood estimates 30 minutes."
+    ],
+    "sources": [
+      {
+        "label": "Jiabaile · 3602 specifications and price",
+        "url": "https://www.jiabaile.net/products/jbl-rc-jiabaile-3602-mini-racing-1-36-off-road-crawler-car-for-kids-and-adults"
+      },
+      {
+        "label": "Yikong RC · 3601 and 3602 drivetrain",
+        "url": "https://www.yikongrc.net/products/jiabaile-3601-3602-1-36-mini-rc-crawler"
+      },
+      {
+        "label": "Banggood · 3601 and 3602 dimensions",
+        "url": "https://www.banggood.com/JIABAILE-3601-3602-RTR-1-or-36-2_4G-4WD-RC-Car-Rock-Crawler-Off-Road-Climbing-Truck-LED-Lights-Full-Proportional-Vehicles-Models-Toys-p-2033703.html"
+      },
+      {
+        "label": "Jiabaile · red 3602A",
+        "url": "https://www.jiabaile.net/products/jbl-rc-jiabaile-3602a-1-36-mini-rc-crawer-for-kids-and-adults"
+      }
+    ],
+    "evidence": "retailer",
+    "aliases": [
+      "3602A",
+      "JBL",
+      "Jabaile"
+    ]
+  },
+  {
+    "id": "jiabaile-3603",
+    "brand": "Jiabaile",
+    "model": "3603",
+    "scale": 36,
+    "body": "Cargo truck",
+    "format": "RTR",
+    "price": 49.99,
+    "length": 125,
+    "width": 60,
+    "height": 60,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": 100,
+    "drive": "4WD",
+    "motor": "Coreless brushed",
+    "suspension": "Solid axles with links",
+    "steering": "Proportional",
+    "battery": "3.7 V 200 mAh Li-ion",
+    "runtime": 30,
+    "summary": "The 3603 pairs a short cab with an open cargo bed. At 60 mm wide, it fits through narrower gates than the 3604.",
+    "notes": [
+      "Jiabaile calls this color yellow and sells the same truck in green as the 3603A.",
+      "BestBuyBoxes estimates 20–30 minutes of runtime. Jiabaile lists both 30 and 60 minutes, while Banggood lists 30.",
+      "PowerHobby also lists a green cargo truck under the VoleRusher name with part number 3603A. Check the part number when comparing offers."
+    ],
+    "sources": [
+      {
+        "label": "Jiabaile · 3603 specifications and price",
+        "url": "https://www.jiabaile.net/products/jiabaile-3603-1-36-4wd-mini-rc-crawler-for-kids-and-adults"
+      },
+      {
+        "label": "BestBuyBoxes · 3603 and 3604 chassis",
+        "url": "https://bestbuyboxes.com/products/jiabaile-3603-3604-1-36-mini-rc-crawler"
+      },
+      {
+        "label": "Banggood · 3603 and 3604 dimensions",
+        "url": "https://www.banggood.com/JIABAILE-3603-3604A-RTR-1-or-36-2_4G-4WD-RC-Car-Rock-Crawler-Off-Road-Climbing-Truck-LED-Lights-Full-Proportional-Vehicles-Models-Toys-p-2055243.html"
+      },
+      {
+        "label": "PowerHobby · VoleRusher 3603A",
+        "url": "https://www.powerhobby.com/products/volerusher-1-36-mini-rc-crawler-4wd-micro-off-road-cargo-truck-rtr-green"
+      }
+    ],
+    "evidence": "retailer",
+    "aliases": [
+      "3603A",
+      "JBL",
+      "Jabaile",
+      "VoleRusher 3603A"
+    ]
+  },
+  {
+    "id": "jiabaile-3604",
+    "brand": "Jiabaile",
+    "model": "3604",
+    "scale": 36,
+    "body": "Humvee-style truck",
+    "format": "RTR",
+    "price": 49.99,
+    "length": 115,
+    "width": 75,
+    "height": 60,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": 100,
+    "drive": "4WD",
+    "motor": "Coreless brushed",
+    "suspension": "Solid axles with links",
+    "steering": "Proportional",
+    "battery": "3.7 V 200 mAh Li-ion",
+    "runtime": 30,
+    "summary": "The 3604 has a four-door body, a sloping rear and a roof light bar. It shares the 3603’s solid axles and low gearing in a wider, shorter package.",
+    "notes": [
+      "Jiabaile calls this color yellow and sells the same truck in green as the 3604A.",
+      "Dimensions follow Banggood’s 3604 measurements. Jiabaile lists 125 × 60 × 60 mm for all four models.",
+      "BestBuyBoxes estimates 20–30 minutes of runtime. Jiabaile lists both 30 and 60 minutes, while Banggood lists 30."
+    ],
+    "sources": [
+      {
+        "label": "Jiabaile · 3604 specifications and price",
+        "url": "https://www.jiabaile.net/products/jiabaile-3604-1-36-rtr-mini-rc-crawler-for-kids-and-adults"
+      },
+      {
+        "label": "BestBuyBoxes · 3603 and 3604 chassis",
+        "url": "https://bestbuyboxes.com/products/jiabaile-3603-3604-1-36-mini-rc-crawler"
+      },
+      {
+        "label": "Banggood · 3603 and 3604 dimensions",
+        "url": "https://www.banggood.com/JIABAILE-3603-3604A-RTR-1-or-36-2_4G-4WD-RC-Car-Rock-Crawler-Off-Road-Climbing-Truck-LED-Lights-Full-Proportional-Vehicles-Models-Toys-p-2055243.html"
+      },
+      {
+        "label": "Toucan Hobby · 3604 chassis and dimensions",
+        "url": "https://www.toucanhobby.com/products/jiabaile-3604-rtr-y-dzn1"
+      }
+    ],
+    "evidence": "retailer",
+    "aliases": [
+      "3604A",
+      "JBL",
+      "Jabaile"
+    ]
+  },
+  {
+    "id": "sniclo-enano-8031",
+    "aliases": [
+      "SNT Niva",
+      "FPV"
+    ],
+    "brand": "Sniclo",
+    "model": "Enano 8031 Niva",
+    "scale": 43,
+    "body": "Lada Niva style",
+    "format": "RTR",
+    "price": 129.99,
+    "length": 96,
+    "width": 51,
+    "height": 46,
+    "wheelbase": 56,
+    "clearance": null,
+    "tires": 21.5,
+    "weight": 95,
+    "drive": "4WD",
+    "motor": null,
+    "suspension": null,
+    "steering": "Proportional, metal gears",
+    "battery": "3.7 V LiPo (1S)",
+    "runtime": 150,
+    "summary": "This three-door Niva has full-time four-wheel drive and working turn signals. An optional roof camera sends a live view to FPV goggles.",
+    "notes": [
+      "Sniclo listed the car and radio bundle at $129.99 and marked it sold out. The cheaper car-only package omits the transmitter.",
+      "Sniclo quotes about 150 minutes on a charge, dropping to about 45 minutes with the camera running."
+    ],
+    "sources": [
+      {
+        "label": "Sniclo · Enano 8031 specifications and bundles",
+        "url": "https://sniclo.com/products/snt-niva-1-43-enano-off-road-8031-series-car-remote-control-version"
+      },
+      {
+        "label": "ARRIS Hobby · Niva controls and RTR contents",
+        "url": "https://www.arrishobby.com/products/sniclo-snt-niva-143-enano-off-road-8031-series-car-remote-controlled-car"
+      },
+      {
+        "label": "Bome Toys · Steering gears and lighting",
+        "url": "https://bometoys.com/products/sniclo-enano-niva-1-43-8031-rc-off-road-vehicle-simulated-lighting-climbing-fpv-goggle-toy-car"
+      }
+    ],
+    "evidence": "manufacturer"
+  },
+  {
+    "id": "4drc-h8-3",
+    "brand": "4DRC",
+    "model": "H8-3",
+    "scale": 43,
+    "body": "Defender-style SUV",
+    "format": "RTR",
+    "price": 37.99,
+    "length": 115,
+    "width": 50,
+    "height": 45,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": null,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "Mini brushed",
+    "suspension": null,
+    "steering": "Proportional",
+    "battery": "3.7 V 300 mAh Li-ion",
+    "runtime": 20,
+    "summary": "The H8-3 pairs proportional steering and throttle with two speed settings. Drive it with the included radio or a phone app.",
+    "notes": [
+      "Banggood lists a 25-minute charge time and about 20 minutes of driving. The transmitter requires two AA batteries.",
+      "The H8-3 resembles the HB R4304. The listed battery and dimensions differ, and the sellers do not confirm whether they share a chassis."
+    ],
+    "sources": [
+      {
+        "label": "Banggood · H8-3 price and specifications",
+        "url": "https://www.banggood.com/4DRC-H8-3-RTR-1-or-43-2_4G-4WD-Mini-RC-Car-Rock-Crawler-Full-Proportional-LED-Light-Support-App-Control-Off-Road-Climbing-Truck-Desktop-Vehicles-Models-Toys-p-2058762.html"
+      },
+      {
+        "label": "iGeekPhone · H8-3 controls and battery",
+        "url": "https://www.igeekphone.com/4drc-h8-3-review-a-143-mini-4wd-rc-rock-crawler-built-for-small-space-adventures/"
+      },
+      {
+        "label": "Yikong RC · HB R43 series comparison",
+        "url": "https://www.yikongrc.net/products/huangbo-toys-r43-series-1-43-rc-cars-for-kids"
       }
     ],
     "evidence": "retailer"
+  },
+  {
+    "id": "smawler",
+    "brand": "DIY",
+    "model": "Smawler",
+    "scale": 43,
+    "body": "Printed Wrangler-style SUV",
+    "format": "DIY",
+    "price": null,
+    "length": null,
+    "width": null,
+    "height": null,
+    "wheelbase": null,
+    "clearance": null,
+    "tires": 21.5,
+    "weight": null,
+    "drive": "4WD",
+    "motor": "N20 gearmotor",
+    "suspension": "Linked axles with coil springs",
+    "steering": "1.7 g servo",
+    "battery": "3.7 V 100–500 mAh LiPo (1S)",
+    "runtime": null,
+    "summary": "Steve Eckerlein’s design uses one geared motor to drive both axles. Print the chassis and body, then fit brass gears and LDARC X43 tires.",
+    "notes": [
+      "The files are free. Parts cost and runtime depend on your electronics. Assembly requires soldering and metalwork.",
+      "The guide suggests a 3 V, 100 rpm or 6 V, 300 rpm N20 motor. Tire diameter comes from LDARC’s X43 specifications."
+    ],
+    "sources": [
+      {
+        "label": "Printables · Steve Eckerlein’s Smawler design",
+        "url": "https://www.printables.com/model/1624527-143-rc-small-crawler-the-smawler"
+      },
+      {
+        "label": "Steve Eckerlein · Parts list and assembly guide",
+        "url": "https://docs.google.com/presentation/d/104a9JvYUnTxExOP2U01u2GstUTwYtNZ8MsCmwKI726E/htmlpresent"
+      },
+      {
+        "label": "LDARC · X43 tire diameter",
+        "url": "https://www.ldarc.com/X43Crawler-en.html"
+      }
+    ],
+    "evidence": "community"
   }
 ]
