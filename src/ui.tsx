@@ -2,6 +2,7 @@ import { useEffect, useRef, type ReactNode, type Ref } from 'react'
 import { ArrowUpRight, Bookmark, Check, ImageOff, Search, X } from 'lucide-react'
 import {
   images,
+  metadata,
   display,
   specNote,
   ratings,
@@ -55,9 +56,9 @@ export function OwnershipKey() {
 
 export function Logo({ onHome }: { onHome: () => void }) {
   return (
-    <a href="#browse" onClick={onHome} className="logo" aria-label="Crawlbase home">
+    <a href="#browse" onClick={onHome} className="logo" aria-label={metadata.name + ' home'}>
       <img src={logo} alt="" width="44" height="28" />
-      Crawlbase
+      <span>{metadata.name}</span>
     </a>
   )
 }

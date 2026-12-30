@@ -16,6 +16,8 @@ import { About, DetailsDialog, PickDialog, toggle } from './Dialogs'
 import { Logo, UnitSwitch } from './ui'
 import './style.css'
 
+// Keep the original storage key so existing bookmarks survive the rename.
+const savedKey = 'crawlbase-saved'
 const route = () => window.location.hash.slice(1) || 'browse'
 const inGuide = () => route() === 'guide' || route().startsWith('guide/')
 const browseRoute = (scale: string, brushless: boolean) => {
@@ -27,7 +29,7 @@ const comparison = () =>
 
 function loadSaved(): string[] {
   try {
-    const ids = JSON.parse(localStorage.getItem('crawlbase-saved') || '[]')
+    const ids = JSON.parse(localStorage.getItem(savedKey) || '[]')
     if (Array.isArray(ids)) return validIds(ids)
   } catch {
     /* Some browsers restrict storage. */
@@ -73,7 +75,7 @@ function App() {
   const picker = () => setModal('pick')
   useEffect(() => {
     try {
-      localStorage.setItem('crawlbase-saved', JSON.stringify(saved))
+      localStorage.setItem(savedKey, JSON.stringify(saved))
     } catch {
       /* Keep in memory. */
     }

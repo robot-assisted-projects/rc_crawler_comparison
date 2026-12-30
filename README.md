@@ -1,4 +1,4 @@
-# Crawlbase
+# Micro RC Crawlers
 
 [Open the live catalog](https://robot-assisted-projects.github.io/rc_crawler_comparison/)
 
@@ -22,7 +22,7 @@ The dev server uses port 3000. Deploy the contents of `dist/` for normal hosting
 
 The live site uses **Settings → Pages → Deploy from a branch → gh-pages → / (root)**. The [Pages workflow](.github/workflows/pages.yml) runs on pushes to the default branch. It installs locked dependencies with Node.js 24, runs the catalog tests and builds the app. A failed test or build stops the deployment.
 
-Only the compiled site is copied to `gh-pages`. GitHub Pages publishes from that branch. Make all changes to the source and data on the default branch. The next publication replaces generated assets. To redeploy manually, open **Actions → Deploy Crawlbase to GitHub Pages → Run workflow** and select the default branch.
+Only the compiled site is copied to `gh-pages`. GitHub Pages publishes from that branch. Make all changes to the source and data on the default branch. The next publication replaces generated assets. To redeploy manually, open **Actions → Deploy Micro RC Crawlers to GitHub Pages → Run workflow** and select the default branch.
 
 Vite uses relative asset URLs so the same build works at the domain root and under a project path such as `/rc_crawler_comparison/`. Comparison links use URL fragments, so refreshing a shared link needs no server redirects. Use `#scale/35-36` and `#scale/30-32` to browse grouped sizes. Exact sizes remain available from the dropdown or via links like `#scale/36` and `#scale/30`. The same keys work with `#brushless/30-32` and `#saved/30`. Share the guide at `#guide` or link to an individual topic such as `#guide/runtime` or `#guide/reliability`. Open `#guide/brushless` for complete trucks and upgrade paths. Use `#brushless`, `#brushless/24` or `#brushless/18` for models sold with brushless electronics installed.
 

@@ -301,9 +301,9 @@ export function About({ onClose }: Close) {
     timeZone: 'UTC',
   })
   return (
-    <Dialog title="About Crawlbase" onClose={onClose} variant="guide">
+    <Dialog title={'About ' + catalog.metadata.name} onClose={onClose} variant="guide">
       <p>
-        Crawlbase is a comparison catalog for small-scale RC crawlers. Open any model to see its
+        Compare small-scale RC crawlers side by side. Open any model to see its
         specifications, sources and notes on conflicting listings.
       </p>
       <h3>What to compare</h3>
@@ -345,7 +345,7 @@ export function About({ onClose }: Close) {
           'data:application/json;charset=utf-8,' +
           encodeURIComponent(JSON.stringify(catalog, null, 2))
         }
-        download="crawlbase.json"
+        download="micro-rc-crawlers.json"
       >
         <Download size={16} />
         Download catalog data (JSON)
